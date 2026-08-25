@@ -1,0 +1,10 @@
+/* Base styles and tokens ship in @resolver/ui/style.css (imported first in main.tsx). */
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+}

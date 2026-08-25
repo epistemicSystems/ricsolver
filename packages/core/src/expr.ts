@@ -1,5 +1,5 @@
 import type { Expr, Token } from "@resolver/schemas";
-import type { Ast } from "./ast.js";
+import type { Ast, Slot } from "./ast.js";
 
 /** Three-valued result: a predicate over a partial AST can be undecidable. */
 export type Tri = true | false | "unknown";
@@ -11,7 +11,7 @@ export const tOr = (xs: Tri[]): Tri =>
 export const tNot = (x: Tri): Tri => (x === "unknown" ? "unknown" : !x);
 
 /** Evaluate against a slot: a determined token, or a domain of still-possible tokens. */
-function tokenTest(slot: Ast[string], test: (t: Token) => boolean): Tri {
+function tokenTest(slot: Slot | undefined, test: (t: Token) => boolean): Tri {
   if (!slot) return "unknown";
   if ("token" in slot) return test(slot.token);
   // A hole: decidable only if every remaining candidate agrees.

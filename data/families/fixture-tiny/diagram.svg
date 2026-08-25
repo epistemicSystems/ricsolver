@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="fx-diagram-title">
+  <title id="fx-diagram-title">Fixture FX exploded view (synthetic)</title>
+  <desc>Callouts are groups with id="item-&lt;itemNo&gt;" and data-item; discriminator anchors have id="anchor-&lt;name&gt;". Nothing else couples this file to the app.</desc>
+  <defs>
+    <marker id="fx-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="rs-arrow"/>
+    </marker>
+  </defs>
+
+  <line x1="30" y1="240" x2="770" y2="240" class="rs-centreline"/>
+
+  <!-- drive shaft: rotation is read here (discriminator shaft-rotation) -->
+  <g id="anchor-shaft" class="rs-anchor">
+    <rect x="60" y="222" width="190" height="36" rx="6" class="rs-part"/>
+    <path d="M72 230 h22 M72 240 h22 M72 250 h22" class="rs-detail"/>
+    <path d="M120 205 a45 45 0 0 1 70 -10" class="rs-rotation" marker-end="url(#fx-arrow)"/>
+    <text x="155" y="180" text-anchor="middle" class="rs-note">rotation</text>
+  </g>
+
+  <!-- shaft seal, item 7 (discriminator seal-color) -->
+  <g id="anchor-seal" class="rs-anchor">
+    <ellipse cx="268" cy="240" rx="9" ry="42" class="rs-part rs-seal"/>
+  </g>
+
+  <!-- bearings, item 20, qty 2 -->
+  <ellipse cx="302" cy="240" rx="9" ry="54" class="rs-part"/>
+  <ellipse cx="524" cy="240" rx="9" ry="54" class="rs-part"/>
+
+  <!-- housing, item 1 -->
+  <rect x="330" y="150" width="170" height="180" rx="18" class="rs-part rs-housing"/>
+  <text x="415" y="250" text-anchor="middle" class="rs-stamp">FX</text>
+
+  <!-- valve plate, item 12 -->
+  <ellipse cx="584" cy="240" rx="12" ry="72" class="rs-part"/>
+
+  <!-- port block -->
+  <rect x="626" y="180" width="120" height="120" rx="10" class="rs-part"/>
+  <circle cx="666" cy="220" r="10" class="rs-port"/>
+  <circle cx="706" cy="260" r="10" class="rs-port"/>
+
+  <!-- callouts -->
+  <g id="item-1" data-item="1">
+    <line x1="415" y1="150" x2="415" y2="92" class="rs-leader"/>
+    <circle cx="415" cy="72" r="18" class="rs-callout"/>
+    <text x="415" y="77" text-anchor="middle" class="rs-callout-label">1</text>
+  </g>
+  <g id="item-7" data-item="7">
+    <line x1="268" y1="282" x2="232" y2="352" class="rs-leader"/>
+    <circle cx="222" cy="370" r="18" class="rs-callout"/>
+    <text x="222" y="375" text-anchor="middle" class="rs-callout-label">7</text>
+  </g>
+  <g id="item-20" data-item="20">
+    <line x1="302" y1="294" x2="330" y2="398" class="rs-leader"/>
+    <line x1="524" y1="294" x2="360" y2="404" class="rs-leader"/>
+    <circle cx="345" cy="416" r="18" class="rs-callout"/>
+    <text x="345" y="421" text-anchor="middle" class="rs-callout-label">20</text>
+  </g>
+  <g id="item-12" data-item="12">
+    <line x1="584" y1="168" x2="606" y2="92" class="rs-leader"/>
+    <circle cx="612" cy="72" r="18" class="rs-callout"/>
+    <text x="612" y="77" text-anchor="middle" class="rs-callout-label">12</text>
+  </g>
+</svg>

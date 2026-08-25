@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "noEmit": true,
+    "exactOptionalPropertyTypes": false
+  },
+  "include": ["src", ".storybook", "tailwind.config.ts", "tailwind.preset.ts", "vite.config.ts", "vite.lib.config.ts", "../../vitest.setup.ts"]
+}

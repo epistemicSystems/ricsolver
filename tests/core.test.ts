@@ -4,7 +4,7 @@ import {
   isDetermined, loadAllFamilies, loadFamily, narrow, openAst, parse, print, provenanceOf, resolve,
 } from "@resolver/core";
 import type { Ast } from "@resolver/core";
-import type { FamilyBundle, Grammar } from "@resolver/schemas";
+import type { Evidence, FamilyBundle, Grammar } from "@resolver/schemas";
 
 const families = loadAllFamilies("data/families");
 const fx = loadFamily("data/families/fixture-tiny");
@@ -140,9 +140,9 @@ describe("fail-narrow", () => {
   it("never issues a resolved packet while a safety-critical position is a hole (F13)", () => {
     // Everything the BOM needs is known except rotation; the valve plate depends on it anyway,
     // but make the point independently: pin the BOM-relevant positions and leave rot open.
-    const log = [
-      { id: "s", kind: "codeFragment" as const, source: "manual" as const, confidence: 1, implies: { eq: ["size", "10"] } as const },
-      { id: "z", kind: "codeFragment" as const, source: "manual" as const, confidence: 1, implies: { eq: ["seals", "N"] } as const },
+    const log: Evidence[] = [
+      { id: "s", kind: "codeFragment", source: "manual", confidence: 1, implies: { eq: ["size", "10"] } },
+      { id: "z", kind: "codeFragment", source: "manual", confidence: 1, implies: { eq: ["seals", "N"] } },
     ];
     const pkt = resolve(fx, log);
     expect(pkt.status).toBe("partial");

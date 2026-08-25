@@ -11,4 +11,7 @@ jobs:
         with: { node-version: 22, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm validate
+      - run: pnpm typecheck
       - run: pnpm test
+      - run: pnpm build
+      - run: pnpm --filter @resolver/ui build-storybook

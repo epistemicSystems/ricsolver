@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------------------
+   Design tokens. HSL channels without the hsl() wrapper so Tailwind can apply
+   opacity modifiers (bg-primary/90). See tailwind.preset.ts for the names.
+   --------------------------------------------------------------------------- */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 15% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 12%;
+    --primary: 220 60% 24%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 94%;
+    --secondary-foreground: 220 15% 20%;
+    --muted: 220 14% 95%;
+    --muted-foreground: 220 9% 42%;
+    --accent: 220 16% 92%;
+    --accent-foreground: 220 15% 14%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 86%;
+    --input: 220 13% 82%;
+    --ring: 220 60% 40%;
+    --radius: 0.375rem;
+
+    /* provenance status */
+    --validated: 152 60% 30%;
+    --validated-foreground: 0 0% 100%;
+    --draft: 40 95% 46%;
+    --draft-foreground: 30 40% 12%;
+    --placeholder: 0 72% 45%;
+    --placeholder-foreground: 0 0% 100%;
+    /* resolution state */
+    --hole: 36 100% 48%;
+    --hole-foreground: 30 40% 12%;
+    --safety: 0 72% 45%;
+    --safety-foreground: 0 0% 100%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* Dark theme. Outside @layer on purpose: Tailwind drops class selectors declared in a
+   layer unless the class appears in scanned content, and `.dark` is set by the host app. */
+.dark {
+  --background: 220 18% 9%;
+  --foreground: 220 14% 92%;
+  --card: 220 18% 11%;
+  --card-foreground: 220 14% 92%;
+  --popover: 220 18% 11%;
+  --popover-foreground: 220 14% 92%;
+  --primary: 216 70% 62%;
+  --primary-foreground: 220 30% 8%;
+  --secondary: 220 14% 18%;
+  --secondary-foreground: 220 14% 88%;
+  --muted: 220 14% 16%;
+  --muted-foreground: 220 10% 62%;
+  --accent: 220 14% 20%;
+  --accent-foreground: 220 14% 92%;
+  --destructive: 0 62% 52%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 12% 22%;
+  --input: 220 12% 26%;
+  --ring: 216 70% 62%;
+
+  --validated: 152 50% 42%;
+  --validated-foreground: 150 40% 8%;
+  --draft: 40 90% 55%;
+  --draft-foreground: 30 40% 10%;
+  --placeholder: 0 62% 55%;
+  --placeholder-foreground: 0 0% 100%;
+  --hole: 36 95% 56%;
+  --hole-foreground: 30 40% 10%;
+  --safety: 0 62% 55%;
+  --safety-foreground: 0 0% 100%;
+}
+
+/* ---------------------------------------------------------------------------
+   Exploded-view diagram (Diagram component). Plain CSS on purpose: it styles
+   markup that lives in data files, so Tailwind never sees the class names.
+   SVG contract (TDD §3.4): callouts are [data-item] groups, anchors are #anchor-*.
+   --------------------------------------------------------------------------- */
+.rs-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.rs-diagram .rs-part {
+  fill: hsl(var(--muted));
+  stroke: hsl(var(--foreground) / 0.7);
+  stroke-width: 1.5;
+}
+.rs-diagram .rs-housing {
+  fill: hsl(var(--secondary));
+}
+.rs-diagram .rs-seal {
+  fill: hsl(var(--foreground) / 0.25);
+}
+.rs-diagram .rs-port {
+  fill: hsl(var(--background));
+  stroke: hsl(var(--foreground) / 0.6);
+  stroke-width: 1.5;
+}
+.rs-diagram .rs-detail,
+.rs-diagram .rs-centreline {
+  fill: none;
+  stroke: hsl(var(--muted-foreground));
+  stroke-width: 1;
+}
+.rs-diagram .rs-centreline {
+  stroke-dasharray: 8 4 2 4;
+  opacity: 0.6;
+}
+.rs-diagram .rs-rotation {
+  fill: none;
+  stroke: hsl(var(--safety));
+  stroke-width: 2;
+}
+.rs-diagram .rs-arrow {
+  fill: hsl(var(--safety));
+}
+.rs-diagram .rs-note,
+.rs-diagram .rs-stamp,
+.rs-diagram .rs-callout-label {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+.rs-diagram .rs-note {
+  font-size: 12px;
+  fill: hsl(var(--muted-foreground));
+}
+.rs-diagram .rs-stamp {
+  font-size: 28px;
+  font-weight: 600;
+  fill: hsl(var(--foreground) / 0.5);
+}
+.rs-diagram .rs-leader {
+  stroke: hsl(var(--muted-foreground));
+  stroke-width: 1.25;
+}
+.rs-diagram .rs-callout {
+  fill: hsl(var(--card));
+  stroke: hsl(var(--muted-foreground));
+  stroke-width: 1.5;
+}
+.rs-diagram .rs-callout-label {
+  font-size: 14px;
+  font-weight: 600;
+  fill: hsl(var(--foreground));
+  pointer-events: none;
+}
+.rs-diagram [data-item] {
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+.rs-diagram [data-item][data-state="inactive"] {
+  opacity: 0.3;
+}
+.rs-diagram [data-item][data-state="applicable"] .rs-callout {
+  stroke: hsl(var(--primary));
+  stroke-width: 2.5;
+}
+.rs-diagram [data-item][data-state="undetermined"] .rs-callout {
+  stroke: hsl(var(--hole));
+  stroke-dasharray: 4 3;
+  stroke-width: 2.5;
+  fill: hsl(var(--hole) / 0.15);
+}
+.rs-diagram [data-item][data-state="failed"] .rs-callout {
+  fill: hsl(var(--destructive));
+  stroke: hsl(var(--destructive));
+}
+.rs-diagram [data-item][data-state="failed"] .rs-callout-label {
+  fill: hsl(var(--destructive-foreground));
+}
+.rs-diagram [data-item][data-selected="true"] .rs-callout {
+  stroke-width: 4;
+  filter: drop-shadow(0 0 4px hsl(var(--ring) / 0.6));
+}
+.rs-diagram [data-item]:hover .rs-callout {
+  filter: drop-shadow(0 0 3px hsl(var(--ring) / 0.5));
+}
+.rs-diagram .rs-anchor[data-anchor-active="true"] .rs-part {
+  stroke: hsl(var(--safety));
+  stroke-width: 3;
+  filter: drop-shadow(0 0 6px hsl(var(--safety) / 0.8));
+}

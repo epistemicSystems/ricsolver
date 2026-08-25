@@ -21,6 +21,8 @@ Read `docs/two-pager.md` → `docs/prd.md` → `docs/tdd.md` → `docs/execution
 ```
 packages/schemas   Zod schemas: the single definition of every concept
 packages/core      Pure resolver: parse, print, narrow, select, resolve, facts
+packages/ui        Design system: tokens, shadcn-style primitives, domain components; Storybook catalog
+apps/web           Vite + React app: entry, resolving, resolved screens over the resolver
 data/families/*    One directory per (family, revision); JSON + SVG; validated at build
 tests/             Golden, round-trip property, constraint, narrowing, safety, fact tests
 docs/              Two-pager, PRD, TDD, execution plan, source audit
@@ -31,9 +33,12 @@ docs/              Two-pager, PRD, TDD, execution plan, source audit
 ```
 pnpm install
 pnpm validate                                  # every family validates, with fact counts
-pnpm test                                      # 20 tests on the synthetic fixture family
+pnpm test                                      # core tests + UI component and screen-flow tests
 pnpm decode fixture-tiny "FX 20 C1/10L-VM"     # full resolution
 pnpm decode fixture-tiny "FX 45 ?/10-N"        # partial: holes, legal tokens, next question
+pnpm dev                                       # the app at http://localhost:5173 (builds the UI package first)
+pnpm storybook                                 # the component catalog at http://localhost:6006
+pnpm build                                     # packages/ui/dist + apps/web/dist
 ```
 
 The second command shows the two behaviors that matter: the parser resyncs past unreadable input and

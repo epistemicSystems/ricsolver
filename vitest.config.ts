@@ -1,11 +1,35 @@
 import { defineConfig } from "vitest/config";
+import react from "@vitejs/plugin-react";
 import path from "node:path";
+
+// Exact-match aliases: a prefix alias for "@resolver/core" would also capture "@resolver/core/browser".
+const alias = [
+  { find: /^@resolver\/schemas$/, replacement: path.resolve(__dirname, "packages/schemas/src/index.ts") },
+  { find: /^@resolver\/core\/browser$/, replacement: path.resolve(__dirname, "packages/core/src/browser.ts") },
+  { find: /^@resolver\/core$/, replacement: path.resolve(__dirname, "packages/core/src/index.ts") },
+  { find: /^@resolver\/ui$/, replacement: path.resolve(__dirname, "packages/ui/src/index.ts") },
+];
+
 export default defineConfig({
-  resolve: {
-    alias: {
-      "@resolver/schemas": path.resolve(__dirname, "packages/schemas/src/index.ts"),
-      "@resolver/core": path.resolve(__dirname, "packages/core/src/index.ts"),
-    },
+  test: {
+    projects: [
+      {
+        resolve: { alias },
+        test: {
+          name: "core",
+          include: ["packages/core/**/*.test.ts", "packages/schemas/**/*.test.ts", "tests/**/*.test.ts"],
+        },
+      },
+      {
+        plugins: [react()],
+        resolve: { alias },
+        test: {
+          name: "ui",
+          environment: "jsdom",
+          include: ["packages/ui/src/**/*.test.tsx", "apps/web/src/**/*.test.tsx"],
+          setupFiles: ["./vitest.setup.ts"],
+        },
+      },
+    ],
   },
-  test: { include: ["packages/**/*.test.ts", "tests/**/*.test.ts"] },
 });

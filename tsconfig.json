@@ -10,8 +10,10 @@
     "resolveJsonModule": true,
     "paths": {
       "@resolver/schemas": ["./packages/schemas/src/index.ts"],
-      "@resolver/core": ["./packages/core/src/index.ts"]
+      "@resolver/core": ["./packages/core/src/index.ts"],
+      "@resolver/core/browser": ["./packages/core/src/browser.ts"],
+      "@resolver/ui": ["./packages/ui/src/index.ts"]
     }
   },
-  "include": ["packages/**/*.ts", "tests/**/*.ts"]
+  "include": ["packages/core/**/*.ts", "packages/schemas/**/*.ts", "tests/**/*.ts"]
 }

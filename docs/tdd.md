@@ -41,6 +41,8 @@ Monorepo, pnpm workspaces, single TypeScript config.
 /packages
   /core        Resolver library. Pure TS. No DOM.
   /schemas     Zod schemas for all data files. Shared by core, app, pipeline.
+  /ui          Design system: Tailwind tokens, shadcn-style primitives, and the domain components
+               (decode strip, diagram, discriminator card, BOM table…). Built to dist/; Storybook is its catalog.
   /pipeline    Curation CLI: PDF → draft JSON. Runs locally, holds the API key.
 /apps
   /web         Vite + React app (the three screens + review UI).

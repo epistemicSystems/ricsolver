@@ -1,5 +1,7 @@
 node_modules/
 dist/
+storybook-static/
+*.tsbuildinfo
 .DS_Store
 data/families/*/drafts/
 data/families/*/sources/*.pdf

@@ -73,6 +73,9 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
   bundle + styling re-ship of all 31 cards. A deliberate `compare.mjs --components BenchShell --spot-check-components
   BenchShell --max-stories 7` confirmed all 7 states still match, with the BOM header now visible in the resolved
   states. Lesson: a component-source-only change never re-grades on its own — spot-check the component by name.
-- **DS changed after the last sync (2026-08-25, Char-Lynn family), re-sync pending:** `DecodeStrip` shows `N possible` for holes with
-  more than 8 legal tokens; `buildDiagramSvg` stamps only the largest box and reads `DiagramModel.stamp`. Story sources
-  unchanged — spot-check `DecodeStrip` and `Diagram` by name.
+- **Re-synced 2026-08-25 (late) after the Char-Lynn family:** `DecodeStrip` shows `N possible` for holes with more than 8
+  legal tokens; `buildDiagramSvg` stamps only the largest box and reads `DiagramModel.stamp`. The driver keyed nothing
+  as changed (styling unchanged; `BenchShell`, `Diagram`, `DiagramThreeView` previews churned through the fixture's new
+  `stamp`). Spot-checked `DecodeStrip`, `Diagram`, `BenchShell`, `DiagramThreeView` by name (`--max-stories 7`): all still
+  match — the fixture's domains are ≤ 3 tokens, so the `N possible` treatment is verified by the bench app, not by a story.
+  A `DecodeStrip` story with a large domain would make it story-verifiable next time.

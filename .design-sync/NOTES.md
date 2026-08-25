@@ -46,3 +46,23 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
   `[GRID_OVERFLOW]`, add `cfg.overrides.DiagramThreeView` like the overlay components.
 - `Resolver/BenchShell` stories are fullscreen 1366×1024 compositions (the handoff's `Bench Shell.dc.html`
   states). The reference storybook captures them at the story canvas size; grade the shell, not the crop.
+
+## Re-sync 2026-08-25 (after the Fixture Bench handoff landed)
+
+- Driver verdict on the first run: 26 verified-by-upload, 1 changed (Diagram — its story set grew), 4 added
+  (BenchShell, DiagramThreeView, NameplateCapture, SectionHeading), 0 removed; all 21 pending stories graded
+  `match` from the sheets. Canary spot-check (the reference storybook was rebuilt): Dialog, DiscriminatorCard,
+  ReplacementCode, Input, Label all still match their recorded grades.
+- `[STORY_CAP]` BenchShell: 7 stories, default cap 6 drops `Dark`. Pass `--max-stories 7` to the driver (and to
+  a scoped `compare.mjs`) so the dark-theme story is captured; verdicts survive either way.
+- DiagramThreeView renders real WebGL in the capture browser (headless chromium → SwiftShader): 3/3 image-judged
+  `match`, no `[RENDER_BLANK]`, no override needed. Validate flagged no `[GRID_OVERFLOW]` for the fullscreen
+  BenchShell stories or the 3D view — the shell is fluid, so grid cards fit.
+- `three` is inlined into `_ds_bundle.js` (the header reports `1 inlined externals`; bundle ≈2.3 MB, under the
+  12 MB cap) — expected, not a leak: the lib build keeps it external, the converter resolves it from
+  `packages/ui/node_modules` and inlines the dynamic import.
+- Conventions header re-validated against the fresh build: 31/31 named components exist, 120/120 table classes
+  resolve in `_ds_bundle.css`, every domain `-foreground` pair present. The `-foreground` / `md:` / `lg:` fragments
+  in the table are prose markers, not class names — a validator that treats them as classes will report three
+  false misses.
+- Known render warn unchanged: `tokens: 110 defined, 71 referenced (1 missing, below threshold)`.

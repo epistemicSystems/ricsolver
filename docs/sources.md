@@ -1,14 +1,45 @@
 # Source audit (Spike 0.2)
 
-For each candidate family, record the official document ids and editions, and tag each data layer.
-Tags: `public` / `gated` / `self` (we curate from our own bench observations) / `unknown`.
-Unofficial hosting sites are never a source; they may be a locator note pointing at the official document id.
+Status: **audit complete (model, pass 2, Aug 2026); human verification pending.**
+Full audit text: `source-audit-pass2.md`. Rules: only manufacturer domains count as official; IDs verbatim;
+"not verified" where no on-domain copy resolved. A row is usable for curation only when a human has
+opened the on-domain document and filled the last column.
 
-| Family | Grammar source (doc id, edition) | Procedure | Parts list | Cross-refs | Paradigm | Verified by / date |
-|---|---|---|---|---|---|---|
-| rexroth-a10vso-31 | RE 92711 (edition: TBD — verify current) | unknown | unknown | self | piecePart | |
-| rexroth-4we-6x | RE datasheet for 4WE 6 (doc id: TBD) | unknown | unknown | self | valveService | |
-| vickers-v10 | TBD | unknown | unknown | self | cartridgeKit | |
-| danfoss-series-90 | TBD | unknown | unknown | self | piecePart | |
+Layer tags — G: ordering-code grammar · P: procedure · L: parts list with part numbers · X: cross-refs.
+Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain PDF not verified) · `gated` · `self` (we curate) · `—`.
 
-Nothing above is confirmed until the "Verified by / date" column is filled.
+| familyId | Family | Grammar doc (edition) | G | P | L | X | Paradigm | Human verified |
+|---|---|---|---|---|---|---|---|---|
+| rexroth-a10vso-31 | Bosch Rexroth A10VSO series 31 | RE 92711 / 2021-05-17 (RE-A 92711 04.2017 Americas) | id-only | id-only (RE 92701-01-B install only; no public teardown) | gated (spc portal) → self | self | piecePart | |
+| rexroth-4we-6x | Bosch Rexroth 4WE 6, series 6X | RE 23178 / 2013-06 (older RA 23178/04.04) | id-only | — (serviced by replacement) | gated; complete-valve material nos. in datasheet | self | valveService | |
+| danfoss-charlynn-2000 | Char-Lynn 2000 series Geroler motors | BC453983407117en-000104 (LSHT guide) | public | public (in parts list) | **public** AX456267232683en-000101, design codes 003/004/005 | — | piecePart | |
+| danfoss-charlynn-4000 | Char-Lynn 4000 series | same guide | public | public | **public** AX439462038017en-000101 | — | piecePart | |
+| danfoss-series-90 | Danfoss Series 90 pumps | BC152886483413en-000912 (Jan 2026) | **public** | public | public (parts/service on assets.danfoss.com) | — | piecePart | |
+| vickers-v10-v20 | Vickers V10/V20 (Danfoss-hosted) | BC443078226453en-000101 (legacy Doc 698) | **public** | id-only (M-2005-S, M-2004-S) | id-only (in service data; PDFs off-domain) | — | cartridgeKit | |
+| vickers-vq | Vickers VQ vane pumps | BC440576379238en-000102 | **public** | **public** AX438768117869en-000101 (I-3165-S) | public (same doc) | — | cartridgeKit | |
+| vickers-v-series | Vickers 20V–45V | BC443076030451en-000101 (legacy #560) | **public** | id-only (I-3157-S, I-3195…3199-S) | id-only | — | cartridgeKit | |
+| vickers-pvb | Vickers PVB/PFB | BC448665407170en-000101 | **public** | id-only | public (catalog) | — | piecePart | |
+| vickers-pvq | Vickers PVQ | GB-C-2132 (legacy) | id-only | id-only (I-3230/3233/3234-S) | **public** AX444071091971en-000101 (PVQ40/45) | — | piecePart | |
+| vickers-pvh | Vickers PVH | GB-C-2010 (legacy) | id-only | id-only (M-2210-S, M-2206…2209-S) | not found on-domain | — | piecePart | |
+| rexroth-a10vo-31 | Bosch Rexroth A10VO series 31 | RE 92701 / 2023-04-24 | id-only | id-only (RE 92701-01-B) | gated → self | self | piecePart | |
+| rexroth-a4vg-32 | Bosch Rexroth A4VG series 32 | RE 92003 (RE-E 2021-08-11; RE-A 06.2018; RE-P 2023-10-30) | id-only | id-only (RE 92003-01-B) | gated → self | self | piecePart | |
+| parker-pvplus | Parker PV016–PV270 (PVplus, design 46/45) | not verified on-domain (MSG30-3245-INST/UK install only) | id-only | public (PMDE service library) | gated | — | piecePart | |
+| parker-d1vw | Parker D1VW | HY14-2500/US, HY14-2502/US, HY14-2536/US (91-design) | **public** | public | public (in HY14-2502) | — | valveService | |
+| parker-d3w | Parker D3W (32-design) | HY14-2543-M10/US, -M11/US | **public** | **public** | **public** (parts data in bulletins) | — | valveService | |
+| danfoss-series-20 | Danfoss Series 20 (Sundstrand) | motors AX152886482371en-000201; pumps TI not verified | id-only/public | id-only (520L0006) | legacy | — | piecePart | |
+| sun-cartridge | Sun Hydraulics cartridges | sunhydraulics.com/cartridge-model-codes (live pages) | **public** | bulletin | — (units; no discontinued models; legacy→current cross-ref) | public | replaceUnit | |
+
+## What the audit settles
+
+- **Rexroth gates parts.** Every Rexroth family: grammar ID confirmed, parts behind spc/distributor. A10VSO stays family one, but its BOM will be `placeholder` until curated from a catalog on the bench (`self`, validated by a human with a catalog locator). Datasheet "Replaces:" lines are the only public change record → store them as facts.
+- **Danfoss publishes.** Series 90, Char-Lynn 2000/4000, VQ, PVQ40/45: grammar *and* parts on assets.danfoss.com. These are the families that can produce fully-`validated` packets with no placeholders.
+- **Parker D3W** is the cleanest valve family end to end (parts data in on-domain bulletins).
+- **No standalone interchange bulletins exist** for any family; revision history lives in design codes, "Replaces" lines, and TI revision tables. `supersedes` + revision facts is the right model.
+- **Regional datasheet variants** (RE / RE-A / RE-E / RE-P) may differ (ports, units). Grammar provenance must record which one; the A10VSO prototype was built from RE-A.
+
+## Open items (human, ~1 hour)
+
+1. Retrieve RE 92711 (2021-05-17) and RE-A 92711 from the Rexroth Media Directory; record media-ID URLs; diff the two ordering-code tables.
+2. Confirm on-domain copy of RE 23178.
+3. Open each `public` URL above once and fill "Human verified".
+4. The audit's TL;DR associates RE 92714 with both "A10VSO series 32" and "A4VG"; the table says A10VSO series 32. Resolve by opening RE 92714.

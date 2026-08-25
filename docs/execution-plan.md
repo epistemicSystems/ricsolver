@@ -138,9 +138,11 @@ Every stage ends with something demoable and a number. Every sprint has an exit 
 - Resolved-screen layout for `valveService`.
 - Exit: golden tests green; safety test proves a packet cannot issue with an undetermined spool; one real valve resolved on the bench. Curation time recorded and compared with Stage 2.
 
-**Sprint 5.2 — Vickers V10 promoted (3 days).**
-- Prototype grammar re-derived through the pipeline; `cartridgeKit` paradigm; kit-led resolved screen.
-- Exit: golden tests green; kit number resolves with zero `unknown`.
+**Sprint 5.2 — Char-Lynn 2000 series (3 days).** *(Replaces V10 after the source audit: grammar and parts list are both public on the manufacturer domain, with design codes 003/004/005 and explicit non-interchange notes.)*
+- Through the pipeline from AX456267232683en-000101; `piecePart`; three revision directories linked by `supersedes`. This is the revision-handling proof on real data.
+- Exit: golden tests green; a code from design 004 resolves against the 004 directory and the packet names it; zero placeholders in the packet.
+
+**Sprint 5.2b — Vickers VQ (2 days, if time).** `cartridgeKit` from BC440576379238 + AX438768117869; kit-led resolved screen on real data.
 
 **Sprint 5.3 — Paradigm tests and hardening (2 days).**
 - Fixture families for `replaceUnit` and every paradigm; revision tests with a fake superseded family.
@@ -200,6 +202,8 @@ Every stage ends with something demoable and a number. Every sprint has an exit 
 5. Review UI polish (never the pipeline itself).
 
 Never cut: the log, the concierge, the decoder page, golden tests, provenance.
+
+**Demo packet rule (post-audit):** the packet shown on stage is one with zero placeholders. That is either a Danfoss family or A10VSO after its BOM has been curated from a catalog on the bench and human-validated. Decide by Week 9 which.
 
 ---
 

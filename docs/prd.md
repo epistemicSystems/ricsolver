@@ -179,9 +179,10 @@ Predicates are stored as a small declarative expression language over AST attrib
 
 | Family | Status | Grammar source | Parts data | Notes |
 |---|---|---|---|---|
-| Rexroth A10VSO /31 | Confirmed; grammar prototyped | RE 92711 (verify current edition) | TBD | First family; paradigm `piecePart` |
-| Rexroth 4WE 6X (NG6 directional valve) | Proposed second engineering family | RE datasheet for 4WE 6 (verify) | TBD | Public grammar, very high volume, different code shape, paradigm `valveService`, safety-critical spool position |
-| Vickers V10 | Prototyped as generalization check | TBD | TBD | Paradigm `cartridgeKit`; validates the kit-led resolved screen |
+| Rexroth A10VSO /31 | Confirmed; grammar prototyped | RE 92711 / 2021-05-17 (RE-A 92711 04.2017) | gated → self-curated | First family; paradigm `piecePart`; BOM placeholders until curated from catalog |
+| Rexroth 4WE 6X (NG6 directional valve) | Second engineering family | RE 23178 / 2013-06 | gated (complete-valve material nos. public) | Public grammar, very high volume, different code shape, paradigm `valveService`, safety-critical spool position |
+| Char-Lynn 2000 series | Third family (post-audit) | BC453983407117 + parts AX456267232683 (public) | **public** | Paradigm `piecePart`; design codes 003/004/005 → revision handling on real data |
+| Vickers VQ | Kit-paradigm family (post-audit) | BC440576379238 + AX438768117869 (public) | public | Paradigm `cartridgeKit`; replaces V10, whose parts PDFs are off-domain |
 | Danfoss/Sundstrand Series 90 | Proposed parser stress test | TBD | TBD | Long code, many positions, revision-sensitive parts (documented gasket changes) |
 | *Remaining families to ~15–25* | **TBD — from bench log and concierge** | | | Tag each by provenance layer before committing |
 

@@ -1,0 +1,3397 @@
+{
+  "familyId": "danfoss-charlynn-2000-004",
+  "version": "1",
+  "provenance": {
+    "sourceId": "AX456267232683en-000101",
+    "locator": "p. 7 (product numbers) and p. 5 (design code = last 3 digits of the product number); nameplate layout p. 8",
+    "extractedBy": "model",
+    "status": "draft"
+  },
+  "normalize": {
+    "uppercase": true,
+    "collapseWhitespace": true
+  },
+  "positions": [
+    {
+      "id": "product",
+      "label": "Product number",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "104-1001",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1002",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1003",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1004",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1005",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1006",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1007",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1143",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1015",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1016",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1017",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1018",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1019",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1020",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1021",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1227",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1022",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1023",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1024",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1025",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1026",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1027",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1028",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1228",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1029",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1030",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1031",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1032",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1033",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1034",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1035",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1229",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1008",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1009",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1010",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1011",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1012",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1013",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1014",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1226",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1008",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1009",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1010",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1011",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1012",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1013",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1014",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1061",
+          "meaning": "Wheel motor · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1015",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1016",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1017",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1018",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1019",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1020",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1021",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1062",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1022",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1023",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1024",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1025",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1026",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1027",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1028",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1063",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1029",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1030",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1031",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1032",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1033",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1034",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1035",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1096",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1001",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1002",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1003",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1004",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1005",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1006",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1007",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1060",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1008",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1009",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 100 [6.2]; printed \"106-109\" on p. 7 (a digit is missing); 106-1009 per the catalogue product-number chart, BC453983407117en-000104 p. 137, Bearingless row",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1010",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1011",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1012",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1013",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1014",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1015",
+          "meaning": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "staggered",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1037",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1038",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1039",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1040",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1041",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1042",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1043",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1044",
+          "meaning": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1045",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1046",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1047",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1048",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1049",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1050",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1051",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1052",
+          "meaning": "2-bolt SAE A flange · 1 in straight with crosshole shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-straight-crosshole",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1053",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1054",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1055",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1056",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1057",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1058",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1059",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1060",
+          "meaning": "2-bolt SAE A flange · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1061",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1062",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1063",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1064",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1065",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1066",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1067",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1068",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1087",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1088",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1089",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1090",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1091",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1092",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1093",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1094",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1095",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1096",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1097",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1098",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1099",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1100",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1101",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "104-1102",
+          "meaning": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "flange",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1036",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1037",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1038",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1039",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1040",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1041",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1042",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1043",
+          "meaning": "Wheel motor · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-straight",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1044",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1045",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1046",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1047",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1048",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1049",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1050",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1051",
+          "meaning": "Wheel motor · 1 in SAE 6B splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1in-sae6b-splined",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1052",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1053",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1054",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1055",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1056",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1057",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1058",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1059",
+          "meaning": "Wheel motor · 1-1/4 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-straight",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1079",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1080",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1081",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1082",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1083",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1084",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1085",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1086",
+          "meaning": "Wheel motor · 1-1/4 in 14T splined shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-14t-splined",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1071",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1072",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1073",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1074",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1075",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1076",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1077",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "105-1078",
+          "meaning": "Wheel motor · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "wheel",
+            "shaft": "1-1/4in-tapered",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1030",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 80 (4.9 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 80,
+            "displacementIn3": 4.9,
+            "displacementCc": 80.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 80 [4.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1031",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 100 (6.2 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 100,
+            "displacementIn3": 6.2,
+            "displacementCc": 101.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 100 [6.2]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1032",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 130 (8 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 130,
+            "displacementIn3": 8,
+            "displacementCc": 130.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 130 [8]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1033",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 160,
+            "displacementIn3": 9.6,
+            "displacementCc": 158.1
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 160 [9.6]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1034",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 195 (11.9 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 195,
+            "displacementIn3": 11.9,
+            "displacementCc": 194.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 195 [11.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1035",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 245 (14.9 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 245,
+            "displacementIn3": 14.9,
+            "displacementCc": 244.3
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 245 [14.9]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1036",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 306 (18.7 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 306,
+            "displacementIn3": 18.7,
+            "displacementCc": 306.6
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 306 [18.7]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "106-1037",
+          "meaning": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev)",
+          "attrs": {
+            "mounting": "bearingless",
+            "shaft": "none",
+            "ports": "180",
+            "displacementCode": 395,
+            "displacementIn3": 24,
+            "displacementCc": 393.8
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 395 [24]",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "label": "Design code",
+      "separatorBefore": "-",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "004",
+          "meaning": "Design code 004",
+          "attrs": {
+            "designCode": 4
+          },
+          "provenance": {
+            "sourceId": "AX456267232683en-000101",
+            "locator": "p. 5, note above the part-number table",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [],
+  "examples": [
+    {
+      "code": "104-1004-004",
+      "note": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "104-1143-004",
+      "note": "2-bolt SAE A flange · 1 in straight shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "104-1044-004",
+      "note": "2-bolt SAE A flange · 1 in straight shaft · 1-1/16-12 O-ring ports 180° apart · displacement 395 (24 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "104-1098-004",
+      "note": "2-bolt SAE A flange · 1-1/4 in tapered shaft · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "105-1004-004",
+      "note": "Wheel motor · 1-1/4 in tapered shaft · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "105-1063-004",
+      "note": "Wheel motor · 1-1/4 in straight shaft · 7/8-14 O-ring staggered ports · displacement 395 (24 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "106-1011-004",
+      "note": "Bearingless · bearingless · 7/8-14 O-ring staggered ports · displacement 160 (9.6 in³/rev); product number p. 7, design code p. 5"
+    },
+    {
+      "code": "106-1033-004",
+      "note": "Bearingless · bearingless · 1-1/16-12 O-ring ports 180° apart · displacement 160 (9.6 in³/rev); product number p. 7, design code p. 5"
+    }
+  ],
+  "canonical": {}
+}

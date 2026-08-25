@@ -6,6 +6,7 @@
       "Bash(pnpm validate:*)",
       "Bash(pnpm build:*)",
       "Bash(pnpm decode:*)",
+      "Bash(pnpm pipeline:*)",
       "Bash(pnpm --filter @resolver/ui build:*)",
       "Bash(pnpm --filter @resolver/web build:*)",
       "Bash(pnpm exec vitest run:*)",

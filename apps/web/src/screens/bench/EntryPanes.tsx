@@ -1,7 +1,8 @@
 import * as React from "react";
-import type { FamilyBundle } from "@resolver/schemas";
 import { CodeInput, DecodeStrip, FamilyChip, NameplateCapture, SectionHeading, type NameplateCapturePhase } from "@resolver/ui";
+import type { LoadedFamily } from "../../data/families";
 import type { BenchFamily } from "../../data/library";
+import { familyForCode } from "../../lib/route";
 import { countLabel, liveDecode, toSegments } from "../../lib/view";
 
 /**
@@ -60,13 +61,16 @@ export function EntryLeft({ families, note, onUseCode, onPickFamily }: EntryLeft
 }
 
 export interface EntryRightProps {
-  bundle: FamilyBundle;
+  /** Examples and the empty-field decode target; a typed code re-routes to whichever family parses it. */
+  defaultFamily: LoadedFamily;
   onSubmit: (code: string) => void;
 }
 
 /** Entry, right pane: type or paste a code. The strip decodes what is typed before it is submitted. */
-export function EntryRight({ bundle, onSubmit }: EntryRightProps) {
+export function EntryRight({ defaultFamily, onSubmit }: EntryRightProps) {
   const [code, setCode] = React.useState("");
+  const routed = React.useMemo(() => (code.trim() ? (familyForCode(code) ?? defaultFamily) : defaultFamily), [code, defaultFamily]);
+  const bundle = routed.bundle;
   const live = React.useMemo(() => liveDecode(bundle, code), [bundle, code]);
   return (
     <>
@@ -75,6 +79,7 @@ export function EntryRight({ bundle, onSubmit }: EntryRightProps) {
           <SectionHeading trailing={<span className="font-mono text-xs tabular-nums text-muted-foreground">{countLabel(live.packet.candidateCount)}</span>}>
             Decode
           </SectionHeading>
+          <p className="font-mono text-xs text-muted-foreground">{bundle.family.displayName}</p>
           <DecodeStrip size="lg" segments={toSegments(bundle, live.packet, live.diagnostics)} />
         </section>
       )}

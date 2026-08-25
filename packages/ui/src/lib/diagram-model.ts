@@ -40,5 +40,7 @@ export interface DiagramPart {
 export interface DiagramModel {
   familyId: string;
   axis?: "x";
+  /** Text cast into the housing, drawn once on the largest part; `buildDiagramSvg`'s `stamp` option overrides it. */
+  stamp?: string;
   parts: DiagramPart[];
 }

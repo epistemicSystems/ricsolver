@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ordering-replacement-parts",
+    "title": "Ordering replacement parts for Char-Lynn motors (product number, date code, part name, part number, quantity)",
+    "sourceId": "AX456267232683en-000101",
+    "locator": "p. 8",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 8",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

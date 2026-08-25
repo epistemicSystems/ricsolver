@@ -17,6 +17,7 @@ pnpm test                          # Vitest projects: core (node) + ui (jsdom); 
 pnpm typecheck                     # root tsc + packages/ui + apps/web
 pnpm build                         # packages/ui/dist then apps/web/dist
 pnpm decode <familyId> "<code>"    # bench CLI: decode strip, diagnostics, candidate count
+pnpm pipeline:charlynn-2000        # regenerate data/families/danfoss-charlynn-2000-* from the transcribed tables
 pnpm dev                           # the bench at :5173 (builds @resolver/ui first)
 pnpm storybook                     # component catalog at :6006
 pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # one file
@@ -29,6 +30,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 | `packages/schemas` | Zod schemas — the single definition of every concept — plus `checkBundle` / `checkDiagram` cross-file checks |
 | `packages/core` | Pure resolver: `parse`, `print`, `narrow`, `select`, `resolve`, facts. `browser.ts` is the barrel without Node loaders |
 | `packages/ui` | Design system `@resolver/ui`; synced to claude.ai/design. See `packages/ui/CLAUDE.md` |
+| `packages/pipeline` | Curation pipeline: document → draft family data with provenance. Today one deterministic generator per transcribed family |
 | `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
 | `data/families/<id>/` | One directory per (family, revision). See `data/families/CLAUDE.md` before authoring |
 | `tests/` | Engine tests: goldens (from `grammar.examples`), round-trip, constraints, narrowing, safety, facts |

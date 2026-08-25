@@ -1,0 +1,279 @@
+[
+  {
+    "id": "mounting",
+    "targets": [
+      "product"
+    ],
+    "question": "How does the motor mount?",
+    "howTo": "Look at the front flange. 2-bolt SAE A: two bolt holes on a 106.4 mm [4.19 in] bolt circle around an 82.6 mm [3.25 in] pilot. Wheel motor: four bolt holes on a 147.6 mm [5.81 in] bolt circle, 108.0 mm [4.25 in] pilot, with a rear mount pilot. Bearingless: no bearing housing — the motor bolts to a separate mounting flange (item 21).",
+    "diagramAnchor": "anchor-mount",
+    "answers": [
+      {
+        "label": "2-bolt SAE A flange",
+        "implies": {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "flange"
+          ]
+        }
+      },
+      {
+        "label": "Wheel motor (4-bolt)",
+        "implies": {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "wheel"
+          ]
+        }
+      },
+      {
+        "label": "Bearingless",
+        "implies": {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "BC453983407117en-000104",
+      "locator": "p. 138, Mounting type codes AC (standard 2 bolt, SAE A), AB (wheel), AD (bearingless)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "shaft",
+    "targets": [
+      "product"
+    ],
+    "question": "Which output shaft does it have?",
+    "howTo": "Measure the shaft diameter and look at the end. 1 in [25.4 mm] straight with a woodruff key (code 01); 1 in SAE 6B splined per SAE J499 (code 05); 1-1/4 in [31.75 mm] straight with a 5/16 in square key (code 02); 1-1/4 in 14-tooth 12/24 DP splined (code 04); 1-1/4 in tapered per SAE J501 with a slotted hex nut (code 03). A 1 in straight shaft with a cross-drilled hole is the crosshole variant.",
+    "diagramAnchor": "anchor-shaft",
+    "answers": [
+      {
+        "label": "1 in straight (woodruff key)",
+        "implies": {
+          "attr": [
+            "product",
+            "shaft",
+            "eq",
+            "1in-straight"
+          ]
+        }
+      },
+      {
+        "label": "1 in straight with crosshole",
+        "implies": {
+          "attr": [
+            "product",
+            "shaft",
+            "eq",
+            "1in-straight-crosshole"
+          ]
+        }
+      },
+      {
+        "label": "1 in SAE 6B splined",
+        "implies": {
+          "attr": [
+            "product",
+            "shaft",
+            "eq",
+            "1in-sae6b-splined"
+          ]
+        }
+      },
+      {
+        "label": "1-1/4 in straight (square key)",
+        "implies": {
+          "attr": [
+            "product",
+            "shaft",
+            "eq",
+            "1-1/4in-straight"
+          ]
+        }
+      },
+      {
+        "label": "1-1/4 in 14-tooth splined",
+        "implies": {
+          "attr": [
+            "product",
+            "shaft",
+            "eq",
+            "1-1/4in-14t-splined"
+          ]
+        }
+      },
+      {
+        "label": "1-1/4 in tapered (slotted hex nut)",
+        "implies": {
+          "attr": [
+            "product",
+            "shaft",
+            "eq",
+            "1-1/4in-tapered"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "BC453983407117en-000104",
+      "locator": "pp. 130–131, Shafts (codes 01, 02, 03, 04, 05)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "ports",
+    "targets": [
+      "product"
+    ],
+    "question": "Which ports are on the valve housing?",
+    "howTo": "Staggered: two 7/8-14 UNF-2B SAE O-ring ports offset from each other on the same face (code AA). 180° apart: two 1-1/16-12 UN-2B SAE O-ring ports on opposite faces of the housing (code AF).",
+    "diagramAnchor": "anchor-ports",
+    "answers": [
+      {
+        "label": "7/8-14 O-ring, staggered",
+        "implies": {
+          "attr": [
+            "product",
+            "ports",
+            "eq",
+            "staggered"
+          ]
+        }
+      },
+      {
+        "label": "1-1/16-12 O-ring, 180° apart",
+        "implies": {
+          "attr": [
+            "product",
+            "ports",
+            "eq",
+            "180"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "BC453983407117en-000104",
+      "locator": "pp. 134–135, Ports (codes AA, AF)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "displacement",
+    "targets": [
+      "product"
+    ],
+    "question": "What is the displacement?",
+    "howTo": "Read the displacement from the product number if the digits are legible. Otherwise measure the Geroler (item 24) width: 0.701 in for 80 [4.9 in³/rev], 0.884 in for 100, 1.137 in for 130 or 160, 1.402 in for 195, 1.758 in for 245, 2.206 in for 306, 2.833 in for 395.",
+    "diagramAnchor": "anchor-geroler",
+    "answers": [
+      {
+        "label": "80 (4.9 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            80
+          ]
+        }
+      },
+      {
+        "label": "100 (6.2 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            100
+          ]
+        }
+      },
+      {
+        "label": "130 (8 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            130
+          ]
+        }
+      },
+      {
+        "label": "160 (9.6 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            160
+          ]
+        }
+      },
+      {
+        "label": "195 (11.9 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            195
+          ]
+        }
+      },
+      {
+        "label": "245 (14.9 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            245
+          ]
+        }
+      },
+      {
+        "label": "306 (18.7 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            306
+          ]
+        }
+      },
+      {
+        "label": "395 (24 in³/rev)",
+        "implies": {
+          "attr": [
+            "product",
+            "displacementCode",
+            "eq",
+            395
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, length column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

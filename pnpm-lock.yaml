@@ -97,6 +97,19 @@ importers:
         specifier: workspace:*
         version: link:../schemas
 
+  packages/pipeline:
+    dependencies:
+      '@resolver/schemas':
+        specifier: workspace:*
+        version: link:../schemas
+    devDependencies:
+      tsx:
+        specifier: ^4.19.0
+        version: 4.23.12
+      typescript:
+        specifier: ^5.7.0
+        version: 5.9.3
+
   packages/schemas:
     dependencies:
       zod:

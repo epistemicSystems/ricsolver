@@ -1,0 +1,276 @@
+{
+  "familyId": "danfoss-charlynn-2000-005",
+  "axis": "x",
+  "stamp": "2000",
+  "provenance": {
+    "sourceId": "AX456267232683en-000101",
+    "locator": "p. 4, 2000 series exploded view — schematic re-model along the shaft axis, geometry not to scale",
+    "extractedBy": "model",
+    "status": "draft"
+  },
+  "parts": [
+    {
+      "id": "shaft",
+      "label": "Output shaft (items 7–12 by type)",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.12,
+        "len": 0.8
+      },
+      "x": -1.1,
+      "ex": -1.75,
+      "anchor": "shaft"
+    },
+    {
+      "id": "dust-seal",
+      "itemNo": "1",
+      "label": "Dust seal",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.2,
+        "tube": 0.02
+      },
+      "x": -0.66,
+      "ex": -1.15,
+      "callout": {
+        "dx": -0.25,
+        "dy": -0.7
+      }
+    },
+    {
+      "id": "bearing-housing",
+      "label": "Bearing housing (item 2 flange / 3 wheel)",
+      "primitive": {
+        "shape": "box",
+        "w": 0.55,
+        "h": 0.9,
+        "d": 0.9
+      },
+      "x": -0.35,
+      "ex": -0.75,
+      "anchor": "mount"
+    },
+    {
+      "id": "shaft-seal",
+      "itemNo": "6",
+      "label": "Shaft seal",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.19,
+        "tube": 0.03
+      },
+      "x": -0.04,
+      "ex": -0.3,
+      "callout": {
+        "dx": 0,
+        "dy": -0.75
+      }
+    },
+    {
+      "id": "wear-plate",
+      "itemNo": "19",
+      "label": "Wear plate",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.36,
+        "len": 0.05
+      },
+      "x": 0.06,
+      "ex": -0.08,
+      "callout": {
+        "dx": 0.05,
+        "dy": 0.8
+      }
+    },
+    {
+      "id": "drive",
+      "itemNo": "22",
+      "label": "Drive",
+      "primitive": {
+        "shape": "spline",
+        "r": 0.09,
+        "len": 0.5,
+        "teeth": 12
+      },
+      "x": 0.32,
+      "ex": 0.22,
+      "callout": {
+        "dx": -0.1,
+        "dy": -0.85
+      }
+    },
+    {
+      "id": "geroler",
+      "itemNo": "24",
+      "label": "Geroler",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.38,
+        "tube": 0.12
+      },
+      "x": 0.4,
+      "ex": 0.62,
+      "anchor": "geroler",
+      "callout": {
+        "dx": 0.15,
+        "dy": 0.85
+      }
+    },
+    {
+      "id": "valve-drive",
+      "itemNo": "25",
+      "label": "Valve drive",
+      "primitive": {
+        "shape": "spline",
+        "r": 0.08,
+        "len": 0.35,
+        "teeth": 12
+      },
+      "x": 0.66,
+      "ex": 1.05,
+      "callout": {
+        "dx": 0,
+        "dy": -0.8
+      }
+    },
+    {
+      "id": "valve-plate",
+      "itemNo": "26",
+      "label": "Valve plate",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.32,
+        "len": 0.05
+      },
+      "x": 0.76,
+      "ex": 1.3,
+      "callout": {
+        "dx": 0.1,
+        "dy": 0.8
+      }
+    },
+    {
+      "id": "valve",
+      "itemNo": "28",
+      "label": "Valve",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.3,
+        "len": 0.14
+      },
+      "x": 0.9,
+      "ex": 1.6,
+      "callout": {
+        "dx": 0.1,
+        "dy": -0.85
+      }
+    },
+    {
+      "id": "balance-ring",
+      "itemNo": "29",
+      "label": "Balance ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.24,
+        "tube": 0.04
+      },
+      "x": 1.02,
+      "ex": 1.85,
+      "callout": {
+        "dx": 0.15,
+        "dy": 0.8
+      }
+    },
+    {
+      "id": "valve-housing",
+      "label": "Valve housing (item 35 or 36 by ports)",
+      "primitive": {
+        "shape": "box",
+        "w": 0.55,
+        "h": 0.85,
+        "d": 0.85
+      },
+      "x": 1.35,
+      "ex": 2.35,
+      "anchor": "ports"
+    },
+    {
+      "id": "port-a",
+      "label": "Port A",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.1,
+        "len": 0.16
+      },
+      "x": 1.35,
+      "ex": 2.35,
+      "attachedTo": "valve-housing",
+      "offset": [
+        0.06,
+        0.2,
+        0.45
+      ]
+    },
+    {
+      "id": "port-b",
+      "label": "Port B",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.1,
+        "len": 0.16
+      },
+      "x": 1.35,
+      "ex": 2.35,
+      "attachedTo": "valve-housing",
+      "offset": [
+        -0.06,
+        -0.2,
+        0.45
+      ]
+    },
+    {
+      "id": "plug",
+      "itemNo": "37",
+      "label": "Plug assembly",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.06,
+        "len": 0.14
+      },
+      "x": 1.35,
+      "ex": 2.35,
+      "attachedTo": "valve-housing",
+      "offset": [
+        0.15,
+        -0.42,
+        0.1
+      ],
+      "callout": {
+        "dx": 0.3,
+        "dy": 0.7
+      }
+    },
+    {
+      "id": "bolt",
+      "itemNo": "34",
+      "label": "Bolt (4)",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.03,
+        "len": 1.3
+      },
+      "x": 1.5,
+      "ex": 2.9,
+      "attachedTo": "valve-housing",
+      "offset": [
+        0.9,
+        0.36,
+        0.36
+      ],
+      "callout": {
+        "dx": 0.35,
+        "dy": -0.75
+      }
+    }
+  ]
+}

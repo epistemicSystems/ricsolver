@@ -8,6 +8,7 @@ import type { Evidence, FamilyBundle, Grammar } from "@resolver/schemas";
 
 const families = loadAllFamilies("data/families");
 const fx = loadFamily("data/families/fixture-tiny");
+const charlynn = loadFamily("data/families/danfoss-charlynn-2000-005");
 
 // ---------------------------------------------------------------------------
 // F11: every datasheet example is a passing golden test — for every family.
@@ -172,6 +173,43 @@ describe("fail-narrow", () => {
 // ---------------------------------------------------------------------------
 // Fact store: provenance is a query; revision diff is set difference.
 // ---------------------------------------------------------------------------
+describe("fail-narrow on attribute discriminators (Char-Lynn 2000)", () => {
+  // Every Char-Lynn discriminator targets the one `product` position and splits it by attribute
+  // (mounting, shaft, ports, displacement). An answered one must never be asked again.
+  it("never repeats a question and converges on one product number", () => {
+    const log: Evidence[] = [];
+    const asked: string[] = [];
+    for (let step = 0; step < 10; step++) {
+      const pkt = resolve(charlynn, log);
+      if (pkt.status === "resolved") break;
+      expect(pkt.next).not.toBeNull();
+      expect(asked).not.toContain(pkt.next!.id);
+      asked.push(pkt.next!.id);
+      log.push(answerEvidence(`a${step}`, pkt.next!, pkt.next!.answers[0]!.label));
+    }
+    const final = resolve(charlynn, log);
+    expect(final.status).toBe("resolved");
+    expect(final.candidateCount).toBe(1);
+    expect(asked.length).toBeLessThanOrEqual(4);
+    expect(final.replacementCode).toMatch(/^10[456]-\d{4}-005$/);
+  });
+
+  it("after the mounting is known, the mounting question is spent", () => {
+    const mounting = charlynn.discriminators.find((d) => d.id === "mounting")!;
+    const pkt = resolve(charlynn, [answerEvidence("m", mounting, "Wheel motor (4-bolt)")]);
+    expect(pkt.next?.id).not.toBe("mounting");
+    expect(pkt.candidateCount).toBe(80); // 10 wheel-motor rows × 8 displacements
+  });
+
+  it("a full product number resolves to that design's parts", () => {
+    const pkt = resolve(charlynn, [codeEvidence("e", "105-1005-005")]);
+    expect(pkt.status).toBe("resolved");
+    expect(pkt.selection.bom.map((l) => l.partNo)).toEqual(expect.arrayContaining(["8536", "7404-5", "14392-6", "14163", "21371-5", "8789-5", "8433", "14384-9", "8355"]));
+    expect(pkt.selection.bom.map((l) => l.partNo)).not.toContain("8537"); // flange housing
+    expect(pkt.selection.kits.map((k) => k.partNo).sort()).toEqual(["61247", "61252"]);
+  });
+});
+
 describe("fact store", () => {
   it("every fact carries provenance and provenance is queryable per entity", () => {
     const fs = compileFacts(fx);

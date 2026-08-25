@@ -19,6 +19,12 @@ tiny and never make it resemble a real part number.
 
 `pnpm validate` must pass before anything ships: schemas, `checkBundle` (every predicate references real positions/tokens, kits include real items), `checkDiagram` (callouts are BOM items, anchors match discriminators).
 
+## Generated families
+
+`danfoss-charlynn-2000-{003,004,005}` are emitted by `pnpm pipeline:charlynn-2000` from the tables transcribed in
+`packages/pipeline/src/charlynn-2000.ts`; edit the generator, not the JSON, and re-run it. Each directory's
+`sources/README.md` lists the documents, pages, and the misprints that were recorded rather than corrected.
+
 ## Provenance rules
 
 - Every token, constraint, BOM line, kit, procedure, and discriminator carries `provenance` — `sourceId` + `locator` ("p. 12, table 3"), `extractedBy`, `status`.

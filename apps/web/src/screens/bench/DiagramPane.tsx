@@ -28,8 +28,8 @@ const DIAGRAM_HEIGHT = "calc(100vh - 320px)";
 export function DiagramPane({ family, packet, state, failedItems, selectedItem, onSelect, markMode, onToggleMarkMode, onToggleFailed, anchor }: DiagramPaneProps) {
   const { bundle, diagram } = family;
   const svg = React.useMemo(
-    () => (diagram ? buildDiagramSvg(diagram, { mode: "isometric", stamp: bundle.family.series }) : family.diagramSvg),
-    [diagram, family.diagramSvg, bundle.family.series],
+    () => (diagram ? buildDiagramSvg(diagram, { mode: "isometric" }) : family.diagramSvg),
+    [diagram, family.diagramSvg],
   );
   const [viewMode, setViewMode] = React.useState<"2d" | "3d">("2d");
   const threeAvailable = features.threeView && diagram !== null;

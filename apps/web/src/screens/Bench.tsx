@@ -7,6 +7,7 @@ import { families, type LoadedFamily } from "../data/families";
 import { benchFamilies, type BenchFamily } from "../data/library";
 import { downloadJson } from "../lib/export";
 import { newId } from "../lib/ids";
+import { currentFamilies, familyForCode } from "../lib/route";
 import { useSession } from "../lib/useSession";
 import { benchState, exportFileName, toBomRows, type BenchState, type Derived } from "../lib/view";
 import { useSessionStore, type Session } from "../store/session";
@@ -28,7 +29,7 @@ export function BenchScreen({ packetRoute = false }: { packetRoute?: boolean }) 
   const { sessionId } = useParams();
   const { session, family, derived } = useSession(sessionId);
   if (sessionId && (!session || !family || !derived)) return <Navigate to="/" replace />;
-  const bench = family ?? families[0];
+  const bench = family ?? currentFamilies[0] ?? families[0];
   if (!bench) return <p className="p-4 text-sm text-muted-foreground">No family data is bundled with this build.</p>;
   return <BenchSession key={session?.id ?? "entry"} session={session} family={bench} derived={derived} packetRoute={packetRoute} />;
 }
@@ -73,7 +74,12 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
   }, [state]);
 
   const begin = (familyId: string, evidence: Evidence[]) => navigate(`/session/${start(familyId, evidence)}`);
-  const add = (evidence: Evidence) => (session ? append(session.id, evidence) : begin(bundle.family.familyId, [evidence]));
+  /** In a session, evidence appends to it; on entry, a code picks its family (design code → revision directory) and starts one. */
+  const add = (evidence: Evidence) => {
+    if (session) return append(session.id, evidence);
+    const target = typeof evidence.raw === "string" ? familyForCode(evidence.raw) : undefined;
+    return begin((target ?? family).bundle.family.familyId, [evidence]);
+  };
 
   const submitCode = (code: string) => add(codeEvidence(newId(), code));
   const useOcr = (text: string) => add({ ...codeEvidence(newId(), text, "ocr"), confidence: OCR_STUB_CONFIDENCE });
@@ -126,7 +132,7 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
 
   let right: React.ReactNode;
   if (state === "entry" || !session || !derived || !packet) {
-    right = <EntryRight bundle={bundle} onSubmit={submitCode} />;
+    right = <EntryRight defaultFamily={family} onSubmit={submitCode} />;
   } else if (state === "resolving") {
     right = (
       <ResolvingRight

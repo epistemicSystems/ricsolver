@@ -179,6 +179,7 @@ export const familyChips: Pick<FamilyChipProps, "displayName" | "manufacturer" |
 export const diagramModel: DiagramModel = {
   familyId: "fixture-tiny",
   axis: "x",
+  stamp: "FX",
   parts: [
     { id: "shaft", label: "Drive shaft", primitive: { shape: "cylinder", r: 0.11, len: 0.9 }, x: -1.15, ex: -1.9, anchor: "shaft" },
     { id: "rotation-arc", label: "Rotation", primitive: { shape: "ring", r: 0.2, tube: 0.02 }, x: -1.49, ex: -2.24, safety: true, attachedTo: "shaft", offset: [-0.34, 0, 0] },

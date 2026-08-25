@@ -1,5 +1,6 @@
 import type { RepairParadigm } from "@resolver/schemas";
 import { families } from "./families";
+import { currentFamilies } from "../lib/route";
 
 /** A family chip on the entry pane: loaded on this bench (has a `familyId`) or waiting in the library. */
 export interface BenchFamily {
@@ -20,7 +21,7 @@ const library: BenchFamily[] = [
 ];
 
 export const benchFamilies: BenchFamily[] = [
-  ...families.map((f) => ({
+  ...currentFamilies.map((f) => ({
     key: f.bundle.family.familyId,
     familyId: f.bundle.family.familyId,
     displayName: f.bundle.family.displayName,

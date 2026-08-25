@@ -12,7 +12,7 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 |---|---|---|---|---|---|---|---|---|
 | rexroth-a10vso-31 | Bosch Rexroth A10VSO series 31 | RE 92711 / 2021-05-17 (RE-A 92711 04.2017 Americas) | id-only | id-only (RE 92701-01-B install only; no public teardown) | gated (spc portal) → self | self | piecePart | |
 | rexroth-4we-6x | Bosch Rexroth 4WE 6, series 6X | RE 23178 / 2013-06 (older RA 23178/04.04) | id-only | — (serviced by replacement) | gated; complete-valve material nos. in datasheet | self | valveService | |
-| danfoss-charlynn-2000 | Char-Lynn 2000 series Geroler motors | BC453983407117en-000104 (LSHT guide) | public | public (in parts list) | **public** AX456267232683en-000101, design codes 003/004/005 | — | piecePart | |
+| danfoss-charlynn-2000-{003,004,005} | Char-Lynn 2000 series Geroler motors | BC453983407117en-000104 (LSHT guide) | public | public (in parts list) | **public** AX456267232683en-000101, design codes 003/004/005 | — | piecePart | **curated (draft) 2026-08-25** from both on-domain PDFs by `pnpm pipeline:charlynn-2000`; human validation pending |
 | danfoss-charlynn-4000 | Char-Lynn 4000 series | same guide | public | public | **public** AX439462038017en-000101 | — | piecePart | |
 | danfoss-series-90 | Danfoss Series 90 pumps | BC152886483413en-000912 (Jan 2026) | **public** | public | public (parts/service on assets.danfoss.com) | — | piecePart | |
 | vickers-v10-v20 | Vickers V10/V20 (Danfoss-hosted) | BC443078226453en-000101 (legacy Doc 698) | **public** | id-only (M-2005-S, M-2004-S) | id-only (in service data; PDFs off-domain) | — | cartridgeKit | |

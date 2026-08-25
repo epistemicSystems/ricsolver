@@ -1,0 +1,17 @@
+{
+  "name": "@resolver/pipeline",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Curation pipeline: documents in, draft family data with provenance out. Today: deterministic transcription generators; model-assisted extraction follows (TDD §7.2).",
+  "scripts": {
+    "charlynn-2000": "tsx src/charlynn-2000.ts"
+  },
+  "dependencies": {
+    "@resolver/schemas": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

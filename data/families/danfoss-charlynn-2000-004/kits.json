@@ -1,0 +1,62 @@
+[
+  {
+    "kitId": "seal-kit",
+    "partNo": "61252",
+    "name": "Seal kit — contains all seals for standard and wheel motors",
+    "includes": [],
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, seal kits",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "seal-kit-bearingless",
+    "partNo": "61202",
+    "name": "Bearingless motor seal kit — all seals except shaft seal and dust seal",
+    "includes": [],
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "eq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, seal kits",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "seal-kit-viton",
+    "partNo": "61247",
+    "name": "Viton seal kit — all seals for standard and wheel motors (Viton option; not encoded in the product number)",
+    "includes": [],
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, seal kits",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

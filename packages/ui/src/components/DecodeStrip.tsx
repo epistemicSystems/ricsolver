@@ -33,6 +33,9 @@ export interface DecodeSegment {
   message?: string;
 }
 
+/** Holes with more legal tokens than this show a count instead of the list; the picker still lists them all. */
+const DOMAIN_PREVIEW = 8;
+
 export interface DecodeStripProps {
   segments: DecodeSegment[];
   /** Called when the user picks a token for a hole. Omit to render read-only. */
@@ -145,7 +148,9 @@ function Segment({ segment: s, onPick, showLabel, size }: { segment: DecodeSegme
       )}
       {determined && s.meaning && <span className="max-w-[9rem] text-center text-xs text-foreground/80">{s.meaning}</span>}
       {!determined && domain.length > 0 && (
-        <span className="max-w-[9rem] text-center font-mono text-[11px] text-muted-foreground">{domain.map((d) => d.value).join(" · ")}</span>
+        <span className="max-w-[9rem] text-center font-mono text-[11px] text-muted-foreground">
+          {domain.length > DOMAIN_PREVIEW ? `${domain.length} possible` : domain.map((d) => d.value).join(" · ")}
+        </span>
       )}
       {s.message && <span className="max-w-[10rem] text-center text-[11px] text-destructive">{s.message}</span>}
     </div>

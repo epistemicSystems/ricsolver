@@ -102,25 +102,36 @@ export function requiredSet(b: FamilyBundle, ast: Ast, sel: Selection): Set<stri
   return req;
 }
 
-/** Two-tier ranking: safety-critical first, then greatest reduction of the required set. */
+/**
+ * Two-tier ranking (TDD §4.3): any discriminator that targets an undetermined safety-critical
+ * position first; then the one whose worst answer leaves the fewest candidates over the required
+ * set. A discriminator with fewer than two answers still consistent with the domains can no
+ * longer split anything — an attribute-level question already answered, for instance — and is
+ * skipped, so the same question is never asked twice.
+ */
 export function nextDiscriminator(b: FamilyBundle, ast: Ast, required: Set<string>): Discriminator | null {
   const open = new Set(holes(ast).filter((h) => required.has(h)));
   if (open.size === 0) return null;
   const safety = new Set(b.grammar.positions.filter((p) => p.safetyCritical).map((p) => p.id));
-  const score = (d: Discriminator): [number, number] => {
+  const score = (d: Discriminator): [number, number] | null => {
     const hits = d.targets.filter((t) => open.has(t));
-    if (hits.length === 0) return [-1, -1];
+    if (hits.length === 0) return null;
+    const remaining = d.answers.map((a) => candidateCount(settle(constrainByExpr(ast, a.implies)), required)).filter((n) => n > 0);
+    if (remaining.length < 2) return null;
     const safe = hits.some((t) => safety.has(t)) ? 1 : 0;
-    // Expected reduction: sum of remaining domain sizes over targeted open positions.
-    const reduction = hits.reduce((n, t) => { const s = ast[t]; return n + (s && !isDetermined(s) ? s.domain.length : 0); }, 0);
-    return [safe, reduction];
+    return [safe, -Math.max(...remaining)];
   };
-  let best: Discriminator | null = null, bestScore: [number, number] = [-1, -1];
+  let best: Discriminator | null = null;
+  let bestScore: [number, number] = [-1, -Infinity];
   for (const d of b.discriminators) {
     const sc = score(d);
-    if (sc[0] > bestScore[0] || (sc[0] === bestScore[0] && sc[1] > bestScore[1])) { best = d; bestScore = sc; }
+    if (!sc) continue;
+    if (sc[0] > bestScore[0] || (sc[0] === bestScore[0] && sc[1] > bestScore[1])) {
+      best = d;
+      bestScore = sc;
+    }
   }
-  return bestScore[0] < 0 ? null : best;
+  return best;
 }
 
 export type RepairPacket = {

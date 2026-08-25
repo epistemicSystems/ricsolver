@@ -15,7 +15,7 @@ export type DiagramSvgMode = "flat" | "isometric";
 export interface DiagramSvgOptions {
   /** Default `isometric`. */
   mode?: DiagramSvgMode;
-  /** Text cast into the housing, e.g. the series mark `"FX"`. */
+  /** Text cast into the housing, e.g. the series mark `"FX"`. Defaults to the model's `stamp`. Drawn once, on the largest part. */
   stamp?: string;
   /** Namespaces the `<defs>` ids so several diagrams can share a page. Default `"fx"`. */
   idPrefix?: string;
@@ -53,7 +53,7 @@ const n = (v: number): string => v.toFixed(0);
 
 export function buildDiagramSvg(diagram: DiagramModel, options: DiagramSvgOptions = {}): string {
   const mode = options.mode ?? "isometric";
-  const stamp = options.stamp ?? "";
+  const stamp = options.stamp ?? diagram.stamp ?? "";
   const id = options.idPrefix ?? "fx";
   const animate = options.animate ?? true;
   const iso = mode === "isometric";
@@ -73,6 +73,7 @@ export function buildDiagramSvg(diagram: DiagramModel, options: DiagramSvgOption
     placed.set(part.id, { part, pos, ...extent(part.primitive) });
   }
   const all = [...placed.values()];
+  const stampedId = all.filter((p) => p.part.primitive.shape === "box").sort((a, b) => b.rad - a.rad)[0]?.part.id;
 
   let minU = Infinity;
   let maxU = -Infinity;
@@ -172,7 +173,7 @@ export function buildDiagramSvg(diagram: DiagramModel, options: DiagramSvgOption
       o.push(`<rect x="${n(xs)}" y="0" width="${n(xe - xs)}" height="${n(ry)}" fill="${big ? d2 : d3}" opacity="${big ? "0.5" : "0.4"}"/>`);
       o.push(`<ellipse cx="${n(xe)}" cy="0" rx="${n(rx)}" ry="${n(ry)}" class="${cls}"/>`);
       o.push(`<ellipse cx="${n(xe)}" cy="0" rx="${n(rx)}" ry="${n(ry)}" fill="${d2}" opacity="0.35"/>`);
-      if (big && stamp) {
+      if (big && stamp && part.id === stampedId) {
         o.push(`<text transform="translate(${n((xs + xe) / 2)},14) rotate(${-angle})" text-anchor="middle" class="rs-stamp">${esc(stamp)}</text>`);
       }
     } else {

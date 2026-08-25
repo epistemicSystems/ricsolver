@@ -1,0 +1,1585 @@
+[
+  {
+    "itemNo": "1",
+    "partNo": "9121-1",
+    "desc": "Dust seal",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 1, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "2",
+    "partNo": "8537",
+    "desc": "Bearing housing",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "eq",
+        "flange"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 2, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "3",
+    "partNo": "8536",
+    "desc": "Bearing housing",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "eq",
+        "wheel"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 3, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "4",
+    "partNo": "9022-6",
+    "desc": "Seal, 3in ID",
+    "qty": 3,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 4, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "4",
+    "partNo": "9022-6",
+    "desc": "Seal, 3in ID",
+    "qty": 2,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "eq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 4, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "5",
+    "partNo": "7382",
+    "desc": "Back-up washer",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 5, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "6",
+    "partNo": "9057-9",
+    "desc": "Shaft seal",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 6, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "6a",
+    "partNo": "9117-4",
+    "desc": "Shaft seal, Viton",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 6a, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Viton option — alternative to item 6; the seal material is not encoded in the product number."
+  },
+  {
+    "itemNo": "7",
+    "partNo": "7404-1",
+    "desc": "Shaft and bearing kit (1in straight)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1in-straight"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 7, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Order 61203 bearing spacer kit when replacing the shaft and bearing kit. (footnote 2, p. 6)"
+  },
+  {
+    "itemNo": "8",
+    "partNo": "7404-6",
+    "desc": "Shaft and bearing kit (1in w/crosshole)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1in-straight-crosshole"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 8, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Order 61203 bearing spacer kit when replacing the shaft and bearing kit. (footnote 2, p. 6)"
+  },
+  {
+    "itemNo": "9",
+    "partNo": "7404-2",
+    "desc": "Shaft and bearing kit (1in splined)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1in-sae6b-splined"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 9, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Order 61203 bearing spacer kit when replacing the shaft and bearing kit. (footnote 2, p. 6)"
+  },
+  {
+    "itemNo": "10",
+    "partNo": "7404-3",
+    "desc": "Shaft and bearing kit (1-1/4in straight)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1-1/4in-straight"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 10, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Order 61203 bearing spacer kit when replacing the shaft and bearing kit. (footnote 2, p. 6)"
+  },
+  {
+    "itemNo": "11",
+    "partNo": "7404-4",
+    "desc": "Shaft and bearing kit (1-1/4in splined)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1-1/4in-14t-splined"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 11, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Order 61203 bearing spacer kit when replacing the shaft and bearing kit. (footnote 2, p. 6)"
+  },
+  {
+    "itemNo": "12",
+    "partNo": "7404-5",
+    "desc": "Shaft and bearing kit (1-1/4in tapered)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1-1/4in-tapered"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 12, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "Order 61203 bearing spacer kit when replacing the shaft and bearing kit. (footnote 2, p. 6)"
+  },
+  {
+    "itemNo": "13",
+    "partNo": "14392-8",
+    "desc": "Key (for straight shaft no. 10)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1-1/4in-straight"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 13, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "14",
+    "partNo": "14193",
+    "desc": "Key (for straight shaft no. 7)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1in-straight"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 14, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "15",
+    "partNo": "14392-6",
+    "desc": "Key (for tapered shaft no. 12)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1-1/4in-tapered"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 15, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "16",
+    "partNo": "14163",
+    "desc": "Hex nut (for tapered shaft no. 12)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "shaft",
+        "eq",
+        "1-1/4in-tapered"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 16, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "18",
+    "partNo": "9050",
+    "desc": "Shaft face seal",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 18, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "19",
+    "partNo": "7390",
+    "desc": "Wear plate",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "neq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 19, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "20",
+    "partNo": "15127",
+    "desc": "O-ring seal, 1-1/2in ID",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "eq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 20, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "21",
+    "partNo": "8055",
+    "desc": "Mounting flange",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "mounting",
+        "eq",
+        "bearingless"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 21, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-4",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        8
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 8 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-8",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        24
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 24 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-9",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        4.9
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 4.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-10",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        6.2
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 6.2 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-4",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        9.6
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 9.6 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-5",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        11.9
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 11.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-6",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        14.9
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 14.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "21371-7",
+    "desc": "Drive",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        18.7
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Drive (no. 22) table, design 005 column, displacement 18.7 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "23",
+    "partNo": "15006",
+    "desc": "O-ring seal, 5/16in ID",
+    "qty": 3,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 23, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-3",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        8
+      ]
+    },
+    "notes": "Length 1.137 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 8 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-8",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        24
+      ]
+    },
+    "notes": "Length 2.833 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 24 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-1",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        4.9
+      ]
+    },
+    "notes": "Length 0.701 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 4.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-2",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        6.2
+      ]
+    },
+    "notes": "Length 0.884 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 6.2 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-4",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        9.6
+      ]
+    },
+    "notes": "Length 1.137 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 9.6 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-5",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        11.9
+      ]
+    },
+    "notes": "Length 1.402 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 11.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-6",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        14.9
+      ]
+    },
+    "notes": "Length 1.758 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 14.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "8789-7",
+    "desc": "Geroler",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "displacementIn3",
+        "eq",
+        18.7
+      ]
+    },
+    "notes": "Length 2.206 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Geroler (no. 24) table, displacement 18.7 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "25",
+    "partNo": "8433",
+    "desc": "Valve drive",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 25, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "26",
+    "partNo": "8432",
+    "desc": "Valve plate",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 26, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "27",
+    "partNo": "9022-2",
+    "desc": "Seal, 2-5/8in ID",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 27, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "28",
+    "partNo": "8435",
+    "desc": "Valve",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, item 28, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "29",
+    "partNo": "8915",
+    "desc": "Balance ring",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 29, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "30",
+    "partNo": "9049-1",
+    "desc": "Inner face seal",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 30, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "31",
+    "partNo": "9048-1",
+    "desc": "Outer face seal",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 31, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "32",
+    "partNo": "14351",
+    "desc": "Pin",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 32, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "33",
+    "partNo": "7383",
+    "desc": "Spring",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 33, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-9",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            8
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.95 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 8 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-3",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            8
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 4.77 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 8 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-15",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            24
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 7.54 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 24 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-11",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            24
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 6.41 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 24 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-7",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            4.9
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.45 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 4.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-2",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            4.9
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 4.26 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 4.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-7",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            6.2
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.45 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 6.2 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-2",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            6.2
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 4.26 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 6.2 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-9",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            9.6
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.95 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 9.6 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-3",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            9.6
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 4.77 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 9.6 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-9",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            11.9
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.95 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 11.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-4",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            11.9
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.01 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 11.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-11",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            14.9
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 6.41 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 14.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-7",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            14.9
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.45 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 14.9 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-13",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            18.7
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "neq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 6.97 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, standard and wheel motors, displacement 18.7 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "34",
+    "partNo": "14384-9",
+    "desc": "Bolt",
+    "qty": 4,
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "product",
+            "displacementIn3",
+            "eq",
+            18.7
+          ]
+        },
+        {
+          "attr": [
+            "product",
+            "mounting",
+            "eq",
+            "bearingless"
+          ]
+        }
+      ]
+    },
+    "notes": "Length 5.95 in",
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 5, Bolt (no. 34) table, bearingless motors, displacement 18.7 in³/rev",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "35",
+    "partNo": "8159-2",
+    "desc": "Valve housing (1-1/16in-12 180° ports)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "ports",
+        "eq",
+        "180"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 35, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "36",
+    "partNo": "8355",
+    "desc": "Valve housing (7/8in-14 staggered ports)",
+    "qty": 1,
+    "appliesWhen": {
+      "attr": [
+        "product",
+        "ports",
+        "eq",
+        "staggered"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 36, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "37",
+    "partNo": "9072-3",
+    "desc": "Plug assembly",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 37, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "37",
+    "partNo": "25000-904",
+    "desc": "O-ring (plug assembly)",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 37, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "38",
+    "partNo": "8350",
+    "desc": "Check plug assembly",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 38, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "38",
+    "partNo": "25000-903",
+    "desc": "O-ring (check plug assembly)",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 38, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "39",
+    "partNo": "6464",
+    "desc": "Spring",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 39, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "40",
+    "partNo": "18026",
+    "desc": "Steel ball",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX456267232683en-000101",
+      "locator": "p. 6, item 40, design 005 column",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

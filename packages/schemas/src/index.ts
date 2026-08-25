@@ -283,6 +283,8 @@ export const Diagram = z
   .object({
     familyId: z.string().min(1),
     axis: z.enum(["x"]).default("x"),
+    /** Text cast into the housing, drawn once on the largest part (e.g. "FX", "2000"). */
+    stamp: z.string().optional(),
     parts: z.array(DiagramPart).min(1),
     provenance: Provenance, // which exploded view this was traced or derived from
   })

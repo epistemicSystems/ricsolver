@@ -1,0 +1,14 @@
+{
+  "familyId": "danfoss-charlynn-2000-003",
+  "manufacturer": "Danfoss",
+  "series": "Char-Lynn 2000",
+  "revision": "003",
+  "displayName": "Char-Lynn 2000 series Geroler motor, design 003",
+  "repairParadigm": "piecePart",
+  "provenance": {
+    "sourceId": "AX456267232683en-000101",
+    "locator": "p. 5, \"This parts list covers versions 003, 004, and 005 … The current design code is 005. Not all parts are interchangeable.\"",
+    "extractedBy": "model",
+    "status": "draft"
+  }
+}

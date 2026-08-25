@@ -1,4 +1,4 @@
-import { FamilyBundle, checkBundle } from "@resolver/schemas";
+import { Diagram, FamilyBundle, checkBundle, checkDiagram } from "@resolver/schemas";
 
 /**
  * Every family directory under data/families, bundled at build time and validated
@@ -6,7 +6,9 @@ import { FamilyBundle, checkBundle } from "@resolver/schemas";
  */
 export interface LoadedFamily {
   bundle: FamilyBundle;
-  /** Inline SVG of the exploded view, or null when the family has none yet. */
+  /** The exploded-view model both renderers read, or null when the family has none yet. */
+  diagram: Diagram | null;
+  /** Hand-drawn inline SVG: the fallback for families without a diagram model. */
   diagramSvg: string | null;
 }
 
@@ -40,8 +42,17 @@ function load(): LoadedFamily[] {
     }
     const errors = checkBundle(parsed.data);
     if (errors.length) throw new Error(`${dir}: bundle errors\n` + errors.map((e) => `  ${e}`).join("\n"));
+
+    let diagram: Diagram | null = null;
+    if (files.diagram !== undefined) {
+      const d = Diagram.safeParse(files.diagram);
+      if (!d.success) throw new Error(`${dir}/diagram.json: schema errors\n` + d.error.issues.map((i) => `  ${i.path.join(".")}: ${i.message}`).join("\n"));
+      const diagramErrors = checkDiagram(parsed.data, d.data);
+      if (diagramErrors.length) throw new Error(`${dir}/diagram.json: errors\n` + diagramErrors.map((e) => `  ${e}`).join("\n"));
+      diagram = d.data;
+    }
     const svgPath = Object.keys(svgFiles).find((p) => p.includes(`/families/${dir}/`));
-    out.push({ bundle: parsed.data, diagramSvg: svgPath ? svgFiles[svgPath]! : null });
+    out.push({ bundle: parsed.data, diagram, diagramSvg: svgPath ? svgFiles[svgPath]! : null });
   }
   return out.sort((a, b) => a.bundle.family.displayName.localeCompare(b.bundle.family.displayName));
 }

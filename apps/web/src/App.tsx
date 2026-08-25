@@ -1,15 +1,16 @@
 import { Navigate, Route, Routes } from "react-router-dom";
-import { EntryScreen } from "./screens/Entry";
-import { ResolvingScreen } from "./screens/Resolving";
-import { ResolvedScreen } from "./screens/Resolved";
+import { BenchScreen } from "./screens/Bench";
 
-/** One route per screen (TDD §6). The router is supplied by main.tsx (browser) or the tests (memory). */
+/**
+ * The routes are kept (TDD §6), but every one of them renders the same bench frame: which state the
+ * bench shows is derived from the session's evidence, so the frame never remounts between states.
+ */
 export function AppRoutes() {
   return (
     <Routes>
-      <Route path="/" element={<EntryScreen />} />
-      <Route path="/session/:sessionId" element={<ResolvingScreen />} />
-      <Route path="/session/:sessionId/packet" element={<ResolvedScreen />} />
+      <Route path="/" element={<BenchScreen />} />
+      <Route path="/session/:sessionId" element={<BenchScreen />} />
+      <Route path="/session/:sessionId/packet" element={<BenchScreen packetRoute />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

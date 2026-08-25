@@ -1,3 +1,5 @@
+// IndexedDB for Dexie under jsdom: the bench store persists sessions through it.
+import "fake-indexeddb/auto";
 import "@testing-library/jest-dom/vitest";
 import { afterEach } from "vitest";
 import { cleanup } from "@testing-library/react";

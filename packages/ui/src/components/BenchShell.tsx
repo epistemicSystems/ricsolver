@@ -45,10 +45,10 @@ export function BenchShell({
   return (
     <AppShell title={title} subtitle={subtitle} nav={nav} actions={actions} className={cn("rs-bench", className)}>
       <div className="grid gap-4" style={{ gridTemplateColumns: `minmax(0, ${share}fr) minmax(0, ${100 - share}fr)`, height: paneHeight }}>
-        <div className="flex min-w-0 flex-col gap-3 overflow-auto" data-screen-label={leftLabel}>
+        <div className="flex min-w-0 flex-col gap-3 overflow-auto [&>*]:shrink-0" data-screen-label={leftLabel}>
           {left}
         </div>
-        <div className="flex min-w-0 flex-col gap-3 overflow-auto pr-0.5" data-screen-label={rightLabel}>
+        <div className="flex min-w-0 flex-col gap-3 overflow-auto pr-0.5 [&>*]:shrink-0" data-screen-label={rightLabel}>
           {right}
         </div>
       </div>

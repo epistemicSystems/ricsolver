@@ -1,6 +1,17 @@
-import type { BomLine, Evidence, FamilyBundle, Kit, Procedure, Provenance, RepairParadigm } from "@resolver/schemas";
-import { isDetermined, parse, referencedPositions, resolve, type Diagnostic, type RepairPacket } from "@resolver/core/browser";
+import type { BomLine, Diagram, Evidence, FamilyBundle, Kit, Procedure, Provenance, RepairParadigm } from "@resolver/schemas";
+import {
+  codeEvidence,
+  holes,
+  isDetermined,
+  nextDiscriminator,
+  parse,
+  referencedPositions,
+  resolve,
+  type Diagnostic,
+  type RepairPacket,
+} from "@resolver/core/browser";
 import type { BomRow, DecodeSegment, EvidenceItem, KitRow, ProcedureRow, ProvenanceInfo, SpecRow } from "@resolver/ui";
+import type { Session } from "../store/types";
 
 /** Everything a screen shows, derived from the evidence log by calling the pure resolver. */
 export interface Derived {
@@ -16,6 +27,63 @@ export function derive(bundle: FamilyBundle, log: Evidence[]): Derived {
   return { packet, diagnostics };
 }
 
+/** The in-progress code field, decoded as you type: the same resolver over a one-entry log. */
+export function liveDecode(bundle: FamilyBundle, text: string): Derived | null {
+  const t = text.trim();
+  return t ? derive(bundle, [codeEvidence("live", t)]) : null;
+}
+
+// ---------------------------------------------------------------------------
+// Bench state. Derived, never routed-to blindly (handoff v2 §Interactions).
+// ---------------------------------------------------------------------------
+export type BenchState = "entry" | "resolving" | "resolved";
+
+export function benchState(packet: RepairPacket, session: Pick<Session, "accepted">): BenchState {
+  if (packet.evidenceTrail.length === 0) return "entry";
+  if (packet.status === "resolved" && (session.accepted || packet.candidateCount === 1)) return "resolved";
+  return "resolving";
+}
+
+export const countLabel = (count: number): string => (count === 1 ? "1 variant — fully determined" : `${count.toLocaleString()} variants match`);
+
+/**
+ * The question to ask once the repair is resolved but variants remain ("Narrow further — optional"):
+ * the resolver's own ranking over every non-optional hole, since `packet.next` is null once
+ * nothing the repair needs is open.
+ */
+export function optionalDiscriminator(bundle: FamilyBundle, packet: RepairPacket) {
+  if (packet.status !== "resolved") return null;
+  const optional = new Set(bundle.grammar.positions.filter((p) => p.optional).map((p) => p.id));
+  const open = new Set(holes(packet.ast).filter((h) => !optional.has(h)));
+  return open.size ? nextDiscriminator(bundle, packet.ast, open) : null;
+}
+
+/** Repair paradigms whose packet leads with kits rather than a piece-part BOM (PRD §5.3, F14). */
+export const kitLed = (paradigm: RepairParadigm): boolean => paradigm === "cartridgeKit" || paradigm === "valveService";
+
+// ---------------------------------------------------------------------------
+// Diagram: which callouts apply, which are still undetermined, which parts a question is about.
+// ---------------------------------------------------------------------------
+const uniqueItems = (lines: BomLine[]): string[] => [...new Set(lines.map((l) => l.itemNo))];
+
+export function diagramItems(packet: RepairPacket): { active: string[]; undetermined: string[] } {
+  const active = uniqueItems(packet.selection.bom);
+  const undetermined = uniqueItems(packet.selection.undetermined.bom).filter((i) => !active.includes(i));
+  return { active, undetermined };
+}
+
+/** Item numbers whose BOM lines depend on any of the given positions: what a discriminator is about. */
+export function itemsForPositions(bundle: FamilyBundle, positions: string[]): string[] {
+  const wanted = new Set(positions);
+  return uniqueItems(bundle.bom.filter((l) => [...referencedPositions(l.appliesWhen)].some((pid) => wanted.has(pid))));
+}
+
+export const partLabel = (diagram: Diagram | null, itemNo: string): string =>
+  diagram?.parts.find((p) => p.itemNo === itemNo)?.label.toLowerCase() ?? `item ${itemNo}`;
+
+// ---------------------------------------------------------------------------
+// Packet → component view-models.
+// ---------------------------------------------------------------------------
 export function positionLabel(bundle: FamilyBundle, id: string): string {
   return bundle.grammar.positions.find((p) => p.id === id)?.label ?? id;
 }
@@ -79,7 +147,8 @@ export const toProcedureRows = (ps: Procedure[]): ProcedureRow[] =>
   ps.map((p) => ({ id: p.id, title: p.title, sourceId: p.sourceId, locator: p.locator, provenance: toProvenance(p.provenance) }));
 
 function summarize(bundle: FamilyBundle, e: Evidence): string {
-  if (e.kind === "codeText" && typeof e.raw === "string") return `Code "${e.raw}"`;
+  if (e.kind === "codeText" && typeof e.raw === "string") return `Code "${e.raw}" (${e.source === "ocr" ? "nameplate photo" : "typed"})`;
+  if (e.kind === "familyGuess") return `Family: ${bundle.family.displayName}`;
   if (e.kind === "discriminatorAnswer" && e.raw && typeof e.raw === "object" && "discriminator" in e.raw) {
     const raw = e.raw as { discriminator: string; label: string };
     const d = bundle.discriminators.find((x) => x.id === raw.discriminator);
@@ -102,21 +171,14 @@ export function toEvidenceItems(bundle: FamilyBundle, log: Evidence[]): Evidence
     .map((e) => ({ id: e.id, kind: e.kind, source: e.source, confidence: e.confidence, summary: summarize(bundle, e), retracted: retracted.has(e.id) }));
 }
 
-export type SectionKey = "diagram" | "bom" | "kits" | "procedures" | "spec" | "replacement";
+// ---------------------------------------------------------------------------
+// Export.
+// ---------------------------------------------------------------------------
 
-/** The resolved screen leads with what the family's repair paradigm needs (PRD §5.3, F14). */
-export function paradigmOrder(paradigm: RepairParadigm): SectionKey[] {
-  switch (paradigm) {
-    case "cartridgeKit":
-      return ["kits", "diagram", "bom", "procedures", "spec", "replacement"];
-    case "replaceUnit":
-      return ["replacement", "spec", "diagram", "bom", "kits", "procedures"];
-    case "valveService":
-      return ["spec", "kits", "bom", "diagram", "procedures", "replacement"];
-    case "piecePart":
-    default:
-      return ["diagram", "bom", "kits", "procedures", "spec", "replacement"];
-  }
+/** `packet_FX-20-C1-10L-VM.json`, or `failed-parts_…` when marks are being exported. */
+export function exportFileName(packet: RepairPacket, failedParts: boolean): string {
+  const base = packet.replacementCode ? packet.replacementCode.replace(/[ /]/g, "-") : `${packet.familyId}-partial`;
+  return `${failedParts ? "failed-parts" : "packet"}_${base}.json`;
 }
 
 export function formatDuration(startedAt: string, endedAt: string | null): string {

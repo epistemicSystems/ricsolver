@@ -1,7 +1,5 @@
-/* Base styles and tokens ship in @resolver/ui/style.css (imported first in main.tsx). */
-@tailwind components;
-@tailwind utilities;
-
+/* Base styles, tokens, and every utility this app may use ship in @resolver/ui/style.css (imported first
+   in main.tsx). The app runs no Tailwind of its own, so only the README allow-list exists — by construction. */
 @media print {
   header,
   .no-print {

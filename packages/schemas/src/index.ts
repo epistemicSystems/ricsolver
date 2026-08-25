@@ -248,3 +248,61 @@ export function checkBundle(b: FamilyBundle): string[] {
   b.kits.forEach((k) => k.includes.forEach((i) => { if (!itemNos.has(i)) errors.push(`kit ${k.kitId} includes unknown item ${i}`); }));
   return errors;
 }
+
+// ---------------------------------------------------------------------------
+// Diagram (TDD Spike 4.1, revised). One data file, many renderers.
+// An exploded view of an axial assembly is a list of primitives placed along
+// one axis. The isometric SVG and the three.js scene both read this; neither
+// owns the geometry. Callouts key by itemNo; anchors by name.
+// ---------------------------------------------------------------------------
+export const DiagramPrimitive = z.discriminatedUnion("shape", [
+  z.object({ shape: z.literal("cylinder"), r: z.number().positive(), len: z.number().positive() }),
+  z.object({ shape: z.literal("ring"), r: z.number().positive(), tube: z.number().positive() }),
+  z.object({ shape: z.literal("plate"), r: z.number().positive(), len: z.number().positive() }),
+  z.object({ shape: z.literal("box"), w: z.number().positive(), h: z.number().positive(), d: z.number().positive() }),
+  z.object({ shape: z.literal("spline"), r: z.number().positive(), len: z.number().positive(), teeth: z.number().int().positive() }),
+]);
+export type DiagramPrimitive = z.infer<typeof DiagramPrimitive>;
+
+export const DiagramPart = z.object({
+  id: z.string().min(1), // stable, e.g. "valve-plate"
+  itemNo: z.string().optional(), // joins to BomLine.itemNo; omit for non-BOM geometry (the rotation arc)
+  label: z.string().min(1),
+  primitive: DiagramPrimitive,
+  x: z.number(), // assembled position along the axis (unitless; the axis is ~2 long)
+  ex: z.number(), // exploded position along the axis
+  anchor: z.string().optional(), // "shaft", "seal" → rendered as id="anchor-<name>"
+  safety: z.boolean().default(false), // drawn with the safety token (the rotation arc)
+  attachedTo: z.string().optional(), // id of a parent part (ports on an end cap)
+  offset: z.tuple([z.number(), z.number(), z.number()]).optional(), // local offset when attached
+  callout: z.object({ dx: z.number(), dy: z.number() }).optional(), // where the callout bubble sits, relative
+});
+export type DiagramPart = z.infer<typeof DiagramPart>;
+
+export const Diagram = z
+  .object({
+    familyId: z.string().min(1),
+    axis: z.enum(["x"]).default("x"),
+    parts: z.array(DiagramPart).min(1),
+    provenance: Provenance, // which exploded view this was traced or derived from
+  })
+  .superRefine((d, ctx) => {
+    const ids = new Set(d.parts.map((p) => p.id));
+    for (const p of d.parts) {
+      if (p.attachedTo && !ids.has(p.attachedTo)) ctx.addIssue({ code: "custom", message: `part ${p.id} attachedTo unknown ${p.attachedTo}` });
+    }
+  });
+export type Diagram = z.infer<typeof Diagram>;
+
+/** Cross-file checks between a family bundle and its diagram: every callout must be a BOM item. */
+export function checkDiagram(b: FamilyBundle, d: Diagram): string[] {
+  const errors: string[] = [];
+  if (b.family.familyId !== d.familyId) errors.push("family.familyId != diagram.familyId");
+  const itemNos = new Set(b.bom.map((l) => l.itemNo));
+  for (const p of d.parts) if (p.itemNo && !itemNos.has(p.itemNo)) errors.push(`diagram part ${p.id}: itemNo ${p.itemNo} is not a BOM item`);
+  const anchors = new Set(d.parts.filter((p) => p.anchor).map((p) => `anchor-${p.anchor}`));
+  for (const disc of b.discriminators) {
+    if (disc.diagramAnchor && !anchors.has(disc.diagramAnchor)) errors.push(`discriminator ${disc.id}: diagramAnchor ${disc.diagramAnchor} has no diagram part`);
+  }
+  return errors;
+}

@@ -230,13 +230,14 @@
 
 /* ---------------------------------------------------------------------------
    Bench density (BenchShell). Gloved hands on an iPad: every control is at least
-   56px tall, inputs are 16px so iOS never zooms, table rows get room to tap.
+   56px tall, text inputs are 56px and 16px so iOS never zooms (checkboxes keep their
+   size — the padded row is the target), table rows get room to tap.
    Class-keyed and outside @layer on purpose (see the .dark note above).
    --------------------------------------------------------------------------- */
 .rs-bench button {
   min-height: 56px;
 }
-.rs-bench input {
+.rs-bench input:not([type="checkbox"]):not([type="radio"]) {
   min-height: 56px;
   font-size: 16px;
 }

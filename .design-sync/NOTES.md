@@ -66,3 +66,7 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
   in the table are prose markers, not class names — a validator that treats them as classes will report three
   false misses.
 - Known render warn unchanged: `tokens: 110 defined, 71 referenced (1 missing, below threshold)`.
+- **DS changed after the last sync (2026-08-25, bench app build), re-sync pending:** `BenchShell` panes gained
+  `[&>*]:shrink-0` (a scrolling flex column squeezed `Table`/`Diagram` into inner scroll boxes — found on the
+  real app, invisible in the story captures), and `.rs-bench input` is scoped to non-checkbox/radio inputs.
+  Styling + one component source: expect `BenchShell` to re-grade and every card to re-ship on the next driver run.

@@ -25,7 +25,27 @@ function rawFiles(dir: string): FamilyFiles {
     diagram: read("diagram.json"),
   };
 }
-const files = rawFiles(DIR);
+
+/** Knock every row back to draft in memory: these tests never depend on real curation state. */
+function draftify<T>(x: T): T {
+  const clone = structuredClone(x);
+  const walk = (v: unknown): void => {
+    if (Array.isArray(v)) return v.forEach(walk);
+    if (!v || typeof v !== "object") return;
+    const r = v as Record<string, unknown>;
+    if (r.provenance && typeof r.provenance === "object") {
+      const p = r.provenance as Record<string, unknown>;
+      p.status = "draft";
+      delete p.validatedBy;
+      delete p.validatedAt;
+    }
+    Object.values(r).forEach(walk);
+  };
+  walk(clone);
+  return clone;
+}
+
+const files = draftify(rawFiles(DIR));
 const AT = "2026-08-25T12:00:00.000Z";
 const provOf = (x: unknown): Record<string, unknown> => (x as { provenance: Record<string, unknown> }).provenance;
 
@@ -50,10 +70,13 @@ describe("listReviewRows", () => {
     expect(new Set(rows.map((r) => r.ref)).size).toBe(rows.length);
   });
 
-  it("every Char-Lynn row is draft with a source locator (nothing validated yet)", () => {
+  it("every Char-Lynn row carries a source locator, and a validated row carries who and when", () => {
     for (const r of rows) {
-      expect(r.provenance.status).toBe("draft");
       expect(r.provenance.locator.length).toBeGreaterThan(0);
+      if (r.provenance.status === "validated") {
+        expect(r.provenance.validatedBy).toBeTruthy();
+        expect(r.provenance.validatedAt).toBeTruthy();
+      }
     }
   });
 });

@@ -46,7 +46,9 @@
       "sourceId": "BC453983407117en-000104",
       "locator": "p. 138, Mounting type codes AC (standard 2 bolt, SAE A), AB (wheel), AD (bearingless)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-25T23:25:46.230Z"
     }
   },
   {
@@ -129,7 +131,9 @@
       "sourceId": "BC453983407117en-000104",
       "locator": "pp. 130–131, Shafts (codes 01, 02, 03, 04, 05)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-25T23:25:46.230Z"
     }
   },
   {
@@ -168,7 +172,9 @@
       "sourceId": "BC453983407117en-000104",
       "locator": "pp. 134–135, Ports (codes AA, AF)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-25T23:25:46.230Z"
     }
   },
   {
@@ -273,7 +279,9 @@
       "sourceId": "AX456267232683en-000101",
       "locator": "p. 5, Geroler (no. 24) table, length column",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-25T23:25:46.230Z"
     }
   }
 ]

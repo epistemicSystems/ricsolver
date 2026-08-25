@@ -57,7 +57,8 @@ describe("bench: revision routing on Char-Lynn 2000 (designs 003 / 004 / 005)", 
     expect(await screen.findByText(/grammar danfoss-charlynn-2000-005 v1/)).toBeInTheDocument();
     expect(screen.getByText("8433")).toBeInTheDocument();
     expect(screen.queryByText("61203")).not.toBeInTheDocument(); // spacer kit does not apply on 005
-    // Every line is a draft until a human validates it against the on-domain parts list.
-    expect(screen.getAllByLabelText("provenance: draft").length).toBeGreaterThan(10);
+    // Human-validated against the on-domain parts list 2026-08-25; nothing renders as draft.
+    expect(screen.getAllByLabelText("provenance: validated").length).toBeGreaterThan(10);
+    expect(screen.queryByLabelText("provenance: draft")).not.toBeInTheDocument();
   });
 });

@@ -9,7 +9,9 @@
     "sourceId": "AX456267232683en-000101",
     "locator": "p. 5, \"This parts list covers versions 003, 004, and 005 … The current design code is 005. Not all parts are interchangeable.\"",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-25T23:25:46.230Z"
   },
   "supersedes": "danfoss-charlynn-2000-003"
 }

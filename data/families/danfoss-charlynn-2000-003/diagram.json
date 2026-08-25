@@ -6,7 +6,9 @@
     "sourceId": "AX456267232683en-000101",
     "locator": "p. 4, 2000 series exploded view — schematic re-model along the shaft axis, geometry not to scale",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-25T23:25:46.230Z"
   },
   "parts": [
     {

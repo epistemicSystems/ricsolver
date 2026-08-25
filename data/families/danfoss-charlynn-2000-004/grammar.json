@@ -5,7 +5,9 @@
     "sourceId": "AX456267232683en-000101",
     "locator": "p. 7 (product numbers) and p. 5 (design code = last 3 digits of the product number); nameplate layout p. 8",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-25T23:25:46.230Z"
   },
   "normalize": {
     "uppercase": true,
@@ -35,7 +37,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -53,7 +57,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -71,7 +77,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -89,7 +97,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -107,7 +117,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -125,7 +137,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -143,7 +157,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -161,7 +177,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -179,7 +197,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -197,7 +217,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -215,7 +237,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -233,7 +257,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -251,7 +277,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -269,7 +297,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -287,7 +317,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -305,7 +337,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -323,7 +357,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -341,7 +377,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -359,7 +397,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -377,7 +417,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -395,7 +437,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -413,7 +457,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -431,7 +477,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -449,7 +497,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -467,7 +517,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -485,7 +537,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -503,7 +557,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -521,7 +577,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -539,7 +597,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -557,7 +617,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -575,7 +637,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -593,7 +657,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -611,7 +677,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -629,7 +697,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -647,7 +717,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -665,7 +737,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -683,7 +757,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -701,7 +777,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -719,7 +797,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -737,7 +817,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row 2-bolt SAE A flange / 1-1/4 in tapered, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -755,7 +837,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -773,7 +857,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -791,7 +877,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -809,7 +897,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -827,7 +917,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -845,7 +937,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -863,7 +957,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -881,7 +977,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -899,7 +997,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -917,7 +1017,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -935,7 +1037,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -953,7 +1057,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -971,7 +1077,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -989,7 +1097,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1007,7 +1117,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1025,7 +1137,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1 in SAE 6B splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1043,7 +1157,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1061,7 +1177,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1079,7 +1197,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1097,7 +1217,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1115,7 +1237,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1133,7 +1257,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1151,7 +1277,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1169,7 +1297,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1187,7 +1317,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1205,7 +1337,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1223,7 +1357,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1241,7 +1377,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1259,7 +1397,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1277,7 +1417,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1295,7 +1437,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1313,7 +1457,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in 14T splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1331,7 +1477,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1349,7 +1497,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1367,7 +1517,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1385,7 +1537,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1403,7 +1557,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1421,7 +1577,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1439,7 +1597,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1457,7 +1617,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Wheel motor / 1-1/4 in tapered, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1475,7 +1637,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1493,7 +1657,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 100 [6.2]; printed \"106-109\" on p. 7 (a digit is missing); 106-1009 per the catalogue product-number chart, BC453983407117en-000104 p. 137, Bearingless row",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1511,7 +1677,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1529,7 +1697,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1547,7 +1717,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1565,7 +1737,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1583,7 +1757,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1601,7 +1777,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"7/8-14 O-ring staggered ports\" table, row Bearingless / -, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1619,7 +1797,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1637,7 +1817,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1655,7 +1837,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1673,7 +1857,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1691,7 +1877,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1709,7 +1897,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1727,7 +1917,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1745,7 +1937,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1763,7 +1957,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1781,7 +1977,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1799,7 +1997,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1817,7 +2017,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1835,7 +2037,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1853,7 +2057,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1871,7 +2077,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1889,7 +2097,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in straight with crosshole, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1907,7 +2117,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1925,7 +2137,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1943,7 +2157,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1961,7 +2177,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1979,7 +2197,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -1997,7 +2217,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2015,7 +2237,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2033,7 +2257,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1 in SAE 6B splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2051,7 +2277,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2069,7 +2297,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2087,7 +2317,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2105,7 +2337,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2123,7 +2357,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2141,7 +2377,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2159,7 +2397,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2177,7 +2417,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2195,7 +2437,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2213,7 +2457,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2231,7 +2477,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2249,7 +2497,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2267,7 +2517,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2285,7 +2537,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2303,7 +2557,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2321,7 +2577,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 1-1/4 in 14T splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2339,7 +2597,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2357,7 +2617,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2375,7 +2637,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2393,7 +2657,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2411,7 +2677,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2429,7 +2697,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2447,7 +2717,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2465,7 +2737,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row 2-bolt SAE A flange / 11-1/4 in tapered (read as 1-1/4 in tapered), column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2483,7 +2757,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2501,7 +2777,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2519,7 +2797,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2537,7 +2817,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2555,7 +2837,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2573,7 +2857,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2591,7 +2877,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2609,7 +2897,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2627,7 +2917,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2645,7 +2937,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2663,7 +2957,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2681,7 +2977,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2699,7 +2997,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2717,7 +3017,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2735,7 +3037,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2753,7 +3057,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1 in SAE 6B splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2771,7 +3077,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2789,7 +3097,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2807,7 +3117,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2825,7 +3137,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2843,7 +3157,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2861,7 +3177,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2879,7 +3197,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2897,7 +3217,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in straight, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2915,7 +3237,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2933,7 +3257,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2951,7 +3277,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2969,7 +3297,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -2987,7 +3317,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3005,7 +3337,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3023,7 +3357,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3041,7 +3377,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 1-1/4 in 14T splined, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3059,7 +3397,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3077,7 +3417,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3095,7 +3437,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3113,7 +3457,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3131,7 +3477,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3149,7 +3497,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3167,7 +3517,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3185,7 +3537,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Wheel motor / 11-1/4 in tapered (read as 1-1/4 in tapered), column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3203,7 +3557,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 80 [4.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3221,7 +3577,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 100 [6.2]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3239,7 +3597,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 130 [8]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3257,7 +3617,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 160 [9.6]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3275,7 +3637,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 195 [11.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3293,7 +3657,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 245 [14.9]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3311,7 +3677,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 306 [18.7]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         },
         {
@@ -3329,7 +3697,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 7, \"1-1/16 - 12 O-ring 180° apart\" table, row Bearingless / -, column 395 [24]",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         }
       ]
@@ -3352,7 +3722,9 @@
             "sourceId": "AX456267232683en-000101",
             "locator": "p. 5, note above the part-number table",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-25T23:25:46.230Z"
           }
         }
       ]

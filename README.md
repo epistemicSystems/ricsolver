@@ -67,16 +67,16 @@ and a BOM line depends on it, while leaving the control position open because no
   required-set resolution, fact store, `pnpm decode`. No real family is authored yet.
 - **Stage 4's bench is built ahead of the data.** The three states, fail-narrow, mark-failed, export, Dexie sessions,
   bundled data, the isometric diagram — all on `fixture-tiny`.
-- **First real family: Char-Lynn 2000 (designs 003/004/005), draft.** `data/families/danfoss-charlynn-2000-*` is
+- **First real family: Char-Lynn 2000 (designs 003/004/005), validated.** `data/families/danfoss-charlynn-2000-*` is
   generated from the on-domain Danfoss parts list and catalogue by `pnpm pipeline:charlynn-2000` — 184 product numbers,
   the full BOM per design code, seal kits, discriminators, a diagram model — with page-level provenance on every fact,
-  all `draft` until a human validates them. The product number's design code routes to its own revision directory
-  (F16). Zero placeholders. The engine needed no changes.
+  every row human-validated against the PDFs through the review flow (2026-08-25). The product number's design code
+  routes to its own revision directory (F16). Zero placeholders, zero drafts: this family can already produce the
+  demo packet the plan requires. The engine needed no changes.
 - **Sprint 2.3 review UI done.** `/review/<family>` lists every provenance-carrying row; accept sets
   `validated` with `validatedBy`/`validatedAt` and writes back through the dev server (schema-gated,
   all-or-nothing, logged to `drafts/review-log.jsonl`); reject records a finding and leaves the row draft —
   generated families are fixed in their generator, and regeneration carries validation for unchanged rows only.
-- **Next.** Human-validate the Char-Lynn data against the PDFs through `/review` (`sources/README.md` lists the
-  pages); Stage 2 proper — model-assisted extraction in `packages/pipeline`, accepted by re-deriving Char-Lynn and
-  diffing against the committed transcription; Rexroth A10VSO/31 once RE 92711 / RE-A 92711 is in hand (parts stay
-  `placeholder`).
+- **Next.** Stage 2 proper — model-assisted extraction in `packages/pipeline`, accepted by re-deriving Char-Lynn and
+  diffing against the committed (now validated) transcription; Rexroth A10VSO/31 once RE 92711 / RE-A 92711 is in
+  hand (parts stay `placeholder`); the Stage 3 decoder page, which only needs `parse`.

@@ -29,6 +29,9 @@ tiny and never make it resemble a real part number.
 
 - Every token, constraint, BOM line, kit, procedure, and discriminator carries `provenance` — `sourceId` + `locator` ("p. 12, table 3"), `extractedBy`, `status`.
 - `validated` requires `validatedBy` and `validatedAt` and means a human opened the on-domain document.
+- Validation happens through `/review/<familyId>` (under `pnpm dev`) or `pnpm review:apply` — never by hand-editing
+  JSON. Rejecting a row records a finding and leaves it `draft`; the fix goes into the generator (or the source data),
+  which is re-run. Regeneration keeps `validated` provenance only for rows whose content is unchanged.
 - Only manufacturer-domain documents are official. Record the exact edition and regional variant in `sourceId` (RE / RE-A / RE-E / RE-P differ). Distributor copies are locator notes at most.
 - Gated part numbers (Rexroth spc portal, distributor lists) are entered as `status: "placeholder"` with a locator — never as a value, never republished.
 - Nothing is invented: no part number, token, or cross-reference without a locator into a real document.

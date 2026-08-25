@@ -14,6 +14,7 @@ evidence walks the bench backwards through the same frame. Spec: `docs/design/be
 | `src/store/db.ts` | Dexie (IndexedDB) mirror; `main.tsx` awaits `hydrate()` before the first render |
 | `src/data/families.ts` | Bundles `data/families/*` at build time (airplane mode); validates with the schemas; loads `diagram.json` |
 | `src/lib/features.ts` | Flags — `VITE_THREE_VIEW=1` shows the 3D toggle |
+| `src/screens/Review.tsx` | `/review` + `/review/<family>` — Sprint 2.3 validation tool over `@resolver/schemas/review` rows; POSTs to the dev server's `/__review` endpoint (`vite.config.ts`), which writes `data/families` through `@resolver/pipeline`. Dev-only: a static build browses provenance read-only |
 
 ## Rules
 

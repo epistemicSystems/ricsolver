@@ -3,9 +3,13 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
-  "description": "Curation pipeline: documents in, draft family data with provenance out. Today: deterministic transcription generators; model-assisted extraction follows (TDD §7.2).",
+  "description": "Curation pipeline: documents in, draft family data with provenance out. Today: deterministic transcription generators and the review write side; model-assisted extraction follows (TDD §7.2).",
+  "exports": {
+    "./review-apply": "./src/review-apply.ts"
+  },
   "scripts": {
-    "charlynn-2000": "tsx src/charlynn-2000.ts"
+    "charlynn-2000": "tsx src/charlynn-2000.ts",
+    "review-apply": "tsx src/review-apply.ts"
   },
   "dependencies": {
     "@resolver/schemas": "workspace:*"

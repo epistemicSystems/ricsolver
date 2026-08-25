@@ -39,6 +39,8 @@ pnpm test                                      # core tests + UI component tests
 pnpm decode fixture-tiny "FX 20 C1/10L-VM"     # full resolution
 pnpm decode fixture-tiny "FX 45 ?/10-N"        # partial: holes, legal tokens, next question
 pnpm dev                                       # the bench at http://localhost:5173 (builds the UI package first); VITE_THREE_VIEW=1 enables the 3D toggle
+#   /review/<familyId> under pnpm dev is the validation tool: accept rows → validated provenance written back to data/families
+pnpm review:apply <familyId> <decisions.json>  # the same review, headless
 pnpm storybook                                 # the component catalog at http://localhost:6006
 pnpm build                                     # packages/ui/dist + apps/web/dist
 ```
@@ -70,6 +72,11 @@ and a BOM line depends on it, while leaving the control position open because no
   the full BOM per design code, seal kits, discriminators, a diagram model — with page-level provenance on every fact,
   all `draft` until a human validates them. The product number's design code routes to its own revision directory
   (F16). Zero placeholders. The engine needed no changes.
-- **Next.** Human-validate the Char-Lynn data against the PDFs (`sources/README.md` lists the pages); Rexroth A10VSO/31
-  once RE 92711 / RE-A 92711 is in hand (parts stay `placeholder`); Stage 2 proper — model-assisted extraction in
-  `packages/pipeline`.
+- **Sprint 2.3 review UI done.** `/review/<family>` lists every provenance-carrying row; accept sets
+  `validated` with `validatedBy`/`validatedAt` and writes back through the dev server (schema-gated,
+  all-or-nothing, logged to `drafts/review-log.jsonl`); reject records a finding and leaves the row draft —
+  generated families are fixed in their generator, and regeneration carries validation for unchanged rows only.
+- **Next.** Human-validate the Char-Lynn data against the PDFs through `/review` (`sources/README.md` lists the
+  pages); Stage 2 proper — model-assisted extraction in `packages/pipeline`, accepted by re-deriving Char-Lynn and
+  diffing against the committed transcription; Rexroth A10VSO/31 once RE 92711 / RE-A 92711 is in hand (parts stay
+  `placeholder`).

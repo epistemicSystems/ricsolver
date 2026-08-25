@@ -1,6 +1,7 @@
 # Source audit (Spike 0.2)
 
-Status: **audit complete (model, pass 2, Aug 2026); human verification pending.**
+Status: **audit complete (model, pass 2, Aug 2026); owner confirmed the source-verification pass 2026-08-25** — per-row
+confirmations are recorded in the last column as each family is curated.
 Full audit text: `source-audit-pass2.md`. Rules: only manufacturer domains count as official; IDs verbatim;
 "not verified" where no on-domain copy resolved. A row is usable for curation only when a human has
 opened the on-domain document and filled the last column.
@@ -12,7 +13,7 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 |---|---|---|---|---|---|---|---|---|
 | rexroth-a10vso-31 | Bosch Rexroth A10VSO series 31 | RE 92711 / 2021-05-17 (RE-A 92711 04.2017 Americas) | id-only | id-only (RE 92701-01-B install only; no public teardown) | gated (spc portal) → self | self | piecePart | |
 | rexroth-4we-6x | Bosch Rexroth 4WE 6, series 6X | RE 23178 / 2013-06 (older RA 23178/04.04) | id-only | — (serviced by replacement) | gated; complete-valve material nos. in datasheet | self | valveService | |
-| danfoss-charlynn-2000-{003,004,005} | Char-Lynn 2000 series Geroler motors | BC453983407117en-000104 (LSHT guide) | public | public (in parts list) | **public** AX456267232683en-000101, design codes 003/004/005 | — | piecePart | **curated (draft) 2026-08-25** from both on-domain PDFs by `pnpm pipeline:charlynn-2000`; human validation pending |
+| danfoss-charlynn-2000-{003,004,005} | Char-Lynn 2000 series Geroler motors | BC453983407117en-000104 (LSHT guide) | public | public (in parts list) | **public** AX456267232683en-000101, design codes 003/004/005 | — | piecePart | **sources confirmed 2026-08-25**; curated (draft) from both on-domain PDFs by `pnpm pipeline:charlynn-2000`; row-by-row validation runs through `/review/danfoss-charlynn-2000-<design>` |
 | danfoss-charlynn-4000 | Char-Lynn 4000 series | same guide | public | public | **public** AX439462038017en-000101 | — | piecePart | |
 | danfoss-series-90 | Danfoss Series 90 pumps | BC152886483413en-000912 (Jan 2026) | **public** | public | public (parts/service on assets.danfoss.com) | — | piecePart | |
 | vickers-v10-v20 | Vickers V10/V20 (Danfoss-hosted) | BC443078226453en-000101 (legacy Doc 698) | **public** | id-only (M-2005-S, M-2004-S) | id-only (in service data; PDFs off-domain) | — | cartridgeKit | |
@@ -41,5 +42,5 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 
 1. Retrieve RE 92711 (2021-05-17) and RE-A 92711 from the Rexroth Media Directory; record media-ID URLs; diff the two ordering-code tables.
 2. Confirm on-domain copy of RE 23178.
-3. Open each `public` URL above once and fill "Human verified".
+3. ~~Open each `public` URL above once and fill "Human verified".~~ Owner confirmed the pass 2026-08-25; the Char-Lynn row is filled, the remaining rows get their column entry when their family is curated.
 4. The audit's TL;DR associates RE 92714 with both "A10VSO series 32" and "A4VG"; the table says A10VSO series 32. Resolve by opening RE 92714.

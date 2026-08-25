@@ -10,7 +10,8 @@
     "build": "pnpm -r build",
     "dev": "pnpm --filter @resolver/ui build && pnpm -r --parallel dev",
     "storybook": "pnpm --filter @resolver/ui storybook",
-    "pipeline:charlynn-2000": "tsx packages/pipeline/src/charlynn-2000.ts"
+    "pipeline:charlynn-2000": "tsx packages/pipeline/src/charlynn-2000.ts",
+    "review:apply": "tsx packages/pipeline/src/review-apply.ts"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",

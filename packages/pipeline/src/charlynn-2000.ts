@@ -22,8 +22,9 @@
  *
  *   pnpm pipeline:charlynn-2000
  */
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { carryArrayValidations, carryGrammarValidations, carryObjectValidation } from "@resolver/schemas/review";
 import {
   Diagram,
   FamilyBundle,
@@ -271,11 +272,12 @@ function bom(design: Design): BomLine[] {
 }
 
 function kits(): Kit[] {
-  const p = parts("p. 6, seal kits");
+  // One provenance object per kit: rows are validated one at a time, so they never share one.
+  const p = () => parts("p. 6, seal kits");
   return [
-    { kitId: "seal-kit", partNo: "61252", name: "Seal kit — contains all seals for standard and wheel motors", includes: [], appliesWhen: notBearingless, provenance: p },
-    { kitId: "seal-kit-bearingless", partNo: "61202", name: "Bearingless motor seal kit — all seals except shaft seal and dust seal", includes: [], appliesWhen: mounting("bearingless"), provenance: p },
-    { kitId: "seal-kit-viton", partNo: "61247", name: "Viton seal kit — all seals for standard and wheel motors (Viton option; not encoded in the product number)", includes: [], appliesWhen: notBearingless, provenance: p },
+    { kitId: "seal-kit", partNo: "61252", name: "Seal kit — contains all seals for standard and wheel motors", includes: [], appliesWhen: notBearingless, provenance: p() },
+    { kitId: "seal-kit-bearingless", partNo: "61202", name: "Bearingless motor seal kit — all seals except shaft seal and dust seal", includes: [], appliesWhen: mounting("bearingless"), provenance: p() },
+    { kitId: "seal-kit-viton", partNo: "61247", name: "Viton seal kit — all seals for standard and wheel motors (Viton option; not encoded in the product number)", includes: [], appliesWhen: notBearingless, provenance: p() },
   ];
 }
 
@@ -467,13 +469,16 @@ for (const design of DESIGNS) {
   const dir = join(root, familyId);
   mkdirSync(join(dir, "sources"), { recursive: true });
   const write = (name: string, value: unknown) => writeFileSync(join(dir, name), JSON.stringify(value, null, 2) + "\n");
-  write("family.json", family);
-  write("grammar.json", grammar);
-  write("bom.json", bundle.bom);
-  write("kits.json", bundle.kits);
-  write("procedures.json", bundle.procedures);
-  write("discriminators.json", bundle.discriminators);
-  write("diagram.json", diagram(familyId));
+  // Regenerating must not lose a human's validation: rows whose content is unchanged keep
+  // their validated provenance; changed rows come back as the draft the tables produce.
+  const prevFile = (name: string): unknown => (existsSync(join(dir, name)) ? JSON.parse(readFileSync(join(dir, name), "utf8")) : undefined);
+  write("family.json", carryObjectValidation(prevFile("family.json"), family));
+  write("grammar.json", carryGrammarValidations(prevFile("grammar.json"), grammar));
+  write("bom.json", carryArrayValidations(prevFile("bom.json"), bundle.bom));
+  write("kits.json", carryArrayValidations(prevFile("kits.json"), bundle.kits));
+  write("procedures.json", carryArrayValidations(prevFile("procedures.json"), bundle.procedures));
+  write("discriminators.json", carryArrayValidations(prevFile("discriminators.json"), bundle.discriminators));
+  write("diagram.json", carryObjectValidation(prevFile("diagram.json"), diagram(familyId)));
   writeFileSync(join(dir, "sources", "README.md"), SOURCES_README);
   console.log(`✓ ${familyId}: ${PRODUCTS.length} product tokens, ${bundle.bom.length} BOM lines, ${grammar.examples.length} examples`);
 }

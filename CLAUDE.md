@@ -17,7 +17,8 @@ pnpm test                          # Vitest projects: core (node) + ui (jsdom); 
 pnpm typecheck                     # root tsc + packages/ui + apps/web
 pnpm build                         # packages/ui/dist then apps/web/dist
 pnpm decode <familyId> "<code>"    # bench CLI: decode strip, diagnostics, candidate count
-pnpm pipeline:charlynn-2000        # regenerate data/families/danfoss-charlynn-2000-* from the transcribed tables
+pnpm pipeline:charlynn-2000        # regenerate data/families/danfoss-charlynn-2000-* (keeps validated provenance on unchanged rows)
+pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev
 pnpm dev                           # the bench at :5173 (builds @resolver/ui first)
 pnpm storybook                     # component catalog at :6006
 pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # one file

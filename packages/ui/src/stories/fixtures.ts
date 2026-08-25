@@ -3,6 +3,8 @@
  * whole repo tests against — so nothing here pretends to be a real part number.
  */
 import type { BomRow } from "../components/BomTable";
+import type { FamilyChipProps } from "../components/FamilyChip";
+import type { DiagramModel } from "../lib/diagram-model";
 import type { DecodeSegment } from "../components/DecodeStrip";
 import type { EvidenceItem } from "../components/EvidenceTrail";
 import type { KitRow } from "../components/KitList";
@@ -78,6 +80,16 @@ export const bomUndetermined: BomRow[] = [
 ];
 
 export const kits: KitRow[] = [{ kitId: "seal-v", partNo: "FX-SK-V", name: "Seal kit, FKM", includes: ["7"], provenance: validated }];
+/** Piece-part family: the seal kit plus a rotating group whose number is still a placeholder. */
+export const kitsWithPlaceholder: KitRow[] = [
+  ...kits,
+  { kitId: "rg-20-l", partNo: "FX-RG-20-L", name: "Rotating group, size 20", includes: ["12", "20"], provenance: placeholder },
+];
+/** Cartridge-kit family: the cartridge leads the packet, the seal kit follows. */
+export const cartridgeKits: KitRow[] = [
+  { kitId: "cart-20-lv", partNo: "FX-CART-20-LV", name: "Cartridge kit — rotating group + seals, counter-clockwise, FKM", includes: ["7", "12", "20"], provenance: validated },
+  ...kits,
+];
 export const kitsUndetermined: KitRow[] = [
   { kitId: "seal-n", partNo: "FX-SK-N", name: "Seal kit, NBR", includes: ["7"], provenance: validated },
   { kitId: "seal-v", partNo: "FX-SK-V", name: "Seal kit, FKM", includes: ["7"], provenance: validated },
@@ -151,3 +163,32 @@ export const diagramSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
     <text x="612" y="77" text-anchor="middle" class="rs-callout-label">12</text>
   </g>
 </svg>`;
+
+/** The four fixture families on the bench, one per repair paradigm. Only FX /10 is loaded. */
+export const familyChips: Pick<FamilyChipProps, "displayName" | "manufacturer" | "series" | "revision" | "paradigm">[] = [
+  { displayName: "Fixture FX /10", manufacturer: "Fixture", series: "FX", revision: "10", paradigm: "piecePart" },
+  { displayName: "Fixture VX /1", manufacturer: "Fixture", series: "VX", revision: "1", paradigm: "cartridgeKit" },
+  { displayName: "Fixture GX /2", manufacturer: "Fixture", series: "GX", revision: "2", paradigm: "replaceUnit" },
+  { displayName: "Fixture DX 6X", manufacturer: "Fixture", series: "DX", revision: "6X", paradigm: "valveService" },
+];
+
+/**
+ * Diagram data for fixture-tiny — the same assembly diagramSvg draws by hand, as primitives along
+ * the shaft axis. buildDiagramSvg and DiagramThreeView both render it. Mirrors the Diagram schema.
+ */
+export const diagramModel: DiagramModel = {
+  familyId: "fixture-tiny",
+  axis: "x",
+  parts: [
+    { id: "shaft", label: "Drive shaft", primitive: { shape: "cylinder", r: 0.11, len: 0.9 }, x: -1.15, ex: -1.9, anchor: "shaft" },
+    { id: "rotation-arc", label: "Rotation", primitive: { shape: "ring", r: 0.2, tube: 0.02 }, x: -1.49, ex: -2.24, safety: true, attachedTo: "shaft", offset: [-0.34, 0, 0] },
+    { id: "shaft-seal", itemNo: "7", label: "Shaft seal", primitive: { shape: "ring", r: 0.2, tube: 0.045 }, x: -0.62, ex: -1.12, anchor: "seal", callout: { dx: -0.3, dy: -0.6 } },
+    { id: "bearing-front", itemNo: "20", label: "Bearing", primitive: { shape: "ring", r: 0.26, tube: 0.075 }, x: -0.44, ex: -0.72, callout: { dx: 0, dy: -0.7 } },
+    { id: "housing", itemNo: "1", label: "Housing", primitive: { shape: "box", w: 0.9, h: 0.92, d: 0.92 }, x: 0.1, ex: 0.1, callout: { dx: 0, dy: 0.75 } },
+    { id: "bearing-rear", itemNo: "20", label: "Bearing", primitive: { shape: "ring", r: 0.26, tube: 0.075 }, x: 0.66, ex: 0.92 },
+    { id: "valve-plate", itemNo: "12", label: "Valve plate", primitive: { shape: "plate", r: 0.34, len: 0.07 }, x: 0.82, ex: 1.34, callout: { dx: 0.1, dy: 0.8 } },
+    { id: "end-cap", label: "End cap", primitive: { shape: "box", w: 0.42, h: 0.8, d: 0.8 }, x: 1.12, ex: 1.86 },
+    { id: "port-a", label: "Port A", primitive: { shape: "cylinder", r: 0.09, len: 0.16 }, x: 1.12, ex: 1.86, attachedTo: "end-cap", offset: [0.06, 0.18, 0.42] },
+    { id: "port-b", label: "Port B", primitive: { shape: "cylinder", r: 0.09, len: 0.16 }, x: 1.12, ex: 1.86, attachedTo: "end-cap", offset: [-0.06, -0.18, 0.42] },
+  ],
+};

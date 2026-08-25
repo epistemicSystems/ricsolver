@@ -195,3 +195,64 @@
   stroke-width: 3;
   filter: drop-shadow(0 0 6px hsl(var(--safety) / 0.8));
 }
+
+/* Renderer classes emitted by buildDiagramSvg: halftone fills and the flow / rotation cues.
+   Motion carries rs-anim so it can be switched off by preference. */
+.rs-diagram .rs-dither {
+  fill: hsl(var(--muted-foreground));
+}
+.rs-diagram .rs-flow {
+  fill: hsl(var(--primary));
+}
+.rs-diagram .rs-wave {
+  stroke: hsl(var(--primary));
+}
+@media (prefers-reduced-motion: reduce) {
+  .rs-diagram .rs-anim {
+    display: none;
+  }
+}
+
+/* DiagramThreeView: the label pinned above the highlighted part. Positioned per frame. */
+.rs-three-label {
+  position: absolute;
+  transform: translate(-50%, -150%);
+  pointer-events: none;
+  white-space: nowrap;
+  font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  color: hsl(var(--primary));
+  background: hsl(var(--card));
+  border: 1.5px solid hsl(var(--primary));
+  border-radius: 6px;
+  padding: 4px 8px;
+  box-shadow: 0 1px 4px hsl(var(--foreground) / 0.15);
+}
+
+/* ---------------------------------------------------------------------------
+   Bench density (BenchShell). Gloved hands on an iPad: every control is at least
+   56px tall, inputs are 16px so iOS never zooms, table rows get room to tap.
+   Class-keyed and outside @layer on purpose (see the .dark note above).
+   --------------------------------------------------------------------------- */
+.rs-bench button {
+  min-height: 56px;
+}
+.rs-bench input {
+  min-height: 56px;
+  font-size: 16px;
+}
+.rs-bench table td,
+.rs-bench table th {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.rs-bench a {
+  color: hsl(var(--primary));
+}
+.rs-bench a:hover {
+  color: hsl(var(--primary) / 0.75);
+}
+
+/* NameplateCapture: the placeholder viewfinder's hatch. */
+.rs-viewfinder {
+  background-image: repeating-linear-gradient(45deg, hsl(var(--foreground) / 0.05) 0 12px, transparent 12px 24px);
+}

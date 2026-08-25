@@ -28,3 +28,21 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
 - The compiled `dist/style.css` only contains utilities used inside the package plus the `safelist` in `packages/ui/tailwind.config.ts`. `conventions.md` enumerates that vocabulary — if the safelist changes, re-validate the header's class table against `ds-bundle/_ds_bundle.css`.
 - Grades were image-judged for every story (69/69) on the first sync; nothing was sibling-trusted or capped.
 - The three overlay components render the `Open` story as their card; adding a new overlay component needs the same `cardMode: "single"` override.
+
+## Fixture Bench handoff (2026-08-25)
+
+- The handoff's `_ds/` folder was this package's first sync (tokens identical to `src/styles.css`). What it
+  added came back into `packages/ui`: `buildDiagramSvg` + `DiagramModel` (from `diagram-render.js` /
+  `uploads/diagram.json`), `DiagramThreeView` (from `fx-three-view.js`), `BenchShell`, `NameplateCapture`,
+  `SectionHeading`, and the `.rs-bench` / `.rs-viewfinder` / `.rs-three-label` / renderer rules in `styles.css`.
+  The `safelist` in `packages/ui/tailwind.config.ts` now equals the conventions table exactly (it used to be
+  broader). 31 components; stories `Primitives/SectionHeading`, `Resolver/{BenchShell,DiagramThreeView,NameplateCapture}`,
+  plus `Resolver/Diagram` gained `Isometric` and `Flat`.
+- `DiagramThreeView` dynamic-imports `three` (a regular dependency of `packages/ui`, external to `dist/index.js`
+  via `rollupOptions.external`). The converter bundling `dist/index.js` must resolve `three` and
+  `three/addons/*` from `packages/ui/node_modules` — `--node-modules packages/ui/node_modules` already does.
+  Expect `_ds_bundle.js` to grow by roughly the size of three. Its cards need WebGL in the capture browser;
+  headless Chromium falls back to SwiftShader, so they should render — if a card comes back blank or
+  `[GRID_OVERFLOW]`, add `cfg.overrides.DiagramThreeView` like the overlay components.
+- `Resolver/BenchShell` stories are fullscreen 1366×1024 compositions (the handoff's `Bench Shell.dc.html`
+  states). The reference storybook captures them at the story canvas size; grade the shell, not the crop.

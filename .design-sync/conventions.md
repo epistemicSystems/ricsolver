@@ -22,13 +22,14 @@ Style your own layout with Tailwind classes. Colors must come from the token voc
 | Type | `text-xs` `text-sm` `text-base` `text-lg` `text-xl` `text-2xl` `text-4xl` `font-mono` `font-medium` `font-semibold` `tabular-nums` `uppercase` `tracking-wide` `truncate` |
 | Elevation | `shadow-sm` `shadow` `shadow-md` |
 
-Conventions the components themselves follow: part numbers and model codes are `font-mono font-semibold`; section headings are `text-xs font-medium uppercase tracking-wide text-muted-foreground`; page content sits in `container` with `py-6`.
+Conventions the components themselves follow: part numbers and model codes are `font-mono font-semibold`; section headings are `SectionHeading` (`text-xs font-medium uppercase tracking-wide text-muted-foreground`); page content sits in `container` with `py-6`.
 
 ## Where the truth lives
 
 - `styles.css` imports `_ds_bundle.css`, which holds every token as a CSS variable on `:root` and `.dark` (e.g. `--primary`, `--hole`, `--validated`), the compiled utilities, and the `.rs-diagram` rules that style exploded-view SVGs.
-- Each component ships `components/<group>/<Name>/<Name>.d.ts` (the `<Name>Props` contract) and `<Name>.prompt.md` (usage). Groups: `primitives` (Alert, Badge, Button, Card, Dialog, Input, Label, Popover, Separator, Table, Tabs, Tooltip) and `resolver` (AppShell, BomTable, CandidateCounter, CodeInput, DecodeStrip, Diagram, DiscriminatorCard, EvidenceTrail, FamilyChip, KitList, PacketStatus, ProcedureList, ProvenanceBadge, ReplacementCode, SpecList).
+- Each component ships `components/<group>/<Name>/<Name>.d.ts` (the `<Name>Props` contract) and `<Name>.prompt.md` (usage). Groups: `primitives` (Alert, Badge, Button, Card, Dialog, Input, Label, Popover, SectionHeading, Separator, Table, Tabs, Tooltip) and `resolver` (AppShell, BenchShell, BomTable, CandidateCounter, CodeInput, DecodeStrip, Diagram, DiagramThreeView, DiscriminatorCard, EvidenceTrail, FamilyChip, KitList, NameplateCapture, PacketStatus, ProcedureList, ProvenanceBadge, ReplacementCode, SpecList).
 - Resolver components take plain data props (strings, numbers, small shapes declared in their `.d.ts`), never framework objects. `Diagram` takes an inline SVG string whose callouts carry `data-item="<itemNo>"` and whose anchors carry `id="anchor-<name>"`.
+- Exploded views are one data file, many renderers: `buildDiagramSvg(model, { mode: "flat" | "isometric", stamp })` renders the SVG `Diagram` takes from a `DiagramModel` (primitives along the shaft axis), and `DiagramThreeView` renders the same model in three.js. `BenchShell` is the iPad-landscape two-pane frame (diagram or `NameplateCapture` left, the evidence stack right) with `.rs-bench` density: 56px controls, 16px inputs. Section headings are `SectionHeading`.
 
 ## An idiomatic screen
 

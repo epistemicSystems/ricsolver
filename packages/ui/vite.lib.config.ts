@@ -16,6 +16,8 @@ export default defineConfig({
     lib: { entry: "src/index.ts", formats: ["es"], fileName: "index", cssFileName: "style" },
     cssCodeSplit: false,
     sourcemap: true,
-    rollupOptions: { external: ["react", "react-dom", "react/jsx-runtime", "react-dom/client"] },
+    // three stays external and is only reached through DiagramThreeView's dynamic import, so the
+    // consumer's bundler loads it on demand and dedupes it with its own copy.
+    rollupOptions: { external: ["react", "react-dom", "react/jsx-runtime", "react-dom/client", "three", /^three\//] },
   },
 });

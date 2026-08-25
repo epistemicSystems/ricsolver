@@ -8,12 +8,20 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
     "./style.css": "./dist/style.css",
     "./tailwind.preset": "./tailwind.preset.ts"
   },
-  "files": ["dist", "tailwind.preset.ts"],
-  "sideEffects": ["**/*.css"],
+  "files": [
+    "dist",
+    "tailwind.preset.ts"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "build": "vite build -c vite.lib.config.ts",
     "dev": "vite build -c vite.lib.config.ts --watch",
@@ -37,12 +45,14 @@
     "clsx": "^2.1.0",
     "lucide-react": "^0.577.0",
     "react-zoom-pan-pinch": "^3.7.0",
-    "tailwind-merge": "^3.0.0"
+    "tailwind-merge": "^3.0.0",
+    "three": "^0.185.1"
   },
   "devDependencies": {
     "@storybook/react-vite": "^9.1.0",
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.185.4",
     "@vitejs/plugin-react": "^5.1.0",
     "autoprefixer": "^10.4.0",
     "postcss": "^8.5.0",

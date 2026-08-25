@@ -66,7 +66,10 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
   in the table are prose markers, not class names — a validator that treats them as classes will report three
   false misses.
 - Known render warn unchanged: `tokens: 110 defined, 71 referenced (1 missing, below threshold)`.
-- **DS changed after the last sync (2026-08-25, bench app build), re-sync pending:** `BenchShell` panes gained
+- **Re-synced 2026-08-25 (evening) after the bench app build:** `BenchShell` panes gained
   `[&>*]:shrink-0` (a scrolling flex column squeezed `Table`/`Diagram` into inner scroll boxes — found on the
   real app, invisible in the story captures), and `.rs-bench input` is scoped to non-checkbox/radio inputs.
-  Styling + one component source: expect `BenchShell` to re-grade and every card to re-ship on the next driver run.
+  The driver keyed nothing as changed (grades follow story sources, not component sources): the fix arrived as a
+  bundle + styling re-ship of all 31 cards. A deliberate `compare.mjs --components BenchShell --spot-check-components
+  BenchShell --max-stories 7` confirmed all 7 states still match, with the BOM header now visible in the resolved
+  states. Lesson: a component-source-only change never re-grades on its own — spot-check the component by name.

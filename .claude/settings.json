@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm test:*)",
+      "Bash(pnpm typecheck:*)",
+      "Bash(pnpm validate:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm decode:*)",
+      "Bash(pnpm --filter @resolver/ui build:*)",
+      "Bash(pnpm --filter @resolver/web build:*)",
+      "Bash(pnpm exec vitest run:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)"
+    ]
+  }
+}

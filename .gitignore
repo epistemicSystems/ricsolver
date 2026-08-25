@@ -13,3 +13,6 @@ data/families/*/sources/*.pdf
 .design-sync/node_modules
 .ds-sync/
 ds-bundle/
+
+# Claude Design handoff bundles are inputs, not source; their specs are kept as markdown next to them
+docs/design/*.zip

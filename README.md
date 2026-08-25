@@ -14,7 +14,9 @@ output is a **RepairPacket** with provenance on every claim. The grammar is data
 manufacturer is adding a directory under `data/families/`. Models are used to author data and interpret
 evidence, never to produce a part number.
 
-Read `docs/two-pager.md` → `docs/prd.md` → `docs/tdd.md` → `docs/execution-plan.md`.
+Read `docs/two-pager.md` → `docs/prd.md` → `docs/tdd.md` → `docs/execution-plan.md`. `docs/sources.md` is the source
+audit that says which families are buildable; `docs/diagrams.md` is the exploded-view contract; `docs/design/` holds the
+Claude Design handoff specs. `CLAUDE.md` (root and per package) is the working guide for anyone — or any agent — editing the repo.
 
 ## Layout
 
@@ -25,7 +27,7 @@ packages/ui        Design system: tokens, shadcn-style primitives, domain compon
 apps/web           Vite + React app: the bench — one two-pane frame whose entry / resolving / resolved states are derived from the evidence log
 data/families/*    One directory per (family, revision); JSON grammar/BOM/kits + diagram.json (exploded-view model); validated at build
 tests/             Golden, round-trip property, constraint, narrowing, safety, fact tests
-docs/              Two-pager, PRD, TDD, execution plan, source audit
+docs/              Two-pager, PRD, TDD, execution plan, source audit, diagrams contract, design handoff specs
 ```
 
 ## Try it
@@ -55,8 +57,15 @@ and a BOM line depends on it, while leaving the control position open because no
 - `validated` provenance requires `validatedBy` and `validatedAt`; `placeholder` is visible, never silent.
 - The evidence log is append-only; removal is a retraction entry.
 
-## Next (execution plan, Stage 0–1)
+## Where this stands (execution plan)
 
-- Spike 0.2: fill in `docs/sources.md`.
-- Sprint 1.1: `data/families/rexroth-a10vso-31/` hand-authored from the datasheet, every token with provenance,
-  every datasheet example in `examples[]`. The engine needs no changes.
+- **Stage 0 done.** Schemas, `fixture-tiny`, CI, and the source audit (`docs/sources.md`; human verification of the
+  on-domain documents still open).
+- **Stage 1 engine done on the fixture.** Parse/print with holes and resync, three-valued constraints, narrowing,
+  required-set resolution, fact store, `pnpm decode`. No real family is authored yet.
+- **Stage 4's bench is built ahead of the data.** The three states, fail-narrow, mark-failed, export, Dexie sessions,
+  bundled data, the isometric diagram — all on `fixture-tiny`.
+- **Next: Sprint 1.1 — the first real family.** `data/families/rexroth-a10vso-31/` hand-authored from RE 92711 /
+  RE-A 92711 with provenance on every token and every datasheet example in `examples[]`; BOM as `placeholder` until
+  curated (parts are gated). Zero-placeholder packets come from the Danfoss families (Char-Lynn 2000, VQ). The engine
+  needs no changes. Then Stage 2: `packages/pipeline`.

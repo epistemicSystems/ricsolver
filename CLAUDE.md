@@ -1,0 +1,70 @@
+# resolver
+
+Model code in, verified repair packet out. A hydraulic component's nameplate code is a sentence in a
+per-family grammar; `packages/core` parses it into an AST, narrows a candidate set from evidence, and
+selects parts through three-valued predicates. The grammar is data. Models author data and interpret
+evidence; they never produce a part number.
+
+Read `docs/two-pager.md` → `docs/prd.md` → `docs/tdd.md` → `docs/execution-plan.md`. `docs/sources.md`
+says which families are actually buildable and why.
+
+## Commands (always from the repo root)
+
+```
+pnpm install
+pnpm validate                      # every data/families/* validates (schemas + cross-file checks + diagram)
+pnpm test                          # Vitest projects: core (node) + ui (jsdom); subpackages have NO test script
+pnpm typecheck                     # root tsc + packages/ui + apps/web
+pnpm build                         # packages/ui/dist then apps/web/dist
+pnpm decode <familyId> "<code>"    # bench CLI: decode strip, diagnostics, candidate count
+pnpm dev                           # the bench at :5173 (builds @resolver/ui first)
+pnpm storybook                     # component catalog at :6006
+pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # one file
+```
+
+## Layout
+
+| Path | What lives there |
+|---|---|
+| `packages/schemas` | Zod schemas — the single definition of every concept — plus `checkBundle` / `checkDiagram` cross-file checks |
+| `packages/core` | Pure resolver: `parse`, `print`, `narrow`, `select`, `resolve`, facts. `browser.ts` is the barrel without Node loaders |
+| `packages/ui` | Design system `@resolver/ui`; synced to claude.ai/design. See `packages/ui/CLAUDE.md` |
+| `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
+| `data/families/<id>/` | One directory per (family, revision). See `data/families/CLAUDE.md` before authoring |
+| `tests/` | Engine tests: goldens (from `grammar.examples`), round-trip, constraints, narrowing, safety, facts |
+| `docs/` | Product and engineering docs, source audit, `diagrams.md`, `design/` (Claude Design handoff specs) |
+| `.design-sync/` | claude.ai/design sync inputs: `config.json`, `NOTES.md`, `conventions.md` are committed; the rest is transient |
+
+## Invariants the tests enforce — never weaken these
+
+- Every example code in a family's datasheet is a golden test (`grammar.examples`).
+- `parse ∘ print` and `print ∘ parse` are identities on legal codes.
+- A constraint is never silently accepted; violations block `status: "resolved"`.
+- A packet is never `resolved` while a `safetyCritical` position is a hole.
+- A BOM line whose predicate is `unknown` is never emitted; it goes to `undetermined`.
+- `validated` provenance requires `validatedBy` and `validatedAt`; `placeholder` renders visibly, never silently.
+- The evidence log is append-only; removal is a retraction entry (`{retracts: id}`), never a filter.
+
+## Conventions
+
+- TypeScript strict (root `tsconfig.json` has `exactOptionalPropertyTypes`; `packages/ui` and `apps/web` turn only that off),
+  ESM, double quotes, semicolons, 2-space indent. `packages/core` imports with `.js` suffixes; the others don't. Keep each package's style.
+- Family-specific behavior is data. If a family needs application code, the schema is wrong — fix the schema.
+- The resolver is pure: no I/O, no model calls, no UI. Everything a screen shows is `resolve(bundle, evidence)` mapped to view-models in `apps/web/src/lib/view.ts`.
+- UI components take plain view-model props, never core or schema types.
+- Provenance is a required field. Gated part numbers are entered as `placeholder` with a locator, never invented.
+- Only manufacturer domains count as official sources; distributor copies may be cited as locators, never linked or republished.
+
+## Gotchas
+
+- Node 25 defines an inert `localStorage`; `vitest.setup.ts` replaces it and adds `fake-indexeddb` for the Dexie store. Don't "fix" jsdom.
+- `packages/ui/vite.lib.config.ts` is the library build; `vite.config.ts` is what Storybook uses. Never merge them.
+- Class-keyed token blocks in `packages/ui/src/styles.css` (`.dark`, `.rs-*`) must stay outside `@layer` or Tailwind drops them.
+- `apps/web` runs no Tailwind of its own: only the classes in `packages/ui/README.md`'s allow-list exist, and `allowlist.test.tsx` fails on anything else.
+- The three.js diagram view is behind `VITE_THREE_VIEW=1` and is tree-shaken out otherwise.
+- After changing `packages/ui/src`, rebuild `dist/` (`pnpm --filter @resolver/ui build`) before running the app; apps/web consumes `dist`.
+
+## Git etiquette
+
+- Work on a branch, commit, fast-forward into `main`. Commit `.design-sync/{config.json,NOTES.md,conventions.md}` with the change that caused them.
+- Never commit build output (`dist/`, `storybook-static/`, `ds-bundle/`, `.ds-sync/`), sync caches, `data/families/*/drafts/`, source PDFs, or the `docs/design/*.zip` bundles.

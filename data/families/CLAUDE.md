@@ -1,0 +1,34 @@
+# data/families — authoring a family
+
+One directory per (family, revision): `familyId = manufacturer-series-revision`, e.g. `rexroth-a10vso-31`.
+A new revision is a new directory whose `family.json` declares `supersedes`; grammars are never edited to
+cover a new revision. `fixture-tiny` is the synthetic family every UI and engine test runs against — keep it
+tiny and never make it resemble a real part number.
+
+## Files
+
+| File | Schema (`packages/schemas`) | Notes |
+|---|---|---|
+| `family.json` | `Family` | `repairParadigm` drives the resolved screen and what "resolved" requires |
+| `grammar.json` | `Grammar` | positions in code order; `examples[]` are the golden tests; `canonical` maps positions to the shared attribute vocabulary |
+| `bom.json`, `kits.json`, `procedures.json` | `BomLine[]`, `Kit[]`, `Procedure[]` | every line carries `appliesWhen` (three-valued `Expr`) and provenance |
+| `discriminators.json` | `Discriminator[]` | `diagramAnchor` names an `anchor-<name>` in the diagram |
+| `diagram.json` | `Diagram` | primitives along the shaft axis; `itemNo` joins the BOM — see `docs/diagrams.md`. `diagram.svg` is the hand-drawn fallback |
+| `sources/` | — | source PDFs (gitignored) or a note with the official document id + locator |
+| `drafts/` | — | pipeline output awaiting review (gitignored) |
+
+`pnpm validate` must pass before anything ships: schemas, `checkBundle` (every predicate references real positions/tokens, kits include real items), `checkDiagram` (callouts are BOM items, anchors match discriminators).
+
+## Provenance rules
+
+- Every token, constraint, BOM line, kit, procedure, and discriminator carries `provenance` — `sourceId` + `locator` ("p. 12, table 3"), `extractedBy`, `status`.
+- `validated` requires `validatedBy` and `validatedAt` and means a human opened the on-domain document.
+- Only manufacturer-domain documents are official. Record the exact edition and regional variant in `sourceId` (RE / RE-A / RE-E / RE-P differ). Distributor copies are locator notes at most.
+- Gated part numbers (Rexroth spc portal, distributor lists) are entered as `status: "placeholder"` with a locator — never as a value, never republished.
+- Nothing is invented: no part number, token, or cross-reference without a locator into a real document.
+
+## Naming
+
+- Position ids (`size`, `control`, `rot`, `seals`…) are the namespace every predicate references; renaming one is a migration.
+- Mark `safetyCritical` positions (rotation, spool symbol): the resolver refuses a packet while they are holes.
+- Token `attrs` hold physical values (`displacementCc: 71`) so `attr` predicates and the v2 transpile can read them.

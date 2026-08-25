@@ -1,0 +1,16 @@
+{
+  "projectId": "3a228e5e-861a-43a3-97eb-fb932796bc67",
+  "pkg": "@resolver/ui",
+  "globalName": "ResolverUI",
+  "shape": "storybook",
+  "storybookConfigDir": "packages/ui/.storybook",
+  "storybookStatic": ".design-sync/sb-reference",
+  "buildCmd": "pnpm --filter @resolver/ui build",
+  "entry": "packages/ui/dist/index.js",
+  "readmeHeader": ".design-sync/conventions.md",
+  "overrides": {
+    "Dialog": { "cardMode": "single", "primaryStory": "Open" },
+    "Popover": { "cardMode": "single", "primaryStory": "Open" },
+    "Tooltip": { "cardMode": "single", "primaryStory": "Open" }
+  }
+}

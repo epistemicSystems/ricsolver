@@ -1,0 +1,33 @@
+{
+  "familyId": "fixture-tiny", "version": "1", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"},
+  "positions": [
+    { "id": "type", "label": "Type", "tokens": [ { "value": "FX", "meaning": "Fixture axial piston pump", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "size", "label": "Size (cc)", "separatorBefore": " ", "tokens": [
+      { "value": "10", "meaning": "10 cc/rev", "attrs": { "displacementCc": 10 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "20", "meaning": "20 cc/rev", "attrs": { "displacementCc": 20 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "45", "meaning": "45 cc/rev", "attrs": { "displacementCc": 45 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "control", "label": "Control", "separatorBefore": " ", "tokens": [
+      { "value": "A", "meaning": "Pressure control", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "B", "meaning": "Flow control", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "C1", "meaning": "Load sensing, variant 1", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "rev", "label": "Series revision", "separatorBefore": "/", "tokens": [
+      { "value": "10", "meaning": "Series 10", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "rot", "label": "Rotation", "safetyCritical": true, "tokens": [
+      { "value": "R", "meaning": "Clockwise", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "L", "meaning": "Counter-clockwise", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "seals", "label": "Seals", "separatorBefore": "-", "tokens": [
+      { "value": "N", "meaning": "NBR", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "V", "meaning": "FKM", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "ports", "label": "Ports", "optional": true, "tokens": [
+      { "value": "M", "meaning": "Metric ports", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "S", "meaning": "SAE ports", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] }
+  ],
+  "constraints": [
+    { "id": "c1-needs-size", "description": "Load sensing C1 only available on size 20 and 45",
+      "when": { "eq": ["control", "C1"] }, "require": { "in": ["size", ["20", "45"]] }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+  ],
+  "examples": [
+    { "code": "FX 10 A/10R-N" }, { "code": "FX 20 C1/10L-VM" }, { "code": "FX 45 B/10R-NS", "note": "with SAE ports" }
+  ],
+  "canonical": { "size": "displacementCc", "rot": "rotation", "seals": "sealMaterial" }
+}

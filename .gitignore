@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+data/families/*/drafts/
+data/families/*/sources/*.pdf

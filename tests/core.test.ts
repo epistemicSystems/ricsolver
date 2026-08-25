@@ -1,0 +1,203 @@
+import { describe, expect, it } from "vitest";
+import {
+  answerEvidence, candidateCount, codeEvidence, compileFacts, diffFacts, evaluate, factsByStatus,
+  isDetermined, loadAllFamilies, loadFamily, narrow, openAst, parse, print, provenanceOf, resolve,
+} from "@resolver/core";
+import type { Ast } from "@resolver/core";
+import type { FamilyBundle, Grammar } from "@resolver/schemas";
+
+const families = loadAllFamilies("data/families");
+const fx = loadFamily("data/families/fixture-tiny");
+
+// ---------------------------------------------------------------------------
+// F11: every datasheet example is a passing golden test — for every family.
+// ---------------------------------------------------------------------------
+describe.each(families.map((b) => [b.family.familyId, b] as const))("golden: %s", (_id, b) => {
+  it.each(b.grammar.examples.map((e) => [e.code] as const))("parses %s with zero diagnostics", (code) => {
+    const r = parse(b.grammar, code);
+    expect(r.diagnostics).toEqual([]);
+    for (const p of b.grammar.positions) if (!p.optional) expect(isDetermined(r.ast[p.id])).toBe(true);
+  });
+  it("print∘parse is identity on every example", () => {
+    for (const e of b.grammar.examples) {
+      const r = parse(b.grammar, e.code);
+      const p = print(b.grammar, r.ast);
+      expect(p).toEqual({ code: r.normalized });
+    }
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Round-trip property: parse(print(ast)) == ast for generated legal ASTs.
+// ---------------------------------------------------------------------------
+function* legalAsts(g: Grammar, limit: number): Generator<Ast> {
+  let seed = 12345;
+  const rnd = () => (seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff;
+  for (let n = 0; n < limit; n++) {
+    const ast: Ast = {};
+    for (const p of g.positions) {
+      if (p.optional && rnd() < 0.5) { ast[p.id] = { hole: true, domain: [...p.tokens] }; continue; }
+      ast[p.id] = { token: p.tokens[Math.floor(rnd() * p.tokens.length)]! };
+    }
+    yield ast;
+  }
+}
+describe("round-trip property", () => {
+  it("parse(print(ast)) reproduces every determined slot (1000 generated ASTs)", () => {
+    let n = 0;
+    for (const ast of legalAsts(fx.grammar, 1000)) {
+      const p = print(fx.grammar, ast);
+      if (!("code" in p)) throw new Error("generated AST should print");
+      const back = parse(fx.grammar, p.code);
+      expect(back.diagnostics).toEqual([]);
+      for (const [pid, slot] of Object.entries(ast)) {
+        if (isDetermined(slot)) expect((back.ast[pid] as { token: { value: string } }).token.value).toBe(slot.token.value);
+      }
+      n++;
+    }
+    expect(n).toBe(1000);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// F2: partial / malformed input yields holes with legal tokens, not errors.
+// ---------------------------------------------------------------------------
+describe("partial parsing", () => {
+  it("reports a hole with the legal domain and resyncs on the next separator", () => {
+    const r = parse(fx.grammar, "FX 45 ?/10R-N");
+    expect(r.diagnostics.map((d) => d.position)).toEqual(["control"]);
+    expect(r.diagnostics[0]!.legal).toEqual(["A", "B", "C1"]);
+    expect(isDetermined(r.ast["rev"])).toBe(true);
+    expect(isDetermined(r.ast["rot"])).toBe(true);
+  });
+  it("truncated code reports missing positions", () => {
+    const r = parse(fx.grammar, "FX 20");
+    expect(r.diagnostics.map((d) => d.message)).toContain("missing Control");
+  });
+  it("tolerates lowercase and stray spaces", () => {
+    const r = parse(fx.grammar, "fx 20 c1 / 10L - VM");
+    expect(r.diagnostics).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// F3: constraints. Three-valued evaluation.
+// ---------------------------------------------------------------------------
+describe("constraints and three-valued expr", () => {
+  it("evaluates unknown against a hole, true/false against a token", () => {
+    const ast = openAst(fx.grammar);
+    expect(evaluate({ eq: ["size", "20"] }, ast)).toBe("unknown");
+    expect(evaluate({ eq: ["size", "20"] }, { ...ast, size: { token: fx.grammar.positions[1]!.tokens[1]! } })).toBe(true);
+    expect(evaluate({ in: ["size", ["10", "45"]] }, { ...ast, size: { token: fx.grammar.positions[1]!.tokens[1]! } })).toBe(false);
+  });
+  it("attr comparisons work on numeric token attributes", () => {
+    const ast = { ...openAst(fx.grammar), size: { token: fx.grammar.positions[1]!.tokens[2]! } }; // 45
+    expect(evaluate({ attr: ["size", "displacementCc", "gte", 40] }, ast)).toBe(true);
+  });
+  it("positive: C1 with size 20 is legal", () => {
+    expect(narrow(fx.grammar, [codeEvidence("e", "FX 20 C1/10R-N")]).violations).toEqual([]);
+  });
+  it("negative: C1 with size 10 is a violation, never silently accepted", () => {
+    const r = narrow(fx.grammar, [codeEvidence("e", "FX 10 C1/10R-N")]);
+    expect(r.violations).toContain("c1-needs-size");
+    expect(resolve(fx, [codeEvidence("e", "FX 10 C1/10R-N")]).status).toBe("partial");
+  });
+  it("propagates: knowing control=C1 removes size 10 from the domain", () => {
+    const r = narrow(fx.grammar, [{ id: "e", kind: "codeFragment", source: "manual", confidence: 1, implies: { eq: ["control", "C1"] } }]);
+    const size = r.ast["size"]!;
+    expect(isDetermined(size) ? [] : size.domain.map((t) => t.value)).toEqual(["20", "45"]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// F4, F13: narrowing sequence, required set, safety-critical first.
+// ---------------------------------------------------------------------------
+describe("fail-narrow", () => {
+  it("resolves only as far as the repair requires; asks safety-critical first", () => {
+    const step0 = resolve(fx, []);
+    expect(step0.status).toBe("partial");
+    expect(step0.candidateCount).toBe(1 * 3 * 3 * 1 * 2 * 2 * 2);
+    // rotation is safety-critical: it must be asked first regardless of domain sizes.
+    expect(step0.next?.id).toBe("shaft-rotation");
+
+    const log1 = [answerEvidence("a1", step0.next!, "Clockwise")];
+    const step1 = resolve(fx, log1);
+    expect(step1.requiredOpen.sort()).toEqual(["seals", "size"]); // control is NOT required: no BOM depends on it
+    expect(step1.next?.id).toBe("size-stamp"); // larger remaining domain (3) beats seals (2)
+
+    const log2 = [...log1, answerEvidence("a2", step1.next!, "45")];
+    const step2 = resolve(fx, log2);
+    expect(step2.next?.id).toBe("seal-color");
+
+    const log3 = [...log2, answerEvidence("a3", step2.next!, "Black")];
+    const step3 = resolve(fx, log3);
+    expect(step3.status).toBe("resolved"); // control and ports remain holes, and that's fine
+    expect(step3.selection.undetermined.bom).toEqual([]);
+    expect(step3.selection.bom.map((l) => l.partNo).sort()).toEqual(["FX-BRG", "FX-HSG-45", "FX-SEAL-N", "FX-VP-R"]);
+    expect(step3.replacementCode).toBeNull(); // can't print with a required hole (control)
+  });
+
+  it("never issues a resolved packet while a safety-critical position is a hole (F13)", () => {
+    // Everything the BOM needs is known except rotation; the valve plate depends on it anyway,
+    // but make the point independently: pin the BOM-relevant positions and leave rot open.
+    const log = [
+      { id: "s", kind: "codeFragment" as const, source: "manual" as const, confidence: 1, implies: { eq: ["size", "10"] } as const },
+      { id: "z", kind: "codeFragment" as const, source: "manual" as const, confidence: 1, implies: { eq: ["seals", "N"] } as const },
+    ];
+    const pkt = resolve(fx, log);
+    expect(pkt.status).toBe("partial");
+    expect(pkt.requiredOpen).toContain("rot");
+    expect(pkt.selection.bom.map((l) => l.partNo)).not.toContain("FX-VP-R");
+    expect(pkt.selection.bom.map((l) => l.partNo)).not.toContain("FX-VP-L");
+  });
+
+  it("retraction in the append-only log recomputes everything", () => {
+    const d = fx.discriminators[0]!;
+    const log = [answerEvidence("a1", d, "Clockwise"), { id: "r1", kind: "discriminatorAnswer" as const, source: "manual" as const, confidence: 1, implies: { always: true } as const, retracts: "a1" }];
+    const pkt = resolve(fx, log);
+    expect(isDetermined(pkt.ast["rot"])).toBe(false);
+    expect(pkt.evidenceTrail).toEqual([]);
+  });
+
+  it("cartridgeKit paradigm is resolved when the kit is decidable", () => {
+    const kitFam: FamilyBundle = { ...fx, family: { ...fx.family, repairParadigm: "cartridgeKit" } };
+    const d = fx.discriminators[0]!;
+    // rot (safety) + seals (kit predicate) is enough; size stays open.
+    const pkt = resolve(kitFam, [answerEvidence("a1", d, "Clockwise"), answerEvidence("a2", fx.discriminators[1]!, "Black")]);
+    expect(pkt.status).toBe("resolved");
+    expect(pkt.selection.kits.map((k) => k.partNo)).toEqual(["FX-SK-N"]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Fact store: provenance is a query; revision diff is set difference.
+// ---------------------------------------------------------------------------
+describe("fact store", () => {
+  it("every fact carries provenance and provenance is queryable per entity", () => {
+    const fs = compileFacts(fx);
+    expect(fs.facts.length).toBeGreaterThan(50);
+    expect(provenanceOf(fs, "bom:12:FX-VP-R")[0]?.status).toBe("validated");
+    expect(factsByStatus(fs, "placeholder")).toEqual([]);
+  });
+  it("revision diff surfaces exactly what changed", () => {
+    const rev2: FamilyBundle = {
+      ...fx,
+      family: { ...fx.family, familyId: "fixture-tiny-20", revision: "20", supersedes: "fixture-tiny" },
+      grammar: { ...fx.grammar, familyId: "fixture-tiny-20", version: "2" },
+      bom: fx.bom.map((l) => (l.partNo === "FX-BRG" ? { ...l, partNo: "FX-BRG-2", desc: "Bearing, updated" } : l)),
+    };
+    const d = diffFacts(compileFacts(fx), compileFacts(rev2));
+    expect(d.removed.some((f) => f.e === "bom:20:FX-BRG")).toBe(true);
+    expect(d.added.some((f) => f.e === "bom:20:FX-BRG-2")).toBe(true);
+    expect(d.added.some((f) => f.a === "supersedes" && f.v === "fixture-tiny")).toBe(true);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Schema gate: validated provenance requires a validator; predicates must reference real tokens.
+// ---------------------------------------------------------------------------
+describe("schema gates", () => {
+  it("candidateCount on the open AST is the product of domains", () => {
+    expect(candidateCount(openAst(fx.grammar))).toBe(72);
+  });
+});

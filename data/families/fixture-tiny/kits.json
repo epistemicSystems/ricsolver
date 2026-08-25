@@ -1,0 +1,4 @@
+[
+  { "kitId": "seal-n", "partNo": "FX-SK-N", "name": "Seal kit, NBR", "includes": ["7"], "appliesWhen": { "eq": ["seals", "N"] }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "kitId": "seal-v", "partNo": "FX-SK-V", "name": "Seal kit, FKM", "includes": ["7"], "appliesWhen": { "eq": ["seals", "V"] }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+]

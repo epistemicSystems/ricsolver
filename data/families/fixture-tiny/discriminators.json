@@ -1,0 +1,16 @@
+[
+  { "id": "shaft-rotation", "targets": ["rot"], "question": "Which way does the shaft turn viewed from the shaft end?",
+    "howTo": "Look at the rotation arrow cast into the housing near the shaft, or turn by hand while watching the port block.",
+    "diagramAnchor": "anchor-shaft",
+    "answers": [ { "label": "Clockwise", "implies": { "eq": ["rot", "R"] } }, { "label": "Counter-clockwise", "implies": { "eq": ["rot", "L"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "seal-color", "targets": ["seals"], "question": "What color is the shaft seal?",
+    "howTo": "Remove the shaft seal cover; NBR is black, FKM is typically brown or green.",
+    "diagramAnchor": "anchor-seal",
+    "answers": [ { "label": "Black", "implies": { "eq": ["seals", "N"] } }, { "label": "Brown/green", "implies": { "eq": ["seals", "V"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "size-stamp", "targets": ["size"], "question": "What size is stamped on the cylinder block?",
+    "howTo": "Read the number stamped on the rotating group.",
+    "answers": [ { "label": "10", "implies": { "eq": ["size", "10"] } }, { "label": "20", "implies": { "eq": ["size", "20"] } }, { "label": "45", "implies": { "eq": ["size", "45"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+]

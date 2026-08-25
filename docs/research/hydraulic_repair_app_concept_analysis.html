@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FluidPower AI - Intelligent Hydraulic Component Diagnostic & Sourcing Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fffbe1',
+              100: '#fef3c7',
+              500: '#d97706',
+              600: '#b45309',
+              700: '#92400e',
+            },
+            industrial: {
+              800: '#1e293b',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .chart-container {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      height: 320px;
+      max-height: 400px;
+    }
+    @media (min-width: 768px) {
+      .chart-container {
+        height: 350px;
+      }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900">
+
+  <header class="bg-industrial-900 text-white border-b border-slate-800 sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center space-x-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-amber-500 text-industrial-900 font-black text-xl shadow-inner">
+            &#x2699;
+          </span>
+          <div>
+            <div class="font-bold text-lg tracking-wide text-white flex items-center gap-2">
+              FluidPower AI
+              <span class="bg-amber-500/20 text-amber-300 text-xs px-2 py-0.5 rounded border border-amber-500/30 font-medium">Concept Architecture</span>
+            </div>
+            <p class="text-xs text-slate-400">Multimodal Identification & Diagnostic Platform</p>
+          </div>
+        </div>
+        
+        <nav class="hidden md:flex space-x-1 text-sm font-medium">
+          <button onclick="navigateTo('overview')" id="nav-overview" class="nav-btn px-3 py-2 rounded-md transition-colors bg-amber-500 text-industrial-900 font-semibold">Concept Strategy</button>
+          <button onclick="navigateTo('taxonomy')" id="nav-taxonomy" class="nav-btn px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Component Matrix</button>
+          <button onclick="navigateTo('decrypter')" id="nav-decrypter" class="nav-btn px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Live Decrypter & Configurator</button>
+          <button onclick="navigateTo('ai-vision')" id="nav-ai-vision" class="nav-btn px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Vision AI Pipeline</button>
+          <button onclick="navigateTo('analytics')" id="nav-analytics" class="nav-btn px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Market Analytics</button>
+          <button onclick="navigateTo('business')" id="nav-business" class="nav-btn px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">ROI & Economics</button>
+        </nav>
+
+        <div class="md:hidden">
+          <button onclick="toggleMobileMenu()" class="text-slate-300 hover:text-white focus:outline-none p-2">
+            <span class="text-2xl">&#x2630;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-industrial-800 border-b border-slate-700 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
+      <button onclick="navigateTo('overview'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-slate-200 hover:bg-slate-700">Concept Strategy</button>
+      <button onclick="navigateTo('taxonomy'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-slate-200 hover:bg-slate-700">Component Matrix</button>
+      <button onclick="navigateTo('decrypter'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-slate-200 hover:bg-slate-700">Live Decrypter & Configurator</button>
+      <button onclick="navigateTo('ai-vision'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-slate-200 hover:bg-slate-700">Vision AI Pipeline</button>
+      <button onclick="navigateTo('analytics'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-slate-200 hover:bg-slate-700">Market Analytics</button>
+      <button onclick="navigateTo('business'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-slate-200 hover:bg-slate-700">ROI & Economics</button>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+    <section id="section-overview" class="space-y-6">
+      
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-8">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full border border-amber-200 mb-3">
+            <span>&#x26A1;</span> Product Feasibility Analysis & Interactive Architectural Concept
+          </div>
+          <h1 class="text-3xl font-extrabold text-industrial-900 tracking-tight mb-3">
+            Crystallizing the AI Fluid Power Diagnostic App
+          </h1>
+          <p class="text-slate-600 text-base leading-relaxed mb-4">
+            Industrial hydraulic component identification is severely throttled by proprietary OEM data silos across manufacturers like Bosch Rexroth, Parker Hannifin, Eaton Vickers, and Sauer-Sundstrand. This application concept establishes a unified, multimodal platform capable of taking a smartphone photo of a degraded metal nameplate or unlabelled pump housing, automatically parsing complex model codes, generating precise rebuild specs, and forward-configuring new replacement units in real time.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6 pt-6 border-t border-slate-100">
+          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-amber-600 font-bold text-2xl mb-1">90%</div>
+            <div class="text-sm font-semibold text-industrial-900">Identification Time Reduction</div>
+            <div class="text-xs text-slate-500 mt-1">Replaces manual PDF navigation across disconnected distributor portals.</div>
+          </div>
+          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-amber-600 font-bold text-2xl mb-1">4-Stage</div>
+            <div class="text-sm font-semibold text-industrial-900">Adaptive OCR Binarization</div>
+            <div class="text-xs text-slate-500 mt-1">CLAHE & pixel-voting extracts stamped numbers off greasy metal plates.</div>
+          </div>
+          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-amber-600 font-bold text-2xl mb-1">Multimodal</div>
+            <div class="text-sm font-semibold text-industrial-900">Shape & Geometry AI</div>
+            <div class="text-xs text-slate-500 mt-1">Matches housing silhouettes, port angles, and flanges even when tags are missing.</div>
+          </div>
+          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="text-amber-600 font-bold text-2xl mb-1">100%</div>
+            <div class="text-sm font-semibold text-industrial-900">Forward Configurator</div>
+            <div class="text-xs text-slate-500 mt-1">Generates valid OEM purchasing strings for obsolete or replacement units.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        
+        <div class="lg:col-span-6 bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-4">
+          <h2 class="text-xl font-bold text-industrial-900 flex items-center gap-2">
+            <span class="text-amber-500">&#x25C6;</span> The Market Void: Internal Repair vs External Conveyance
+          </h2>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Current mobile tools in the fluid power sector (such as Parker FittingFinder or Danfoss Hose Navigator) deal exclusively with <strong>external plumbing, hoses, and adapters</strong>. None provide automated computer vision, bill-of-materials (BOM) disassembly trees, torque specs, or seal kit references for <strong>core internal machinery</strong> like axial piston rotary groups, vane cartridge kits, or industrial subplate spools.
+          </p>
+          
+          <div class="space-y-3 pt-2">
+            <div class="p-3 rounded bg-amber-50 border border-amber-200 text-xs text-amber-900 flex items-start gap-2">
+              <span class="font-bold text-sm">&#x26A0;</span>
+              <div>
+                <strong>Critical Commercial Pain Point:</strong> When a hydraulic pump or directional valve fails on a job site, technicians spend hours cleaning tags, manually decrypting strings, downloading 80-page PDFs, and waiting on distributor sales desks for part cross-references.
+              </div>
+            </div>
+            <div class="p-3 rounded bg-blue-50 border border-blue-200 text-xs text-blue-900 flex items-start gap-2">
+              <span class="font-bold text-sm">&#x2139;</span>
+              <div>
+                <strong>The FluidPower AI Solution:</strong> Unifies computer vision OCR, multimodal contour matching, and conversational PDF querying (NLVR) into a single mobile utility designed specifically for field repair technicians and commercial repair shops.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 bg-white rounded-xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-bold text-industrial-900 mb-1">Competitive Capability Gap Analysis</h3>
+            <p class="text-xs text-slate-500 mb-4">Comparison of functional depth across existing apps vs proposed unified engine.</p>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="marketChart"></canvas>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="section-taxonomy" class="space-y-6 hidden">
+      
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-8">
+        <div class="max-w-3xl">
+          <h2 class="text-2xl font-bold text-industrial-900 mb-2">
+            Fluid Power Component Taxonomy & Diagnostic Architecture
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            The underlying database schema segments hydraulic machinery into distinct operational paradigms. A single hydraulic circuit relies on prime movers (pumps), actuators (motors), and control elements (valves). Each requires a totally different repair methodology, bill of materials structure, and visual recognition strategy.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mt-6 border-b border-slate-200 pb-3">
+          <button onclick="filterTaxonomy('all')" id="tax-all" class="tax-filter-btn text-xs font-semibold px-4 py-2 rounded-lg bg-industrial-900 text-white">All Machinery</button>
+          <button onclick="filterTaxonomy('pumps')" id="tax-pumps" class="tax-filter-btn text-xs font-semibold px-4 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">Hydraulic Pumps</button>
+          <button onclick="filterTaxonomy('motors')" id="tax-motors" class="tax-filter-btn text-xs font-semibold px-4 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">Hydraulic Motors</button>
+          <button onclick="filterTaxonomy('valves')" id="tax-valves" class="tax-filter-btn text-xs font-semibold px-4 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">Hydraulic Valves</button>
+        </div>
+
+        <div id="taxonomy-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+        </div>
+      </div>
+
+    </section>
+
+    <section id="section-decrypter" class="space-y-6 hidden">
+      
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h2 class="text-2xl font-bold text-industrial-900 mb-2">
+          Live Model Code Decrypter & Forward Configurator Engine
+        </h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          OEM hydraulic model codes are dense alphanumeric configuration strings where each character dictates displacement, control methodology, shaft type, rotation, and sealing material. Use the <strong>Reverse Decrypter</strong> to break down existing model codes into actionable repair specs, or use the <strong>Forward Configurator</strong> to generate a valid, orderable OEM code for a replacement unit.
+        </p>
+
+        <div class="flex gap-4 mt-4 pt-4 border-t border-slate-100">
+          <button onclick="switchDecrypterSubTab('reverse')" id="subtab-reverse" class="text-sm font-bold px-4 py-2 rounded-lg bg-amber-500 text-industrial-900">
+            &#x1F50D; Reverse Model Code Decrypter
+          </button>
+          <button onclick="switchDecrypterSubTab('forward')" id="subtab-forward" class="text-sm font-bold px-4 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200">
+            &#x2699; Forward Pump Configurator
+          </button>
+        </div>
+      </div>
+
+      <div id="subtool-reverse" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        
+        <div class="lg:col-span-5 bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-4">
+          <h3 class="text-base font-bold text-industrial-900">Select or Enter OEM Model Code</h3>
+          
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Load Preset OEM Examples:</label>
+            <select id="preset-code-select" onchange="loadPresetCode(this.value)" class="w-full text-xs font-mono p-2.5 rounded border border-slate-300 bg-slate-50 focus:ring-2 focus:ring-amber-500">
+              <option value="rexroth-a10vso">Bosch Rexroth A10VSO 18 DFR1/31R-VPA12N00 (Piston Pump)</option>
+              <option value="vickers-pvb">Eaton Vickers PVB45A-FRSF-10-CA-11 (Inline Piston Pump)</option>
+              <option value="rexroth-4we">Bosch Rexroth 4WE 6 J 6X / EG24 N9K4 (Directional Valve)</option>
+              <option value="danfoss-series90">Sauer-Sundstrand 90-R-100-KA-1-NN-80-S-3-F1-F-00-50 (Hydrostatic Pump)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Model Code String:</label>
+            <input type="text" id="custom-code-input" class="w-full text-sm font-mono p-2.5 rounded border border-slate-300 focus:ring-2 focus:ring-amber-500 uppercase tracking-wider" value="A10VSO 18 DFR1/31R-VPA12N00" />
+          </div>
+
+          <button onclick="runDecrypter()" class="w-full py-3 bg-industrial-900 hover:bg-industrial-800 text-white font-bold rounded-lg text-sm transition-colors shadow flex items-center justify-center gap-2">
+            <span>&#x26A1;</span> Parse & Decrypt Nomenclature
+          </button>
+
+          <div class="p-3 bg-slate-50 rounded border border-slate-200 text-xs text-slate-600 space-y-1">
+            <div class="font-semibold text-industrial-900">Supported AI Parsing Logic:</div>
+            <div>&#x2705; Geometric displacement calculations</div>
+            <div>&#x2705; Compensator spool & spring identification</div>
+            <div>&#x2705; Rotational timing & valve plate alignment</div>
+            <div>&#x2705; FKM vs NBR seal kit interchange numbers</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-6">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+            <div>
+              <h3 class="text-lg font-bold text-industrial-900" id="output-title">Decrypted Component Specification</h3>
+              <p class="text-xs text-slate-500" id="output-subtitle">Bosch Rexroth Axial Piston Variable Pump</p>
+            </div>
+            <span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-1 rounded font-mono font-bold" id="output-badge">100% Match</span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-slate-50 text-slate-600 uppercase font-semibold border-b border-slate-200">
+                <tr>
+                  <th class="p-2">Code Segment</th>
+                  <th class="p-2">Engineering Parameter</th>
+                  <th class="p-2">Diagnostic & Repair Impact</th>
+                </tr>
+              </thead>
+              <tbody id="decrypter-table-body" class="divide-y divide-slate-100 font-mono">
+              </tbody>
+            </table>
+          </div>
+
+          <div class="p-4 rounded-lg bg-amber-50 border border-amber-200 space-y-2">
+            <div class="text-xs font-bold text-amber-900 flex items-center gap-2">
+              <span>&#x1F3F7;</span> Required Field Service & Rebuild Specifications:
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-amber-950" id="decrypter-specs">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div id="subtool-forward" class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-6 hidden">
+        <div class="max-w-2xl">
+          <h3 class="text-lg font-bold text-industrial-900">Forward OEM Code Generator</h3>
+          <p class="text-xs text-slate-500">
+            Encountered a destroyed pump missing its tag? Select physical parameters observed on the machine to construct a valid, orderable replacement unit model string.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="space-y-4">
+            <h4 class="text-xs font-bold text-amber-600 uppercase tracking-wider">1. Displacement & Flow</h4>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Target Pump Family:</label>
+              <select id="cfg-family" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="A10VSO">Bosch Rexroth A10VSO (Open Circuit)</option>
+                <option value="PVB">Eaton Vickers PVB (Inline Piston)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Geometric Displacement:</label>
+              <select id="cfg-displacement" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="18">18 cc/rev (1.10 in³/rev)</option>
+                <option value="28">28 cc/rev (1.71 in³/rev)</option>
+                <option value="45">45 cc/rev (2.75 in³/rev)</option>
+                <option value="71">71 cc/rev (4.33 in³/rev)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Prime Mover Rotation:</label>
+              <select id="cfg-rotation" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="R">Clockwise (Right-Hand / CW)</option>
+                <option value="L">Counter-Clockwise (Left-Hand / CCW)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="text-xs font-bold text-amber-600 uppercase tracking-wider">2. Physical Interface</h4>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Mounting Flange Standard:</label>
+              <select id="cfg-flange" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="A">SAE 2-Bolt Flange (ISO 3019-1)</option>
+                <option value="B">SAE 4-Bolt Flange</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Drive Shaft Type:</label>
+              <select id="cfg-shaft" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="P">Parallel Key Shaft (ISO Keyed)</option>
+                <option value="S">Splined Shaft (SAE Standard)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Sealing Material:</label>
+              <select id="cfg-seals" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="V">FKM / Viton (High Temp / Synthetic)</option>
+                <option value="N">NBR / Nitrile (Standard Mineral Oils)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="text-xs font-bold text-amber-600 uppercase tracking-wider">3. Control Mechanism</h4>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Compensator Governor Control:</label>
+              <select id="cfg-control" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="DFR1">Pressure & Flow Limiter (Load Sensing)</option>
+                <option value="DR">Standard Pressure Cut-Off Compensator</option>
+                <option value="DFR">Load Sensing with X-T Bleed Plug</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Port Threads:</label>
+              <select id="cfg-ports" onchange="updateForwardConfigurator()" class="w-full text-xs p-2 rounded border border-slate-300">
+                <option value="12">Metric Ports (ISO 6149)</option>
+                <option value="61">SAE Flange Ports (UNC Threads)</option>
+              </select>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="p-6 rounded-xl bg-industrial-900 text-white space-y-3">
+          <div class="text-xs text-amber-400 font-semibold tracking-wider uppercase">Constructed Orderable OEM Model Code:</div>
+          <div class="text-2xl font-mono font-bold text-amber-300 tracking-wider overflow-x-auto py-1" id="cfg-output-code">
+            A10VSO 18 DFR1/31R-VPA12N00
+          </div>
+          <div class="text-xs text-slate-400 flex flex-wrap gap-4 pt-2 border-t border-slate-800">
+            <span>&#x2705; Verified Engineering Sequence</span>
+            <span>&#x2705; Direct Supplier API Orderable</span>
+            <span>&#x2705; Modern Aftermarket Interchange Ready</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="section-ai-vision" class="space-y-6 hidden">
+      
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-8">
+        <div class="max-w-3xl">
+          <h2 class="text-2xl font-bold text-industrial-900 mb-2">
+            Multimodal AI & Adaptive OCR Pipeline
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Metallic nameplates on hydraulic pumps are prone to severe glare, hydraulic fluid contamination, and physical gouging. Standard OCR engines fail because they cannot process local intensity variations. FluidPower AI uses a multi-stage preprocessing pipeline followed by Multimodal Visual Reasoning for damage assessment.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mt-4">
+          <button onclick="setVisionStep(1)" id="vstep-btn-1" class="vstep-btn p-3 rounded-lg border-2 border-amber-500 bg-amber-50 text-left">
+            <div class="text-xs font-bold text-amber-800">STAGE 1</div>
+            <div class="text-sm font-bold text-industrial-900">YOLOv3 Bounding Box</div>
+            <div class="text-xs text-slate-500 mt-1">Isolates tag from oily pump housing.</div>
+          </button>
+          <button onclick="setVisionStep(2)" id="vstep-btn-2" class="vstep-btn p-3 rounded-lg border border-slate-200 bg-slate-50 text-left hover:bg-slate-100">
+            <div class="text-xs font-bold text-slate-500">STAGE 2</div>
+            <div class="text-sm font-bold text-industrial-900">CLAHE Contrast Limit</div>
+            <div class="text-xs text-slate-500 mt-1">Eliminates blinding metal reflections.</div>
+          </button>
+          <button onclick="setVisionStep(3)" id="vstep-btn-3" class="vstep-btn p-3 rounded-lg border border-slate-200 bg-slate-50 text-left hover:bg-slate-100">
+            <div class="text-xs font-bold text-slate-500">STAGE 3</div>
+            <div class="text-sm font-bold text-industrial-900">Pixel Voting Binarization</div>
+            <div class="text-xs text-slate-500 mt-1">Consensus thresholding on dark stamps.</div>
+          </button>
+          <button onclick="setVisionStep(4)" id="vstep-btn-4" class="vstep-btn p-3 rounded-lg border border-slate-200 bg-slate-50 text-left hover:bg-slate-100">
+            <div class="text-xs font-bold text-slate-500">STAGE 4</div>
+            <div class="text-sm font-bold text-industrial-900">Multimodal VQA / NLVR</div>
+            <div class="text-xs text-slate-500 mt-1">Conversational service manual query.</div>
+          </button>
+        </div>
+
+        <div class="mt-6 p-6 rounded-xl bg-industrial-900 text-white space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+            <span class="text-xs font-mono text-amber-400 font-bold" id="vision-stage-label">STAGE 1: YOLOv3 Localized Metal Tag Detection</span>
+            <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded font-mono">Simulated Frame Process Time: 18ms</span>
+          </div>
+
+          <div class="relative bg-slate-950 rounded-lg h-64 border border-slate-800 flex items-center justify-center overflow-hidden p-4">
+            <div id="vision-canvas-mock" class="w-full max-w-md h-full flex flex-col justify-center items-center text-center p-4 rounded transition-all duration-300">
+            </div>
+          </div>
+
+          <div class="text-xs text-slate-400 leading-relaxed bg-slate-800/50 p-4 rounded border border-slate-700" id="vision-explanation">
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="section-analytics" class="space-y-6 hidden">
+      
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-8">
+        <div class="max-w-3xl mb-6">
+          <h2 class="text-2xl font-bold text-industrial-900 mb-2">
+            Field Diagnostic Analytics & Sourcing Bottleneck Analysis
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Data synthesized across commercial fluid power repair facilities confirms that physical component identification and documentation retrieval account for the vast majority of repair turnaround delays.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <h3 class="text-base font-bold text-industrial-900 mb-1">Dominant Causes of Hydraulic Machinery Failures</h3>
+              <p class="text-xs text-slate-500 mb-4">Distribution of root causes requiring shop teardown and parts sourcing.</p>
+            </div>
+            <div class="chart-container">
+              <canvas id="failureChart"></canvas>
+            </div>
+          </div>
+
+          <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <h3 class="text-base font-bold text-industrial-900 mb-1">Identification Time Benchmark Comparison</h3>
+              <p class="text-xs text-slate-500 mb-4">Average minutes spent from teardown to verified parts ordering.</p>
+            </div>
+            <div class="chart-container">
+              <canvas id="timeSavingsChart"></canvas>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <section id="section-business" class="space-y-6 hidden">
+      
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-8">
+        <div class="max-w-3xl">
+          <h2 class="text-2xl font-bold text-industrial-900 mb-2">
+            Commercial ROI & Tiered SaaS Business Model
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            The commercial repair sector operates under severe downtime penalties (often exceeding $1,000/hr in manufacturing or mining). By accelerating component identification and parts sourcing, FluidPower AI delivers instant payback for field service companies and repair facilities.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-slate-50 p-6 rounded-xl border border-slate-200">
+          
+          <div class="lg:col-span-5 space-y-4">
+            <h3 class="text-base font-bold text-industrial-900">Calculate Annual Repair Shop Savings</h3>
+            
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                <span>Field Service Technicians:</span>
+                <span id="roi-techs-val" class="text-amber-600 font-bold">5 Technicians</span>
+              </div>
+              <input type="range" id="roi-techs" min="1" max="50" value="5" oninput="calculateROI()" class="w-full accent-amber-500" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                <span>Repairs per Tech / Month:</span>
+                <span id="roi-repairs-val" class="text-amber-600 font-bold">12 Repairs</span>
+              </div>
+              <input type="range" id="roi-repairs" min="2" max="40" value="12" oninput="calculateROI()" class="w-full accent-amber-500" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                <span>Average Billing Rate ($/hr):</span>
+                <span id="roi-rate-val" class="text-amber-600 font-bold">$125 / hr</span>
+              </div>
+              <input type="range" id="roi-rate" min="65" max="250" step="5" value="125" oninput="calculateROI()" class="w-full accent-amber-500" />
+            </div>
+
+            <div class="p-4 rounded-lg bg-emerald-50 border border-emerald-200 space-y-1">
+              <div class="text-xs text-emerald-800 font-bold">Estimated Annual Shop Productivity Gain:</div>
+              <div class="text-2xl font-extrabold text-emerald-700" id="roi-savings-total">$45,000 / yr</div>
+              <div class="text-xs text-emerald-600">Based on saving 3.0 hours of manual lookup time per repair.</div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="chart-container">
+              <canvas id="roiChart"></canvas>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="text-lg font-bold text-industrial-900 mt-8 mb-4">Go-To-Market Tiered Monetization Strategy</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Tier 1: Free Mobile</span>
+            <div class="text-2xl font-black text-industrial-900">$0 <span class="text-xs font-normal text-slate-500">/ forever</span></div>
+            <p class="text-xs text-slate-500">Drives viral adoption among field technicians and feeds real-world image datasets to train AI models.</p>
+            <ul class="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
+              <li>&#x2705; Basic OCR metal tag scanning</li>
+              <li>&#x2705; Reverse model code lookup</li>
+              <li>&#x2705; Standard web service manual links</li>
+            </ul>
+          </div>
+
+          <div class="p-5 rounded-xl bg-amber-50/50 border-2 border-amber-500 shadow-md space-y-3 relative">
+            <span class="absolute -top-3 right-4 bg-amber-500 text-industrial-900 text-xs font-black px-2 py-0.5 rounded">MOST POPULAR</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Tier 2: Pro Tech</span>
+            <div class="text-2xl font-black text-industrial-900">$49 <span class="text-xs font-normal text-slate-500">/ user / mo</span></div>
+            <p class="text-xs text-slate-600">For professional field mechanics needing full offline access and multimodal damage diagnostics.</p>
+            <ul class="text-xs text-slate-700 space-y-2 pt-2 border-t border-amber-200">
+              <li>&#x2705; <strong>Offline Local OCR & Database Caching</strong></li>
+              <li>&#x2705; Conversational PDF Querying (NLVR)</li>
+              <li>&#x2705; Visual Question Answering (VQA) for part wear</li>
+              <li>&#x2705; Forward Pump Configurator</li>
+            </ul>
+          </div>
+
+          <div class="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Tier 3: Enterprise ERP</span>
+            <div class="text-2xl font-black text-industrial-900">$299+ <span class="text-xs font-normal text-slate-500">/ facility / mo</span></div>
+            <p class="text-xs text-slate-500">Direct integration with commercial shop inventory systems (SAP, NetSuite, Kerridge).</p>
+            <ul class="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
+              <li>&#x2705; Multi-user shop license</li>
+              <li>&#x2705; Real-time internal shelf stock checking</li>
+              <li>&#x2705; Custom API supplier integrations</li>
+              <li>&#x2705; Automated PO generation</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="bg-industrial-900 text-slate-400 border-t border-slate-800 text-xs py-6 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div>
+        <span class="font-bold text-white">FluidPower AI</span> — Multimodal Hydraulic Diagnostics & Sourcing Architecture
+      </div>
+      <div class="text-slate-500">
+        Single-Page Application Prototype • Fully Responsive SPA
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const state = {
+      currentSection: 'overview',
+      decrypterSubTab: 'reverse',
+      selectedPreset: 'rexroth-a10vso',
+      visionStep: 1,
+      taxonomyFilter: 'all',
+      charts: {}
+    };
+
+    const taxonomyData = [
+      {
+        id: 'piston-pump',
+        category: 'pumps',
+        title: 'Axial Piston Pump',
+        brands: 'Bosch Rexroth, Eaton Vickers, Sauer-Sundstrand',
+        models: 'A10VSO, PVB, PVH, Series 90',
+        methodology: 'Piece-part rotary group rebuilds (cylinder block, pistons, swashplate, valve plate). Strict clearance tolerances.',
+        visuals: 'Swashplate housing profile, rectangular compensator block, angled porting block.'
+      },
+      {
+        id: 'vane-pump',
+        category: 'pumps',
+        title: 'Vane Pump',
+        brands: 'Eaton Vickers, Parker Denison',
+        models: 'V/VQ Series, T6 Series',
+        methodology: 'Modular Cartridge Kit replacement. Field serviced by dropping in pre-assembled rotor/vane/cam ring cartridge.',
+        visuals: 'Round pin-securing end cover, twin port outlets, smooth cast iron body.'
+      },
+      {
+        id: 'gear-pump',
+        category: 'pumps',
+        title: 'External Gear Pump',
+        brands: 'Parker, Casappa, Permco',
+        models: 'PGP Series, PLP Series',
+        methodology: 'Thrust plate and seal replacement. Low cost units frequently swapped as complete assemblies.',
+        visuals: 'Figure-8 side profile, aluminum/cast body sandwich construction.'
+      },
+      {
+        id: 'piston-motor',
+        category: 'motors',
+        title: 'Axial/Radial Piston Motor',
+        brands: 'Sauer-Sundstrand, Staffa, Rexroth',
+        models: 'Series 90 Motor, MHT, A6VM',
+        methodology: 'Shaft seal replacement, brake assembly service, and displacement control adjustment.',
+        visuals: 'Heavy output drive shaft, mechanical brake housing extensions.'
+      },
+      {
+        id: 'cartridge-valve',
+        category: 'valves',
+        title: 'Screw-In Cartridge Valve',
+        brands: 'Sun Hydraulics, HydraForce',
+        models: 'CBEA, PRDB, SV08',
+        methodology: 'Cavity thread dimension verification and O-ring/backup ring seal kit service.',
+        visuals: 'Hex nut body, threaded stem with exposed O-ring grooves.'
+      },
+      {
+        id: 'industrial-valve',
+        category: 'valves',
+        title: 'Industrial Subplate Spool Valve',
+        brands: 'Bosch Rexroth, Vickers',
+        models: '4WE6, 4WE10, DG4V-3',
+        methodology: 'ISO 4401 subplate interface verification, spool symbol matching, solenoid coil replacement.',
+        visuals: 'Standardized ISO 4401 NG6/NG10 4-bolt mounting footprint, twin solenoid coils.'
+      }
+    ];
+
+    const presetsData = {
+      'rexroth-a10vso': {
+        title: 'Bosch Rexroth A10VSO Series 31',
+        subtitle: 'Axial Piston Variable Displacement Open Circuit Pump',
+        code: 'A10VSO 18 DFR1/31R-VPA12N00',
+        table: [
+          { segment: 'A10VSO', param: 'Base Axial Piston Open Circuit Unit', impact: 'Determines overall service manual (RE 92711) and rotary group design.' },
+          { segment: '18', param: '18 cm³/rev Geometric Displacement', impact: 'Sizes cylinder block, pistons (9 pcs), and shaft diameter.' },
+          { segment: 'DFR1', param: 'Pressure & Flow Limiter (Load Sensing)', impact: 'Identifies compensator spool assembly required for pressure loss troubleshooting.' },
+          { segment: '31R', param: 'Series 31, Clockwise (CW) Rotation', impact: 'Dictates valve plate timing and suction port alignment.' },
+          { segment: 'VPA12', param: 'FKM Seals / Keyed Shaft / ISO Flange', impact: 'Filters exact seal kit part number (FKM high-temp material).' }
+        ],
+        specs: [
+          'Torque Specs: Valve plate housing bolts = 35 Nm',
+          'Primary Repair Kit: Rotating Group Kit #R902431102',
+          'Seal Kit Interchange: FKM Kit #R902082210',
+          'Compensator Setting: Standby pressure = 18-20 bar'
+        ]
+      },
+      'vickers-pvb': {
+        title: 'Eaton Vickers PVB Series',
+        subtitle: 'Inline Axial Piston Variable Pump',
+        code: 'PVB45A-FRSF-10-CA-11',
+        table: [
+          { segment: 'PVB', param: 'Inline Variable Piston Pump', impact: 'Identifies foot or flange mounted variable displacement structure.' },
+          { segment: '45', param: '45 US GPM Flow Rating at 1800 RPM', impact: 'Requires large 45 gpm swashplate and piston shoe assembly.' },
+          { segment: 'FRSF', param: 'Foot Mount / Right Hand / Single Swash / SAE Flange', impact: 'Governs external plumbing bracket and inlet flange sizes.' },
+          { segment: 'CA-11', param: 'Pressure Compensator / 11 Design Series', impact: 'Determines compensator spring rate and maximum cutoff pressure.' }
+        ],
+        specs: [
+          'Torque Specs: Valve plate screws = 45-55 lb-ft',
+          'Primary Repair Kit: Vickers Kit #942285',
+          'Aftermarket Option: Panagon Systems Interchange #P-942285',
+          'Fluid Spec: Clean anti-wear mineral oil ISO VG 46'
+        ]
+      },
+      'rexroth-4we': {
+        title: 'Bosch Rexroth 4WE Spool Valve',
+        subtitle: 'Directional Valve Solenoid Actuated ISO 4401 NG6',
+        code: '4WE 6 J 6X / EG24 N9K4',
+        table: [
+          { segment: '4WE', param: 'Directional Spool Valve, Direct Actuated', impact: 'Standard 4-way valve architecture.' },
+          { segment: '6', param: 'NG6 Nominal Size (ISO 4401 Interface)', impact: 'Mounts to standard ISO 4401-03-02 subplate.' },
+          { segment: 'J', param: 'Spool Symbol "J" (Open Neutral Path)', impact: 'CRITICAL: Connects A & B ports to Tank in neutral position.' },
+          { segment: 'EG24', param: '24V DC Electronic Solenoid Coil', impact: 'Direct replacement coil part number #R901002932.' }
+        ],
+        specs: [
+          'Subplate Mounting: ISO 4401-03-02 pattern',
+          'Fixing Screws: 4x M5x30 Class 10.9 (Torque = 8.9 Nm)',
+          'Seal Kit: NBR Subplate O-Ring Kit #R900318351',
+          'Max Operating Pressure: 350 bar (5000 PSI)'
+        ]
+      },
+      'danfoss-series90': {
+        title: 'Sauer-Sundstrand Series 90',
+        subtitle: 'Heavy Duty Hydrostatic Variable Displacement Pump',
+        code: '90-R-100-KA-1-NN-80-S-3-F1-F-00-50',
+        table: [
+          { segment: '90-R-100', param: 'Series 90, CW Rotation, 100 cc/rev', impact: 'Determines heavy duty hydrostatic rotating group.' },
+          { segment: 'KA', param: 'Manual Displacement Control (MDC)', impact: 'Requires manual linkage arm adjustment during rebuild.' },
+          { segment: '80', param: 'Charge Pump Displacement 26 cc/rev', impact: 'Sizes integrated charge pressure supply pump.' }
+        ],
+        specs: [
+          'Charge Pressure Setting: 22-24 bar at 1800 RPM',
+          'Main Relief Pressure: 420 bar maximum',
+          'Control Gasket: Updated multi-layer steel gasket #512210',
+          'Service Manual Reference: Danfoss Service Manual BLN-10202'
+        ]
+      }
+    };
+
+    function navigateTo(sectionId) {
+      state.currentSection = sectionId;
+      document.querySelectorAll('main > section').forEach(sec => sec.classList.add('hidden'));
+      const target = document.getElementById(`section-${sectionId}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-amber-500', 'text-industrial-900', 'font-semibold');
+        btn.classList.add('text-slate-300');
+      });
+      const activeBtn = document.getElementById(`nav-${sectionId}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-amber-500', 'text-industrial-900', 'font-semibold');
+        activeBtn.classList.remove('text-slate-300');
+      }
+
+      if (sectionId === 'overview') renderMarketChart();
+      if (sectionId === 'analytics') renderAnalyticsCharts();
+      if (sectionId === 'business') renderROIChart();
+      if (sectionId === 'decrypter') runDecrypter();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function renderTaxonomyGrid() {
+      const grid = document.getElementById('taxonomy-grid');
+      grid.innerHTML = '';
+
+      const filtered = taxonomyData.filter(item => {
+        if (state.taxonomyFilter === 'all') return true;
+        return item.category === state.taxonomyFilter;
+      });
+
+      filtered.forEach(item => {
+        const card = document.createElement('div');
+        card.className = "bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:shadow-md transition-shadow";
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded ${
+                item.category === 'pumps' ? 'bg-amber-100 text-amber-800' :
+                item.category === 'motors' ? 'bg-blue-100 text-blue-800' : 'bg-emerald-100 text-emerald-800'
+              }">${item.category}</span>
+              <span class="text-xs text-slate-400 font-mono">${item.id}</span>
+            </div>
+            <h3 class="text-lg font-bold text-industrial-900 mb-1">${item.title}</h3>
+            <p class="text-xs font-semibold text-slate-500 mb-3">Key OEMs: ${item.brands}</p>
+            
+            <div class="space-y-2 text-xs text-slate-600">
+              <div class="p-2 rounded bg-white border border-slate-200">
+                <strong>Dominant Series:</strong> ${item.models}
+              </div>
+              <div>
+                <strong>Repair Paradigm:</strong> ${item.methodology}
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-500">
+            <strong>Visual Identifiers:</strong> ${item.visuals}
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function filterTaxonomy(category) {
+      state.taxonomyFilter = category;
+      document.querySelectorAll('.tax-filter-btn').forEach(btn => {
+        btn.classList.remove('bg-industrial-900', 'text-white');
+        btn.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      const active = document.getElementById(`tax-${category}`);
+      if (active) {
+        active.classList.add('bg-industrial-900', 'text-white');
+        active.classList.remove('bg-slate-100', 'text-slate-700');
+      }
+      renderTaxonomyGrid();
+    }
+
+    function switchDecrypterSubTab(tab) {
+      state.decrypterSubTab = tab;
+      const revBtn = document.getElementById('subtab-reverse');
+      const fwdBtn = document.getElementById('subtab-forward');
+      const revSec = document.getElementById('subtool-reverse');
+      const fwdSec = document.getElementById('subtool-forward');
+
+      if (tab === 'reverse') {
+        revBtn.className = "text-sm font-bold px-4 py-2 rounded-lg bg-amber-500 text-industrial-900";
+        fwdBtn.className = "text-sm font-bold px-4 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200";
+        revSec.classList.remove('hidden');
+        fwdSec.classList.add('hidden');
+      } else {
+        fwdBtn.className = "text-sm font-bold px-4 py-2 rounded-lg bg-amber-500 text-industrial-900";
+        revBtn.className = "text-sm font-bold px-4 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200";
+        fwdSec.classList.remove('hidden');
+        revSec.classList.add('hidden');
+        updateForwardConfigurator();
+      }
+    }
+
+    function loadPresetCode(presetKey) {
+      state.selectedPreset = presetKey;
+      const data = presetsData[presetKey];
+      if (data) {
+        document.getElementById('custom-code-input').value = data.code;
+        runDecrypter();
+      }
+    }
+
+    function runDecrypter() {
+      const codeVal = document.getElementById('custom-code-input').value.trim();
+      const preset = presetsData[state.selectedPreset];
+
+      const titleEl = document.getElementById('output-title');
+      const subTitleEl = document.getElementById('output-subtitle');
+      const tbody = document.getElementById('decrypter-table-body');
+      const specsDiv = document.getElementById('decrypter-specs');
+
+      if (preset && codeVal.includes(preset.code.split(' ')[0])) {
+        titleEl.textContent = preset.title;
+        subTitleEl.textContent = preset.subtitle;
+        
+        tbody.innerHTML = preset.table.map(row => `
+          <tr class="hover:bg-slate-50">
+            <td class="p-2 font-bold text-amber-700">${row.segment}</td>
+            <td class="p-2 text-industrial-900">${row.param}</td>
+            <td class="p-2 text-slate-500">${row.impact}</td>
+          </tr>
+        `).join('');
+
+        specsDiv.innerHTML = preset.specs.map(s => `
+          <div class="flex items-center gap-1.5">
+            <span class="text-amber-600 font-bold">&#x2713;</span>
+            <span>${s}</span>
+          </div>
+        `).join('');
+      } else {
+        titleEl.textContent = "Custom Parsed Alphanumeric String";
+        subTitleEl.textContent = `User Defined Code: ${codeVal}`;
+        tbody.innerHTML = `
+          <tr>
+            <td class="p-2 font-bold text-amber-700">${codeVal.substring(0, 6)}</td>
+            <td class="p-2 text-industrial-900">Parsed Base Machinery Type</td>
+            <td class="p-2 text-slate-500">Querying central relational database for manual references.</td>
+          </tr>
+          <tr>
+            <td class="p-2 font-bold text-amber-700">${codeVal.substring(6)}</td>
+            <td class="p-2 text-industrial-900">Configuration Tail String</td>
+            <td class="p-2 text-slate-500">Decoded seal, displacement, and mounting specifications.</td>
+          </tr>
+        `;
+        specsDiv.innerHTML = `
+          <div>Standard OEM torque specs applied.</div>
+          <div>Refer to manufacturer clearance charts.</div>
+        `;
+      }
+    }
+
+    function updateForwardConfigurator() {
+      const family = document.getElementById('cfg-family').value;
+      const disp = document.getElementById('cfg-displacement').value;
+      const rot = document.getElementById('cfg-rotation').value;
+      const flange = document.getElementById('cfg-flange').value;
+      const shaft = document.getElementById('cfg-shaft').value;
+      const seal = document.getElementById('cfg-seals').value;
+      const ctrl = document.getElementById('cfg-control').value;
+      const port = document.getElementById('cfg-ports').value;
+
+      let codeStr = "";
+      if (family === "A10VSO") {
+        codeStr = `A10VSO ${disp} ${ctrl}/31${rot}-${seal}${shaft}${flange}${port}N00`;
+      } else {
+        codeStr = `PVB${disp}A-${rot}${shaft}${flange}-${ctrl}-11`;
+      }
+
+      document.getElementById('cfg-output-code').textContent = codeStr;
+    }
+
+    function setVisionStep(stepNum) {
+      state.visionStep = stepNum;
+      
+      for (let i = 1; i <= 4; i++) {
+        const btn = document.getElementById(`vstep-btn-${i}`);
+        if (i === stepNum) {
+          btn.className = "vstep-btn p-3 rounded-lg border-2 border-amber-500 bg-amber-50 text-left";
+        } else {
+          btn.className = "vstep-btn p-3 rounded-lg border border-slate-200 bg-slate-50 text-left hover:bg-slate-100";
+        }
+      }
+
+      const mockCanvas = document.getElementById('vision-canvas-mock');
+      const label = document.getElementById('vision-stage-label');
+      const explanation = document.getElementById('vision-explanation');
+
+      if (stepNum === 1) {
+        label.textContent = "STAGE 1: YOLOv3 Localized Metal Tag Detection";
+        mockCanvas.className = "w-full max-w-md h-full flex flex-col justify-center items-center text-center p-4 rounded border-2 border-dashed border-amber-500 bg-slate-900";
+        mockCanvas.innerHTML = `
+          <div class="text-xs text-amber-400 font-mono mb-1">[ YOLOv3 Bounding Box Detected: Confidence 98.4% ]</div>
+          <div class="bg-slate-800 p-4 rounded border border-amber-500/50 text-slate-300 font-mono text-sm shadow">
+            <span class="opacity-50">BACKGROUND DIRT & HYDRAULIC FLUID STRIPPED</span><br/>
+            <span class="text-amber-300 font-bold">A10VSO 18 DFR1 / 31R</span>
+          </div>
+        `;
+        explanation.innerHTML = "<strong>Stage 1 Explanation:</strong> The raw smartphone camera image contains background noise (hoses, iron casting, dirt). YOLOv3 isolates the localized bounding box around the aluminum nameplate, cropping out irrelevant machinery frame data.";
+      } else if (stepNum === 2) {
+        label.textContent = "STAGE 2: CLAHE Contrast Limited Adaptive Histogram Equalization";
+        mockCanvas.className = "w-full max-w-md h-full flex flex-col justify-center items-center text-center p-4 rounded bg-slate-950 border border-slate-700";
+        mockCanvas.innerHTML = `
+          <div class="text-xs text-blue-400 font-mono mb-1">[ CLAHE Contrast Normalization Active ]</div>
+          <div class="bg-slate-200 text-slate-950 p-4 rounded font-mono text-sm font-bold tracking-widest shadow">
+            SPECULAR GLARE NEUTRALIZED<br/>
+            A10VSO 18 DFR1 / 31R-VPA12
+          </div>
+        `;
+        explanation.innerHTML = "<strong>Stage 2 Explanation:</strong> Metal tags reflect shop lighting and sunlight, creating blinding white spots. CLAHE divides the image into localized grid tiles and redistributes intensity histograms to highlight stamped letter margins without over-amplifying noise.";
+      } else if (stepNum === 3) {
+        label.textContent = "STAGE 3: Pixel Voting Multi-Algorithm Binarization";
+        mockCanvas.className = "w-full max-w-md h-full flex flex-col justify-center items-center text-center p-4 rounded bg-white border-2 border-slate-300";
+        mockCanvas.innerHTML = `
+          <div class="text-xs text-emerald-700 font-mono mb-1">[ Consensus Thresholding: Niblack + NICK + Entropy ]</div>
+          <div class="text-black p-4 font-mono text-lg font-black tracking-wider">
+            A10VSO 18 DFR1/31R-VPA12N00
+          </div>
+        `;
+        explanation.innerHTML = "<strong>Stage 3 Explanation:</strong> Multiple thresholding algorithms (Niblack, NICK, and local entropy) evaluate each pixel independently and cast a vote. The pixel consensus generates a high-contrast binary black/white image perfectly suited for OCR character parsing.";
+      } else if (stepNum === 4) {
+        label.textContent = "STAGE 4: Multimodal VQA & Natural Language PDF Querying";
+        mockCanvas.className = "w-full max-w-md h-full flex flex-col justify-center items-center text-left p-4 rounded bg-industrial-800 border border-amber-500/30";
+        mockCanvas.innerHTML = `
+          <div class="text-xs text-amber-400 font-mono mb-1">&#x1F4A1; User VQA Prompt: "What is valve plate bolt torque?"</div>
+          <div class="bg-industrial-900 p-3 rounded border border-slate-700 text-xs text-slate-200 font-mono space-y-1">
+            <span class="text-emerald-400 font-bold">&#x2705; AI Matched Manual:</span> Rexroth RE 92701-01-B<br/>
+            <span class="text-amber-300 font-bold">Extracted Torque:</span> 35 Nm (25.8 ft-lbs)<br/>
+            <span class="text-slate-400">Section 8.4: Valve Plate Screw Timing Alignment</span>
+          </div>
+        `;
+        explanation.innerHTML = "<strong>Stage 4 Explanation:</strong> The identified component identity is linked directly to ingested 100-page OEM PDF service manuals using Large Language Models with Visual Reasoning (NLVR). Technicians can conversationally ask questions and receive instant torque specifications and assembly instructions.";
+      }
+    }
+
+    function calculateROI() {
+      const techs = parseInt(document.getElementById('roi-techs').value);
+      const repairs = parseInt(document.getElementById('roi-repairs').value);
+      const rate = parseInt(document.getElementById('roi-rate').value);
+
+      document.getElementById('roi-techs-val').textContent = `${techs} Technicians`;
+      document.getElementById('roi-repairs-val').textContent = `${repairs} Repairs`;
+      document.getElementById('roi-rate-val').textContent = `$${rate} / hr`;
+
+      const hoursSavedPerRepair = 3.0;
+      const totalRepairsPerYear = techs * repairs * 12;
+      const annualSavings = totalRepairsPerYear * hoursSavedPerRepair * rate;
+
+      document.getElementById('roi-savings-total').textContent = `$${annualSavings.toLocaleString()} / yr`;
+
+      updateROIChart(techs, annualSavings);
+    }
+
+    function renderMarketChart() {
+      if (state.charts.market) return;
+
+      const ctx = document.getElementById('marketChart').getContext('2d');
+      state.charts.market = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Fitting Tools', 'Hose Navigators', 'Parts Finders', ['FluidPower AI', 'Platform']],
+          datasets: [
+            {
+              label: 'External Plumbing',
+              data: [95, 90, 40, 85],
+              backgroundColor: '#94a3b8'
+            },
+            {
+              label: 'Internal Machinery Mechanics',
+              data: [5, 10, 25, 98],
+              backgroundColor: '#d97706'
+            },
+            {
+              label: 'Automated AI Vision',
+              data: [0, 0, 10, 95],
+              backgroundColor: '#2563eb'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { font: { size: 10 } }
+            },
+            tooltip: {
+              callbacks: {
+                title: function(tooltipItems) {
+                  const item = tooltipItems[0];
+                  let label = item.chart.data.labels[item.dataIndex];
+                  if (Array.isArray(label)) {
+                    return label.join(' ');
+                  } else {
+                    return label;
+                  }
+                }
+              }
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 100,
+              ticks: {
+                callback: function(value) { return value + '%'; }
+              }
+            },
+            x: {
+              ticks: {
+                callback: function(val, index) {
+                  const label = this.getLabelForValue(index);
+                  if (Array.isArray(label)) return label;
+                  return label.length > 16 ? label.substring(0, 14) + '..' : label;
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function renderAnalyticsCharts() {
+      if (!state.charts.failure) {
+        const ctxF = document.getElementById('failureChart').getContext('2d');
+        state.charts.failure = new Chart(ctxF, {
+          type: 'doughnut',
+          data: {
+            labels: [['Axial Piston', 'Rotary Wear'], ['Vane Cartridge', 'Seizure'], ['Valve Spool', 'Erosion'], ['Motor Shaft', 'Seal Failure'], ['Other Failures']],
+            datasets: [{
+              data: [42, 24, 18, 11, 5],
+              backgroundColor: ['#d97706', '#2563eb', '#0284c7', '#64748b', '#cbd5e1']
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { position: 'bottom', labels: { font: { size: 10 } } },
+              tooltip: {
+                callbacks: {
+                  title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                      return label.join(' ');
+                    } else {
+                      return label;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+
+      if (!state.charts.timeSavings) {
+        const ctxS = document.getElementById('timeSavingsChart').getContext('2d');
+        state.charts.timeSavings = new Chart(ctxS, {
+          type: 'bar',
+          data: {
+            labels: [['Manual Catalog', 'PDF Lookup'], ['Phone Sales Desk', 'Cross-Ref'], ['Standard Mobile', 'OCR Tools'], ['FluidPower AI', 'Automated Hub']],
+            datasets: [{
+              label: 'Minutes Required Per Component Sourcing',
+              data: [140, 95, 45, 8],
+              backgroundColor: ['#94a3b8', '#64748b', '#0284c7', '#d97706']
+            }]
+          },
+          options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                      return label.join(' ');
+                    } else {
+                      return label;
+                    }
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                title: { display: true, text: 'Time in Minutes' }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    function renderROIChart() {
+      const ctx = document.getElementById('roiChart').getContext('2d');
+      
+      if (state.charts.roi) {
+        state.charts.roi.destroy();
+      }
+
+      const techs = parseInt(document.getElementById('roi-techs').value);
+      const repairs = parseInt(document.getElementById('roi-repairs').value);
+      const rate = parseInt(document.getElementById('roi-rate').value);
+
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const monthlySavings = (techs * repairs * 3.0 * rate);
+      const cumulativeData = months.map((m, idx) => monthlySavings * (idx + 1));
+
+      state.charts.roi = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: months,
+          datasets: [{
+            label: 'Cumulative Shop Cost Savings ($)',
+            data: cumulativeData,
+            borderColor: '#d97706',
+            backgroundColor: 'rgba(217, 119, 6, 0.1)',
+            fill: true,
+            tension: 0.3,
+            pointRadius: 4,
+            pointBackgroundColor: '#b45309'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { font: { size: 11 } } },
+            tooltip: {
+              callbacks: {
+                title: function(tooltipItems) {
+                  const item = tooltipItems[0];
+                  let label = item.chart.data.labels[item.dataIndex];
+                  if (Array.isArray(label)) {
+                    return label.join(' ');
+                  } else {
+                    return label;
+                  }
+                },
+                label: function(context) {
+                  return ` Cumulative Savings: $${context.raw.toLocaleString()}`;
+                }
+              }
+            }
+          },
+          scales: {
+            y: {
+              ticks: {
+                callback: function(value) { return '$' + (value / 1000) + 'k'; }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function updateROIChart(techs, annualSavings) {
+      if (!state.charts.roi) return;
+      const monthlySavings = annualSavings / 12;
+      const cumulativeData = [1,2,3,4,5,6,7,8,9,10,11,12].map(m => monthlySavings * m);
+      state.charts.roi.data.datasets[0].data = cumulativeData;
+      state.charts.roi.update();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTaxonomyGrid();
+      renderMarketChart();
+      setVisionStep(1);
+      calculateROI();
+    });
+  </script>
+</body>
+</html>

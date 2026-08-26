@@ -1,0 +1,567 @@
+{
+  "familyId": "vickers-vq-20",
+  "version": "1",
+  "provenance": {
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 4, \"Model Code\", the ten numbered boxes of the printed template \"(F3) - **VQ**A*-***20(*)\"; box 4 tokens from the capacity table on p. 2, box 7 tokens from the SHAFTS table on p. 3, box 8 tokens from the inlet cover positions chart at the bottom of p. 4 (boxes 4 and 7 print \"See Table Inside\", box 8 prints \"See Chart Below\"). Family scope from the cover title, p. 1: \"Vane Type Single Pump / 25/26/30/31 VQ Series - 20 Design\" (Service and Parts Manual I-3165-S, Revised 07-01-97).",
+    "extractedBy": "model",
+    "status": "draft"
+  },
+  "normalize": {
+    "uppercase": true,
+    "collapseWhitespace": true
+  },
+  "positions": [
+    {
+      "id": "viton",
+      "label": "Viton Seals",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "F3-",
+          "meaning": "Viton seals. The prefix is printed as \"F3\" immediately ahead of the hyphen that opens the rest of the code; the hyphen is carried inside this token's value so the printed form round-trips when the box is omitted.",
+          "attrs": {
+            "sealMaterial": "Viton"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 1 Viton Seals; the template at the top of p. 4 prints \"(F3) -\" ahead of box 2. Material word \"Viton\" is the manual's own heading for this box; the manual prints no elastomer designation (FKM/NBR) on pp. 1-4. F3 variants of the seal kits and cartridge kits are listed on p. 2 (\"F3 EQUIVALENT 920023\", \"F3 EQUIVALENT 920024\", column \"F3 CART. KIT\").",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "",
+          "meaning": "Omit if not required — no \"F3\" prefix and no leading hyphen is printed. The manual states no seal material for this alternative.",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 1 Viton Seals, row \"(Omit if not required.)\"; the row is silent about the seal material, so no sealMaterial attr is carried.",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "label": "Series",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "25",
+          "meaning": "25VQ series — standard duty, bearing 1705",
+          "attrs": {
+            "frameSize": 25,
+            "duty": "standard",
+            "bearing": "1705"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 25VQ, columns TYPE DUTY (\"STANDARD\") and BEARING (\"1705\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "26",
+          "meaning": "26VQ series — heavy duty, bearing 232750",
+          "attrs": {
+            "frameSize": 26,
+            "duty": "heavy duty",
+            "bearing": "232750"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 26VQ, columns TYPE DUTY (\"HEAVY DUTY\") and BEARING (\"232750\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "30",
+          "meaning": "30VQ series — standard duty, bearing 1705",
+          "attrs": {
+            "frameSize": 30,
+            "duty": "standard",
+            "bearing": "1705"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 30VQ, columns TYPE DUTY (\"STANDARD\") and BEARING (\"1705\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "31",
+          "meaning": "31VQ series — heavy duty, bearing 232750",
+          "attrs": {
+            "frameSize": 31,
+            "duty": "heavy duty",
+            "bearing": "232750"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 31VQ, columns TYPE DUTY (\"HEAVY DUTY\") and BEARING (\"232750\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vaneType",
+      "label": "Vane Type",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "VQ",
+          "meaning": "VQ vane type",
+          "attrs": {
+            "vaneType": "VQ"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 3 Vane Type; the literal \"VQ\" stands in this box's position in the template at the top of p. 4, and in every model designation on pp. 2-4",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "capacity",
+      "label": "SAE Rated Capacity",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "12",
+          "meaning": "SAE rated capacity 12 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 12
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ12A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "14",
+          "meaning": "SAE rated capacity 14 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 14
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ14A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "17",
+          "meaning": "SAE rated capacity 17 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 17
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ17A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "19",
+          "meaning": "SAE rated capacity 19 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 19
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ19A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "21",
+          "meaning": "SAE rated capacity 21 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 21
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ21A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "24",
+          "meaning": "SAE rated capacity 24 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 24
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"3*VQ24A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "28",
+          "meaning": "SAE rated capacity 28 USgpm (rating @ 1200 RPM - 100 psi)",
+          "attrs": {
+            "ratedFlowUsgpm": 28
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"3*VQ28A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ports",
+      "label": "Port Connections",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "A",
+          "meaning": "Inlet connection SAE 4-Bolt, outlet connection SAE 4-Bolt",
+          "attrs": {
+            "inlet": "SAE 4-Bolt",
+            "outlet": "SAE 4-Bolt"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 5 Port Connections, row A, columns Inlet Connection (\"SAE 4-Bolt\") and Outlet Connection (\"SAE 4-Bolt\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B",
+          "meaning": "Inlet connection SAE Str. Thd., outlet connection SAE Str. Thd.",
+          "attrs": {
+            "inlet": "SAE Str. Thd.",
+            "outlet": "SAE Str. Thd."
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 5 Port Connections, row B, columns Inlet Connection (\"SAE Str. Thd.\") and Outlet Connection (\"SAE Str. Thd.\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "C",
+          "meaning": "Inlet connection SAE 4-Bolt, outlet connection SAE Str. Thd.",
+          "attrs": {
+            "inlet": "SAE 4-Bolt",
+            "outlet": "SAE Str. Thd."
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 5 Port Connections, row C, columns Inlet Connection (\"SAE 4-Bolt\") and Outlet Connection (\"SAE Str. Thd.\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "D",
+          "meaning": "Inlet connection SAE Str. Thd., outlet connection SAE 4-Bolt",
+          "attrs": {
+            "inlet": "SAE Str. Thd.",
+            "outlet": "SAE 4-Bolt"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 5 Port Connections, row D, columns Inlet Connection (\"SAE Str. Thd.\") and Outlet Connection (\"SAE 4-Bolt\")",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mounting",
+      "label": "Mounting & Shaft Seals Assembly",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "F",
+          "meaning": "Foot (Single Shaft Seal Assy.)",
+          "attrs": {
+            "mounting": "foot",
+            "shaftSeals": "single"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly, row \"F - Foot (Single Shaft Seal Assy.)\"; the foot-mounting kit is listed on p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table (kit FB-B-10, bracket 199491)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "S",
+          "meaning": "Flange (Double Shaft Seal Assy.)",
+          "attrs": {
+            "mounting": "flange",
+            "shaftSeals": "double"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly, row \"S - Flange (Double Shaft Seal Assy.)\"; p. 3 note \"429283 SHAFT SEAL (USE ON \\\"S\\\" FLANGE MOUNTED MODELS ONLY)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "",
+          "meaning": "Omitted — Flange (Single Shaft Seal Assy.)",
+          "attrs": {
+            "mounting": "flange",
+            "shaftSeals": "single"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly, row \"Omitted- Flange (Single Shaft Seal Assy.)\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shaft",
+      "label": "Shafts",
+      "separatorBefore": "-",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "1",
+          "meaning": "Shaft no. 1 — STRAIGHT, KEYED",
+          "attrs": {
+            "shaftType": "STRAIGHT, KEYED"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 1 (PART NO. 238755), column TYPE (\"STRAIGHT, KEYED\"); KEY 9955; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "3",
+          "meaning": "Shaft no. 3 — KEYED WITH NUT",
+          "attrs": {
+            "shaftType": "KEYED WITH NUT"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 3 (PART NO. 242747), column TYPE (\"KEYED WITH NUT\"); KEY 1617, NUT 18755; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "6",
+          "meaning": "Shaft no. 6 — KEYED SHAFT",
+          "attrs": {
+            "shaftType": "KEYED SHAFT"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 6 (PART NO. 242767), column TYPE (\"KEYED SHAFT\"); KEY 1617; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "11",
+          "meaning": "Shaft no. 11 — SPLINE",
+          "attrs": {
+            "shaftType": "SPLINE",
+            "splined": true
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 11 (PART NO. 238929), column TYPE (\"SPLINE\"); KEY and NUT columns print a dash, as do the DOUBLE SEAL MODELS SHAFT and PART NO. columns",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "86",
+          "meaning": "Shaft no. 86 — STRAIGHT, KEYED, HEAVY DUTY",
+          "attrs": {
+            "shaftType": "STRAIGHT, KEYED, HEAVY DUTY",
+            "heavyDuty": true
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 86 (PART NO. 478826), column TYPE (\"STRAIGHT, KEYED, HEAVY DUTY\"); KEY 3418; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portPosition",
+      "label": "Port Positions",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "A",
+          "meaning": "Inlet cover position A — OPPOSITE OUTLET PORT (viewed from cover end)",
+          "attrs": {
+            "outletPosition": "OPPOSITE OUTLET PORT"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***A-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B",
+          "meaning": "Inlet cover position B — 90° CLOCKWISE FROM OUTLET (viewed from cover end)",
+          "attrs": {
+            "outletPosition": "90 ° CLOCKWISE FROM OUTLET"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***B-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "C",
+          "meaning": "Inlet cover position C — IN-LINE WITH OUTLET (viewed from cover end)",
+          "attrs": {
+            "outletPosition": "IN-LINE WITH OUTLET"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***C-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "D",
+          "meaning": "Inlet cover position D — 90° COUNTERCLOCKWISE FROM OUTLET (viewed from cover end)",
+          "attrs": {
+            "outletPosition": "90 ° COUNTERCLOCKWISE FROM OUTLET"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***D-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "separatorBefore": "-",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "20",
+          "meaning": "20 design",
+          "attrs": {
+            "design": 20
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 9 Design; the literal \"20\" stands in this box's position in the template at the top of p. 4 and in every model designation on pp. 2-4 (e.g. p. 2, cover table, row \"2*VQ*A/C-(*)***-20(*)\"; p. 3, BODY S/A table, row \"2*VQA/D-**-20\"); confirmed by the cover title, p. 1: \"25/26/30/31 VQ Series - 20 Design\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rot",
+      "label": "Rotation",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": true,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "L",
+          "meaning": "Left Hand (CCW Rotation), viewed from the shaft end",
+          "attrs": {
+            "rotation": "left"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 10 Rotation, heading \"(Viewed from Shaft End)\", row \"L - Left Hand (CCW Rotation)\"; p. 4 PARTS ORDERING note: \"IF LEFT HAND ROTATION IS REQUIRED, IT SHOULD BE SPECIFIED ON PARTS ORDER BY ADDING SUFFIX \\\"L\\\" TO KIT NUMBER. FOR EXAMPLE, 416439-L.\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "",
+          "meaning": "Omitted - Right Hand Rotation, viewed from the shaft end",
+          "attrs": {
+            "rotation": "right"
+          },
+          "provenance": {
+            "sourceId": "AX438768117869en-000101",
+            "locator": "p. 4, model code, box 10 Rotation, heading \"(Viewed from Shaft End)\", row \"Omitted - Right Hand Rotation\"",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [],
+  "examples": [],
+  "canonical": {
+    "capacity": "ratedFlowUsgpm",
+    "rot": "rotation",
+    "viton": "sealMaterial"
+  }
+}

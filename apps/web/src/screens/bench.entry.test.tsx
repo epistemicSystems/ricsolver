@@ -30,7 +30,7 @@ describe("bench: entry state (fixture-tiny)", () => {
   it("an unloaded family only leaves a note; the loaded family is evidence on its own", async () => {
     const user = userEvent.setup();
     renderAt("/");
-    await user.click(screen.getByRole("button", { name: /Vickers VQ/ }));
+    await user.click(screen.getByRole("button", { name: /Parker D3W/ }));
     expect(screen.getByText(/is loaded on this bench — other families sync from the library/)).toBeInTheDocument();
     expect(Object.keys(useSessionStore.getState().sessions)).toHaveLength(0);
     expect(pane("Entry")).not.toBeNull();

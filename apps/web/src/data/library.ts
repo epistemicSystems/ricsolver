@@ -21,6 +21,7 @@ export interface BenchFamily {
  * order the plan takes it.
  */
 const library: BenchFamily[] = [
+  // Vickers VQ used to sit here; it is on the bench now (`vickers-vq-20`) and the filter below drops it.
   { key: "lib-vq", familyId: null, displayName: "Vickers VQ", manufacturer: "Vickers", series: "VQ", paradigm: "cartridgeKit" },
   { key: "lib-d3w", familyId: null, displayName: "Parker D3W", manufacturer: "Parker", series: "D3W", paradigm: "valveService" },
   { key: "lib-s90", familyId: null, displayName: "Danfoss Series 90", manufacturer: "Danfoss", series: "Series 90", paradigm: "piecePart" },

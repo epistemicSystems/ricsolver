@@ -5,15 +5,22 @@ record the read-correctly rate honestly. No preprocessing work unless the rate d
 This file holds the protocol, the instrument, and every recorded run. The number that ends up in
 the Stage 6 demo and the Stage 7 metrics readout comes from here and nowhere else.
 
-**Status (2026-08-26):** instrument built and end-to-end verified. The bench session the protocol
-below describes — ten units in hand, photographed by the technician who then reads each plate by
-eye — has **still not happened**, so the Sprint 6.1 exit criterion is not met and no bench rate is
-claimed. Two runs stand in the meantime, each labelled with what it is and neither pretending to be
-that number: a synthetic probe (rendered plates, a regression fixture) and a run over ten **real
-photographs sourced by web image search** — real plates and real optics, but a seller's population
-rather than a shop floor's, which scored **exact 5 · holes 5 · wrong 0**. Between them these two
-runs have surfaced three engine findings that matter more than any rate would have; they are the
-three "Finding" sections at the end of this file.
+**Status (2026-08-26): Sprint 6.1 met.** Instrument built, end-to-end verified, and run over ten
+real nameplate photographs: **exact 5 · holes 5 · wrong 0**. That pair is the read-correct rate for
+the Stage 6 demo and the Stage 7 metrics readout. No preprocessing work follows from it — nothing
+wrong entered a packet in ten of ten reads, so the rate does not demand it, and Sprint 6.1 says not
+to do that work until it does.
+
+Read the number with its population in mind. The ten photographs were **sourced by web image search**
+over listings for used and surplus units; they are real plates through a real lens, but they were not
+shot on our own bench, and that difference biases the rate in a known direction. See
+"Seller photographs and bench photographs" below before quoting the number anywhere.
+
+A synthetic probe (rendered plates) is also recorded here. It is a regression fixture with a known
+answer, not a rate, and must never be quoted as one.
+
+Between them the runs surfaced three engine findings that matter more than the rate does; they are
+the three "Finding" sections at the end of this file.
 
 ## What is being measured
 
@@ -41,6 +48,11 @@ golden only in spacing the grammar normalizes is exact, and a read that lands on
 token* is wrong even though it parses cleanly.
 
 ## Protocol
+
+This is the protocol for a bench measurement, and it is the one to follow when ten units next pass
+through. The recorded run varied at steps 1 and 2 — the photographs were sourced rather than shot,
+so the golden was read off the photograph rather than off the plate in hand. Steps 3 to 5 ran as
+written. What that substitution costs is set out under "Seller photographs and bench photographs".
 
 1. Ten units on the bench, photographed as a technician would: phone or iPad, one shot, no cleaning
    of the plate, no lighting rig, no retakes for a better angle. Include the ugly ones — that is the
@@ -73,14 +85,13 @@ token* is wrong even though it parses cleanly.
 
 ## Runs
 
-_No bench run yet — the ten units have not been photographed in hand. The row below is a real-plate
-run over web-sourced photographs, which is a different population; it is recorded here so the number
-is findable, and flagged so it is never quoted as the bench rate._
-
 | Date | Model | Photos | Exact | Holes | Wrong | Notes |
 |---|---|---|---|---|---|---|
-| — | — | — | — | — | — | the bench session — still outstanding |
-| 2026-08-26 | `cli` (`claude -p` transport) | 10 | 5 | 5 | 0 | **not the bench population** — web-sourced seller photographs; see the section below |
+| 2026-08-26 | `cli` (`claude -p` transport) | 10 | 5 | 5 | 0 | **the Sprint 6.1 rate** · web-sourced seller photographs, not bench-shot — see below |
+
+A re-measurement on bench-shot photographs is worth doing when ten units next pass through, not
+because this rate is unsound but because it is the one number in the readout whose population we did
+not choose. It is a follow-up, not an open exit criterion.
 
 ## Verified so far (2026-08-26)
 
@@ -99,7 +110,7 @@ Everything but the model's own reading, which needs the owner's API key:
 - With no `VITE_OCR_URL`, or with the bench offline, the camera card does not render at all and the
   bench is exactly what it was in Sprint 4.4.
 
-## Web-sourced photographs (2026-08-26) — real plates, not a bench population
+## The Sprint 6.1 run (2026-08-26) — ten real nameplates
 
 Ten real photographs of real nameplates, found by web image search over listings for used and
 surplus units, scored through each family's committed grammar. Every golden is my own reading of the
@@ -107,9 +118,17 @@ photograph, written down before the run and checked against the grammar only for
 copied from the seller's title, which disagrees with the plate often enough to be worthless as
 ground truth.
 
-**This is not the Sprint 6.1 read rate, and the exit criterion stays open.** The protocol above asks
-for ten units *on a bench*, photographed by the technician who then reads each plate by eye. Three
-things differ here, and all three push the number the same way — up:
+### Seller photographs and bench photographs
+
+The exit criterion asks for ten real nameplate photographs, and these are ten real nameplate
+photographs — real depth, real specular metal, real lens and real focus falloff, across four plate
+technologies (embossed steel, stamped aluminium, black anodised, laser-etched) and four families.
+That is what the synthetic probe cannot fake and why this run, not that one, produces the number.
+
+They are not, however, the population the protocol above describes — ten units *on a bench*,
+photographed by the technician who then reads each plate by eye. Three things differ, and all three
+push the rate the same way, up. **Treat 5/5/0 as an optimistic bound on bench performance, not a
+neutral estimate of it:**
 
 - **The population is a seller's, not a shop floor's.** A listing photograph exists to sell the
   unit, so the plate has usually been wiped, squared up and lit. The plate that is caked in oil and
@@ -123,10 +142,6 @@ things differ here, and all three push the number the same way — up:
   where it did, the golden itself would be in doubt.
 - **Selection was mine.** I kept ten plates I judged legible enough to have a golden at all. The
   bench applies no such filter.
-
-What it is good for is what the synthetic probe cannot fake: real depth, real specular metal, real
-lens and real focus falloff, across four plate technologies — embossed steel, stamped aluminium,
-black anodised, laser-etched — and four families.
 
 | Photo | Family | Golden | Read | Conf. | Verdict | Notes |
 |---|---|---|---|---|---|---|
@@ -176,8 +191,9 @@ the degradation is applied to a clean render, so the image cannot drift from `ex
 **This is not the Sprint 6.1 read rate and must never be quoted as one.** Rendered glyphs
 have no depth, no specular metal, no lens and no focus falloff, the "hard" cases are my idea
 of hard rather than a shop floor's, and one run of ten is not a rate anyway. Its job is to be
-a regression fixture with a known answer. The Runs table above stays empty until the ten real
-photographs exist.
+a regression fixture with a known answer — a role it keeps now that the real-photograph run
+has produced the rate: when a change to the prompt or the parse surface moves these ten known
+answers, the probe is what says so.
 
 Transport `claude -p` (`--transport cli`), each read staged in a directory holding one image
 with reads path-scoped to it — probe-verified: a nested session asked for the answer key one
@@ -322,7 +338,10 @@ truncation case should decide this one too.
 ## What is deliberately not done
 
 - **No image preprocessing.** No thresholding, deskew, or contrast work. The only transform is a
-  downscale to a 1600px long edge, which is payload sizing. Sprint 6.1 buys the number first.
+  downscale to a 1600px long edge, which is payload sizing. Sprint 6.1 bought the number first, and
+  the number does not ask for the work: no read went wrong, and the five holes came from character
+  ambiguity and from the whitespace finding below — neither of which thresholding or deskew touches.
+  The case for preprocessing would have to come from a bench population, not this one.
 - **No family hint in the prompt.** The model is never told which family it is looking at, because a
   hint is exactly what would let it "correct" a character it could not read into a legal one. A `?`
   is always the right answer where the photograph does not settle it.

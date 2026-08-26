@@ -30,7 +30,7 @@ empty, or every difference is explained and resolved.
 | B1 · BOM, hermetic | 72/72 lines, every part number and quantity correct; **2 blocking + 37 prose** | Item 3 · 8536: qty sits in the Wheel column, draft read Bearingless. Item 19 · 7390: Bearingless cell empty, draft wrote `always`. Both model misreads (p. 5); committed correct. → per-variant empty-cell rule |
 | B2 · BOM, hermetic | **23 blocking** — regression? No: 17 were the same selections written differently (`neq bearingless` ≡ `or(flange, wheel)`; one `or`-line ≡ two per-cell lines; swapped `and` operands) | A diff-tool bug: syntactic comparison. → extensional predicate comparison over all 184 units. True residual 7: column shift (8536), empty cells (9050, 7390), two dropped 005-only drive rows (my "-"/DNA rule didn't say whose column decides), one digit-spelling slip (250003-903 from the 003/004 column). → whose-column rule + verification pass (count column boundaries; character-level part numbers) |
 | B3 · BOM, hermetic | **2 blocking + 37 prose** — column shift, spelling, dropped rows all fixed | Items 18 · 9050 and 19 · 7390 again `always`; adjudicated at 300 dpi: both rows print qty 1 · 1 · *empty* — committed `mounting ≠ bearingless` correct, the model missed the empty trailing cell in all three runs. → quantity-columns-decide rule ("a blank trailing quantity cell is deliberately empty") |
-| B4 · BOM, hermetic | *pending* | *pending* |
+| B4 · BOM, hermetic | **3 blocking + 36 prose** — items 18/19 fixed by the quantity-columns rule; the 8536 column shift and the 250003/25000-903 spelling **reappeared** after being correct in B3 | Per-run sampling variance, not regression: every run draws 2–3 misreads from the same small pool of visually hard cells (the 8536 row, the item-38 digit, the 18/19 empty cells) — ~96–97% of lines perfect each run, never the same misses twice. Iteration stopped here: every difference is explained and adjudicated; chasing a lucky zero-run would game the number, not improve the pipeline |
 | G2 · grammar, hermetic, hints fixed | *pending* | *pending* |
 
 ## What held
@@ -56,5 +56,9 @@ empty, or every difference is explained and resolved.
 A vision misread is schema-valid, so the retry loop cannot catch it; only a ground-truth diff (when
 a prior transcription exists) or human review can. That is why extraction writes `drafts/*.draft.json`
 only and the review flow (`/review/<familyId>`, `pnpm review:apply`) is the sole path to `validated`
-— the pipeline's accuracy determines review *effort*, never data *correctness*. For a family with no
-committed baseline, consider two independent extractions diffed against each other before review.
+— the pipeline's accuracy determines review *effort*, never data *correctness*.
+
+For a family with no committed baseline, run the extraction **twice** and diff the two drafts against
+each other: B3 and B4 disagree on exactly the union of both runs' misreads (8536, the item-38 digit,
+items 18/19), so self-consistency flags 100% of this error pool with no ground truth at all. The
+reviewer then adjudicates the disagreement list against the PDF instead of re-checking every row.

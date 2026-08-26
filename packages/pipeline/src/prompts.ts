@@ -131,10 +131,11 @@ ${PROVENANCE_CONTRACT(sourceIds)}
 BOM-specific rules:
 - One BOM line per (item, applicable variant): when a table row lists different part numbers by variant or displacement column, emit one line per part number, each with the predicate that selects it. A line that applies to every unit gets {"always": true}.
 - Per-variant quantity columns: when the table gives one quantity column per variant (per mounting type, per configuration, …), an EMPTY cell means the item does not apply to that variant. The predicate must select exactly the variants whose cells are filled — check every row's empty cells before writing {"always": true} — and when variants print different quantities, emit one line per quantity with its variant predicate.
-- Transcribe only the column(s) that belong to this family's revision. A "-" or DNA cell means that item does not exist for this revision — omit it entirely.
+- Transcribe only the column(s) that belong to this family's revision. Omit an item only when THIS revision's own column prints "-" or DNA; a "-" in another revision's column says nothing about this one — re-check you kept every row whose cell for this revision is filled.
 - Quantities exactly as printed for this revision's column.
 - kits[].includes lists item numbers only when the document enumerates the kit's contents; otherwise use [].
 - Include every item row of this family's column — a missing line is a part a technician cannot order.
+- Verification pass before you answer: re-read every parts-table row in the PDF and confirm (a) the row exists for this revision, (b) exactly which per-variant columns are filled — count column boundaries from the header, do not eyeball alignment, and (c) the part number's spelling character-by-character in THIS revision's column — adjacent revision columns may differ by a single digit.
 
 ${SHARED_RULES}${input.hints ? `\n\nAuthoring conventions for this family (naming only — every value still comes from the documents):\n${input.hints}` : ""}`;
   return { instructions, documents: input.documents };

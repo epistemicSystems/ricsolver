@@ -16,13 +16,44 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { z } from "zod";
-import { BomLine, Grammar, Kit } from "@resolver/schemas";
+import { evaluate, print, type Ast } from "@resolver/core";
+import { BomLine, Grammar, Kit, type Expr } from "@resolver/schemas";
 import { stableStringify } from "@resolver/schemas/review";
 
 export interface DiffReport {
   blocking: string[];
   prose: string[];
 }
+
+/**
+ * One fully-determined legal unit of the family. Predicates are compared by extension —
+ * which units they select — never by syntax: `neq bearingless` and `or(flange, wheel)`
+ * select the same motors, and one table cell can honestly be transcribed as two lines or
+ * as one line with an `or`. (Fully-determined units are the right domain for this: BOM
+ * predicates select variants; `defined` holds on every unit either way.)
+ */
+export interface Unit {
+  label: string;
+  ast: Ast;
+}
+
+/** Every legal unit, or null when the code space is too large to enumerate. */
+export function enumerateUnits(g: Grammar, cap = 100_000): Unit[] | null {
+  const total = g.positions.reduce((n, p) => n * p.tokens.length, 1);
+  if (total > cap) return null;
+  let asts: Ast[] = [{}];
+  for (const p of g.positions) {
+    const next: Ast[] = [];
+    for (const ast of asts) for (const t of p.tokens) next.push({ ...ast, [p.id]: { token: t } });
+    asts = next;
+  }
+  return asts.map((ast) => {
+    const printed = print(g, ast);
+    return { label: "code" in printed ? printed.code : Object.values(ast).map((s) => ("token" in s ? s.token.value : "?")).join(" "), ast };
+  });
+}
+
+const selects = (e: Expr, u: Unit): boolean => evaluate(e, u.ast) === true;
 
 const canon = (x: unknown): string => stableStringify(x);
 const CAP = 25;
@@ -72,7 +103,7 @@ export function diffGrammar(committed: Grammar, draft: Grammar): DiffReport {
   return { blocking, prose };
 }
 
-export function diffBom(committed: BomLine[], draft: BomLine[]): DiffReport {
+export function diffBom(committed: BomLine[], draft: BomLine[], units: Unit[] | null): DiffReport {
   const blocking: string[] = [];
   const prose: string[] = [];
   const pairKey = (l: BomLine): string => `${l.itemNo} · ${l.partNo}`;
@@ -96,14 +127,30 @@ export function diffBom(committed: BomLine[], draft: BomLine[]): DiffReport {
     const sig = (l: BomLine): string => `qty=${l.qty} appliesWhen=${canon(l.appliesWhen)}`;
     const cSigs = cLines.map(sig).sort();
     const dSigs = dLines.map(sig).sort();
-    if (canon(cSigs) !== canon(dSigs)) blocking.push(`bom line ${key}: committed [${cSigs.join(" ; ")}] vs draft [${dSigs.join(" ; ")}]`);
+    if (canon(cSigs) !== canon(dSigs)) {
+      // Not the same syntax — compare by extension: per unit, the quantities selected.
+      const qtysAt = (lines: BomLine[], u: Unit): string => canon(lines.filter((l) => selects(l.appliesWhen, u)).map((l) => l.qty).sort((a, b) => a - b));
+      const diverging = units ? units.filter((u) => qtysAt(cLines, u) !== qtysAt(dLines, u)) : null;
+      if (diverging === null) {
+        blocking.push(`bom line ${key}: committed [${cSigs.join(" ; ")}] vs draft [${dSigs.join(" ; ")}] (code space too large to compare by extension)`);
+      } else if (diverging.length > 0) {
+        const u = diverging[0]!;
+        const show = (lines: BomLine[]): string => {
+          const q = lines.filter((l) => selects(l.appliesWhen, u)).map((l) => l.qty);
+          return q.length ? `qty [${q.join(", ")}]` : "nothing";
+        };
+        blocking.push(`bom line ${key}: at ${u.label} committed selects ${show(cLines)} vs draft ${show(dLines)} (${diverging.length} of ${units!.length} units diverge)`);
+      } else {
+        prose.push(`bom line ${key}: predicates factored differently but select identically on all ${units!.length} units`);
+      }
+    }
     if (cLines[0]!.desc !== dLines[0]!.desc) prose.push(`bom line ${key} desc: "${cLines[0]!.desc}" vs "${dLines[0]!.desc}"`);
     if ((cLines[0]!.notes ?? "") !== (dLines[0]!.notes ?? "")) prose.push(`bom line ${key} notes differ`);
   }
   return { blocking, prose };
 }
 
-export function diffKits(committed: Kit[], draft: Kit[]): DiffReport {
+export function diffKits(committed: Kit[], draft: Kit[], units: Unit[] | null): DiffReport {
   const blocking: string[] = [];
   const prose: string[] = [];
   const d = new Map(draft.map((k) => [k.partNo, k]));
@@ -114,7 +161,17 @@ export function diffKits(committed: Kit[], draft: Kit[]): DiffReport {
       blocking.push(`kit ${kit.partNo} (${kit.kitId}) missing from draft`);
       continue;
     }
-    if (canon(kit.appliesWhen) !== canon(dk.appliesWhen)) blocking.push(`kit ${kit.partNo} appliesWhen: committed ${canon(kit.appliesWhen)} vs draft ${canon(dk.appliesWhen)}`);
+    if (canon(kit.appliesWhen) !== canon(dk.appliesWhen)) {
+      const diverging = units ? units.filter((u) => selects(kit.appliesWhen, u) !== selects(dk.appliesWhen, u)) : null;
+      if (diverging === null) {
+        blocking.push(`kit ${kit.partNo} appliesWhen: committed ${canon(kit.appliesWhen)} vs draft ${canon(dk.appliesWhen)} (code space too large to compare by extension)`);
+      } else if (diverging.length > 0) {
+        const u = diverging[0]!;
+        blocking.push(`kit ${kit.partNo} appliesWhen: at ${u.label} committed ${selects(kit.appliesWhen, u) ? "applies" : "does not apply"} but draft ${selects(dk.appliesWhen, u) ? "applies" : "does not apply"} (${diverging.length} of ${units!.length} units diverge)`);
+      } else {
+        prose.push(`kit ${kit.partNo}: predicates factored differently but select identically on all ${units!.length} units`);
+      }
+    }
     if (canon([...kit.includes].sort()) !== canon([...dk.includes].sort())) blocking.push(`kit ${kit.partNo} includes: committed [${kit.includes.join(",")}] vs draft [${dk.includes.join(",")}]`);
     if (kit.name !== dk.name) prose.push(`kit ${kit.partNo} name: "${kit.name}" vs "${dk.name}"`);
     if (kit.kitId !== dk.kitId) prose.push(`kit ${kit.partNo} kitId: ${kit.kitId} vs ${dk.kitId}`);
@@ -160,9 +217,10 @@ if (argv1 && import.meta.url === pathToFileURL(argv1).href) {
     console.error(`${familyId}: nothing under drafts/ to diff — run an extract first`);
     process.exit(2);
   }
+  const units = committedGrammar ? enumerateUnits(committedGrammar) : null;
   const g = committedGrammar && draftGrammar ? diffGrammar(committedGrammar, draftGrammar) : null;
-  const b = committedBom && draftBom ? diffBom(committedBom, draftBom) : null;
-  const k = committedKits && draftKits ? diffKits(committedKits, draftKits) : null;
+  const b = committedBom && draftBom ? diffBom(committedBom, draftBom, units) : null;
+  const k = committedKits && draftKits ? diffKits(committedKits, draftKits, units) : null;
   console.log(`pipeline:diff ${familyId} — draft (model) vs committed (transcription)`);
   section("grammar", g);
   section("bom", b);

@@ -7,7 +7,7 @@ import type { BomLine, Grammar, Kit } from "@resolver/schemas";
 import { stageDocuments } from "@resolver/pipeline/cli-args";
 import { extractJson, parseJsonLoose, type Attempt, type ModelTransport, type SchemaLike } from "@resolver/pipeline/model";
 import { buildBomTask, buildGrammarTask, grammarVocabulary } from "@resolver/pipeline/prompts";
-import { diffBom, diffGrammar, diffKits } from "@resolver/pipeline/diff";
+import { diffBom, diffGrammar, diffKits, enumerateUnits } from "@resolver/pipeline/diff";
 
 const charlynn = loadFamily("data/families/danfoss-charlynn-2000-005");
 const DOCS = [{ sourceId: "AX456267232683en-000101", path: "package.json", role: "parts tables", pages: "5-7" }];
@@ -118,11 +118,52 @@ describe("pipeline:diff — the acceptance instrument", () => {
   const grammar = (): Grammar => structuredClone(charlynn.grammar);
   const bom = (): BomLine[] => structuredClone(charlynn.bom);
   const kits = (): Kit[] => structuredClone(charlynn.kits);
+  const units = enumerateUnits(charlynn.grammar)!;
+
+  it("enumerates every legal unit, with printable labels", () => {
+    expect(units).toHaveLength(184); // 184 products × 1 design code
+    expect(units.some((u) => u.label === "104-1228-005")).toBe(true);
+    expect(enumerateUnits(charlynn.grammar, 10)).toBeNull(); // cap respected
+  });
 
   it("an identical draft has no differences at all", () => {
     expect(diffGrammar(charlynn.grammar, grammar())).toEqual({ blocking: [], prose: [] });
-    expect(diffBom(charlynn.bom, bom())).toEqual({ blocking: [], prose: [] });
-    expect(diffKits(charlynn.kits, kits())).toEqual({ blocking: [], prose: [] });
+    expect(diffBom(charlynn.bom, bom(), units)).toEqual({ blocking: [], prose: [] });
+    expect(diffKits(charlynn.kits, kits(), units)).toEqual({ blocking: [], prose: [] });
+  });
+
+  it("predicates compare by extension, not syntax: equivalent factorings are prose, not blocking", () => {
+    const draft = bom();
+    // neq bearingless ≡ or(flange, wheel) over this family's mounting domain.
+    draft.find((l) => l.partNo === "9121-1")!.appliesWhen = {
+      or: [{ attr: ["product", "mounting", "eq", "flange"] }, { attr: ["product", "mounting", "eq", "wheel"] }],
+    };
+    // Two per-displacement lines merged into one line with an or: same selection, same qty.
+    const drives = draft.filter((l) => l.itemNo === "22" && (l.partNo === "21371-9" || l.partNo === "21371-10"));
+    expect(drives).toHaveLength(2);
+    for (const line of drives) {
+      const only = line.appliesWhen;
+      line.appliesWhen = { or: [only, { and: [only, only] }] }; // redundant but extensionally identical
+    }
+    const r = diffBom(charlynn.bom, draft, units);
+    expect(r.blocking).toEqual([]);
+    expect(r.prose.filter((p) => p.includes("select identically"))).toHaveLength(3);
+
+    const draftKits = kits();
+    draftKits.find((k) => k.partNo === "61252")!.appliesWhen = {
+      or: [{ attr: ["product", "mounting", "eq", "wheel"] }, { attr: ["product", "mounting", "eq", "flange"] }],
+    };
+    const rk = diffKits(charlynn.kits, draftKits, units);
+    expect(rk.blocking).toEqual([]);
+    expect(rk.prose.filter((p) => p.includes("select identically"))).toHaveLength(1);
+  });
+
+  it("a genuinely different predicate blocks, naming a diverging unit", () => {
+    const draft = bom();
+    draft.find((l) => l.partNo === "7390")!.appliesWhen = { always: true }; // wear plate leaks onto bearingless motors
+    const r = diffBom(charlynn.bom, draft, units);
+    expect(r.blocking).toHaveLength(1);
+    expect(r.blocking[0]).toMatch(/bom line 19 · 7390: at 106-\d+-005 committed selects nothing vs draft qty \[1\] \(16 of 184 units diverge\)/);
   });
 
   it("grammar: missing token, changed attrs → blocking; wording, examples → prose", () => {
@@ -145,9 +186,9 @@ describe("pipeline:diff — the acceptance instrument", () => {
     const dropped = draft.splice(draft.findIndex((l) => l.partNo === "8537"), 1)[0]!;
     draft.find((l) => l.partNo === "9121-1")!.qty = 99;
     draft.find((l) => l.partNo === "7390")!.desc = "Wear plate, steel";
-    const r = diffBom(charlynn.bom, draft);
+    const r = diffBom(charlynn.bom, draft, units);
     expect(r.blocking.some((b) => b.includes(dropped.partNo) && b.includes("missing"))).toBe(true);
-    expect(r.blocking.some((b) => b.includes("9121-1") && b.includes("qty=99"))).toBe(true);
+    expect(r.blocking.some((b) => b.includes("9121-1") && b.includes("qty [99]"))).toBe(true);
     expect(r.blocking).toHaveLength(2);
     expect(r.prose).toEqual(['bom line 19 · 7390 desc: "Wear plate" vs "Wear plate, steel"']);
   });
@@ -161,7 +202,7 @@ describe("pipeline:diff — the acceptance instrument", () => {
     const q = a.qty;
     a.qty = b.qty;
     b.qty = q;
-    const r = diffBom(charlynn.bom, draft);
+    const r = diffBom(charlynn.bom, draft, units);
     expect(r.blocking.some((x) => x.includes("4 · 9022-6"))).toBe(true);
   });
 
@@ -170,7 +211,7 @@ describe("pipeline:diff — the acceptance instrument", () => {
     draft.find((k) => k.partNo === "61252")!.appliesWhen = { always: true };
     draft.find((k) => k.partNo === "61247")!.kitId = "viton-kit";
     draft.splice(draft.findIndex((k) => k.partNo === "61202"), 1);
-    const r = diffKits(charlynn.kits, draft);
+    const r = diffKits(charlynn.kits, draft, units);
     expect(r.blocking.some((b) => b.includes("61252") && b.includes("appliesWhen"))).toBe(true);
     expect(r.blocking.some((b) => b.includes("missing"))).toBe(true);
     expect(r.prose.some((p) => p.includes("61247") && p.includes("kitId"))).toBe(true);

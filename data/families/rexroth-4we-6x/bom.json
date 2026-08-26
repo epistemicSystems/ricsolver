@@ -42,7 +42,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z4 \"a\" (Without circuitry, M16 x 1.5, 12 … 240 V, \"a\"), column Material number; quantity not printed (one connector per solenoid \"a\"); solenoid \"a\" presence from p. 9 Symbols",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -123,7 +125,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z4 \"b\" (Without circuitry, M16 x 1.5, 12 … 240 V, \"b\"), column Material number; quantity not printed (one connector per solenoid \"b\"); solenoid \"b\" presence from p. 9 Symbols (…/O.. and …/OF.. drawings have two solenoids)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -169,7 +173,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z45 \"a\" (Without circuitry, NPT 1/2\", 12 … 240 V, \"a\"), column Material number; quantity not printed; solenoid \"a\" presence from p. 9 Symbols",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -250,7 +256,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z45 \"b\" (Without circuitry, NPT 1/2\", 12 … 240 V, \"b\"), column Material number; quantity not printed; solenoid \"b\" presence from p. 9 Symbols",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -269,7 +277,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z5L (With indicator light, M16 x 1.5, 12 … 240 V), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -288,7 +298,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z55L (With indicator light, NPT 1/2\", 12 … 240 V), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -322,7 +334,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ5 (With rectifier, M16 x 1.5, 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -356,7 +370,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ55 (With rectifier, NPT 1/2\", 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -385,7 +401,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z5L1 (With indicator light and Z-diode-suppressor, M16 x 1.5, 24 V), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -419,7 +437,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ5L (With indicator light and rectifier, M16 x 1.5, 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -453,7 +473,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ55L (With indicator light and rectifier, NPT 1/2\", 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -492,7 +514,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 11, row 2P JUNIOR D2 2 (10 … 32 V, 5 A), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -531,7 +555,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 11, row 2P D1.2 JUNIOR (10 … 32 V, 5 A), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -570,7 +596,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 12, row 2P DT06 K40AWG14 (10 … 32 V, 5 A), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -609,7 +637,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 12, row 2P DT06 K40AWG16 (10 … 32 V, 5 A), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -633,7 +663,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 13, row 4PZ24 (M12 x 1, angled, PG 7, first row), column Material number; quantity not printed; the row's \"K24\", \"K35\", \"K72\" read as the M12 x 1 connectors DK24L/DK24L1, DK35L, K72L (pp. 5–6)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -657,7 +689,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 13, second row (M12 x 1, angled, PG 7, no short designation printed), column Material number; quantity not printed; the row's \"K24\", \"K35\", \"K72\" read as the M12 x 1 connectors DK24L/DK24L1, DK35L, K72L (pp. 5–6)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -676,7 +710,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 17, row 7PZ6 (250 V, 10 A, PG 11), column Material number; quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -742,7 +778,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Energy savings and fast switching, row a/b black, column Material number / Type VT-SSBA1-PWM-1X/V001/5 (footnotes 1, 2); quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -808,7 +846,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order), Energy savings and fast switching, row a/b black, column Material number / Type VT-SSBA1-PWM-1X/V002/5 (footnotes 1, 3); quantity not printed",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -827,7 +867,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 23, Valve mounting screws (separate order), clamping length 42 mm, row ISO 4762 - M5 x 50 - 10.9-flZn-240h-L, columns Quantity and Material number",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -846,7 +888,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 23, Valve mounting screws (separate order), clamping length 42 mm, row UNC 10-24 UNC x 2\" ASTM-A574 (alternative \"or\" row), columns Quantity and Material number",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -865,7 +909,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 23, Valve mounting screws (separate order), clamping length 22 mm, row ISO 4762 - M5 x 30 - 10.9-flZn-240h-L, columns Quantity and Material number",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -884,7 +930,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 23, Valve mounting screws (separate order), clamping length 22 mm, row UNC 10-24 UNC x 1 1/4\" (alternative \"or\" row), columns Quantity and Material number",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -902,7 +950,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 23, Dimensions legend, item 25 (Porting pattern … with locating hole for locking pin ISO 8752-3x8-St, material no. R900005694, separate order); quantity not printed, one locating hole → qty 1",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -923,7 +973,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 2, Ordering code, box 09 Manual override, footnote 1 (material no. R900024943); quantity not printed → qty 1",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {

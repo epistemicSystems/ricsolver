@@ -11,7 +11,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 10, Function, section",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -26,7 +28,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "pp. 11–13, Technical data",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -41,7 +45,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "pp. 15–17, Performance limits; p. 10, Throttle insert",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -66,7 +72,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 24, Electrical connections, assignment – individual connection",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -97,7 +105,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "pp. 25–26, Electrical connections, assignment – central connection",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -117,7 +127,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 2, Manual override, footnotes 1 and 2",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -132,7 +144,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 23, Dimensions legend and Valve mounting screws",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -150,7 +164,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 28, Project planning information; p. 11, Technical data footnote 1",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -165,7 +181,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 27, Accessories (separate order)",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   }
 ]

@@ -5,7 +5,9 @@
     "sourceId": "RE23178-2019-01",
     "locator": "pp. 2–4 Ordering code (boxes 01–21); pp. 5–8 Ordering code: electrical connections and available voltages; p. 9 Symbols; p. 10 Function, section; p. 11 Technical data",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T09:42:22.303Z"
   },
   "normalize": {
     "uppercase": true,
@@ -30,7 +32,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 01, row '3 main ports', code column 3",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -43,7 +47,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 01, row '4 main ports', code column 4",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -66,7 +72,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 02, row 'Directional valve', code column WE",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -89,7 +97,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 03, row 'Size 6', code column 6",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -112,7 +122,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code A",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -126,7 +138,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code A73; p. 10, Function, section, 'Version \".73…A12\" (smooth switching behavior)'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -139,7 +153,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code C",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -153,7 +169,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code C46 with footnote 3; solenoids: 2 from the …/OF.. drawing, the only version footnote 3 allows (adjudicated run 3 vs run 2)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -166,7 +184,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code D",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -180,7 +200,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code D46 with footnote 3; solenoids: 2 from the …/OF.. drawing, the only version footnote 3 allows (adjudicated run 3 vs run 2)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -194,7 +216,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position group (left column), code D73; p. 10, Function, section, 'Version \".73…A12\" (smooth switching behavior)'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -208,7 +232,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code B",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -223,7 +249,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code B73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -237,7 +265,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code Y",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -252,7 +282,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code Y73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -266,7 +298,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code E (footnote 1 gives it as the example)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -281,7 +315,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code E73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -296,7 +332,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code E1- with footnote 2",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -310,7 +348,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code F",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -324,7 +364,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code G",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -339,7 +381,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code G73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -353,7 +397,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code H",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -368,7 +414,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code H73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -382,7 +430,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code J",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -397,7 +447,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code J73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -411,7 +463,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code L",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -425,7 +479,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code M",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -439,7 +495,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code P",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -453,7 +511,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code Q",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -467,7 +527,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code R",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -482,7 +544,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code R73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -496,7 +560,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code T",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -510,7 +576,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code U",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -524,7 +592,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code V",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -538,7 +608,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -553,7 +625,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, three-position group (right column), code W73; p. 10, Function, section, 'Version \".73…A12\"'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -568,7 +642,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol E (footnote 1 example '..EA..')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -583,7 +659,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol E",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -599,7 +677,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol E73 (footnote 1 example '..E73A..')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -615,7 +695,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol E73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -630,7 +712,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol F",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -645,7 +729,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol F",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -660,7 +746,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol G",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -675,7 +763,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol G",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -691,7 +781,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol G73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -707,7 +799,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol G73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -722,7 +816,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol H",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -737,7 +833,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol H",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -753,7 +851,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol H73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -769,7 +869,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol H73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -784,7 +886,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol J",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -799,7 +903,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol J",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -815,7 +921,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol J73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -831,7 +939,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol J73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -846,7 +956,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol L",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -861,7 +973,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol L",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -876,7 +990,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol M",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -891,7 +1007,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol M",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -906,7 +1024,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol P",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -921,7 +1041,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol P",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -936,7 +1058,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol Q",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -951,7 +1075,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol Q",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -966,7 +1092,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol R",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -981,7 +1109,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol R",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -997,7 +1127,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol R73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1013,7 +1145,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol R73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1028,7 +1162,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol T",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1043,7 +1179,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol T",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1058,7 +1196,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol U",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1073,7 +1213,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol U",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1088,7 +1230,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol V",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1103,7 +1247,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol V",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1118,7 +1264,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1133,7 +1281,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1149,7 +1299,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol W73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1165,7 +1317,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol W73",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1188,7 +1342,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 05, row 'Component series 60 … 69 (60 … 69: unchanged installation and connection dimensions)', code column 6X",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1211,7 +1367,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 06, row 'With spring return', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1224,7 +1382,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 06, row 'Without spring return', code column O; p. 10, Function, section, 'Without spring return \"O\" (only possible with symbols A, C and D)'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1238,7 +1398,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 06, row 'Without spring return with detent', code column OF; p. 10, Function, section, 'Without spring return with \"OF\" detent (only possible with symbols A, C and D)'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1262,7 +1424,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 07, row 'High-power wet-pin solenoid with detachable coil', code column E",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1287,7 +1451,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, Electrical voltages column 12 V, ordering code G12, rows 'Nominal voltage U_Nom' 12, 'Rated current I_Nom' 2.5; also p. 6, Direct voltage – central connection, column 12 V, G12",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1302,7 +1468,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 24 V, ordering code G24, rows 'Nominal voltage U_Nom' 24, 'Rated current I_Nom' 1.25; also p. 6, Direct voltage – central connection, column 24 V, G24",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1317,7 +1485,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 26 V, ordering code G26, rows 'Nominal voltage U_Nom' 26, 'Rated current I_Nom' 1.17",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1332,7 +1502,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 48 V, ordering code G48, rows 'Nominal voltage U_Nom' 48, 'Rated current I_Nom' 0.66; also p. 6, Direct voltage – central connection, column 48 V, G48",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1347,7 +1519,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 96 V, ordering code G96, rows 'Nominal voltage U_Nom' 96, 'Rated current I_Nom' 0.33; also p. 6, Direct voltage – central connection, column 96 V, G96; p. 7, Alternating voltage – individual connection, columns 100 V 50/60 Hz and 110 V 50/60 Hz, ordering code G96, row 'Rectifier required' ✓",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1362,7 +1536,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 110 V, ordering code G110, rows 'Nominal voltage U_Nom' 110, 'Rated current I_Nom' 0.25; also p. 6, Direct voltage – central connection, column 110 V, G110; p. 7, Alternating voltage – individual connection, column 120 V 60 Hz, ordering code G110, row 'Rectifier required' ✓",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1377,7 +1553,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 125 V, ordering code G125, rows 'Nominal voltage U_Nom' 125, 'Rated current I_Nom' 0.17; also p. 6, Direct voltage – central connection, column 125 V, G125",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1392,7 +1570,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 205 V, ordering code G205, rows 'Nominal voltage U_Nom' 205, 'Rated current I_Nom' 0.16; p. 7, Alternating voltage – individual connection, column 230 V 50/60 Hz, ordering code G205, row 'Rectifier required' ✓",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1407,7 +1587,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, column 220 V, ordering code G220, rows 'Nominal voltage U_Nom' 220, 'Rated current I_Nom' 0.14; also p. 6, Direct voltage – central connection, column 220 V, G220",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1424,7 +1606,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 7, Alternating voltage – individual connection, column 200 V 50 Hz, ordering code G180, row 'Rectifier required' ✓, rows 'Nominal voltage U_Nom' 200, 'Rated current I_Nom 50 Hz' 0.18 (60 Hz –)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1440,7 +1624,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 7, Alternating voltage – individual connection, column 100 V 50/60 Hz, ordering code W100, rows 'Nominal voltage U_Nom' 100, 'Rated current I_Nom 50 Hz' 0.56 (60 Hz 0.44); also p. 8, Alternating voltage – central connection, column 100 V 50/60 Hz, W100",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1456,7 +1642,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 7, Alternating voltage – individual connection, column 110 V 50/60 Hz, ordering code W110, rows 'Nominal voltage U_Nom' 110, 'Rated current I_Nom 50 Hz' 0.52 (60 Hz 0.39); same table column 120 V 60 Hz, W110, 60 Hz 0.45; also p. 8, Alternating voltage – central connection, columns 110 V 50/60 Hz and 120 V 60 Hz, W110",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1473,7 +1661,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 8, Alternating voltage – central connection, column 110 V 50/60 Hz, ordering code W110R, rows 'Nominal voltage U_Nom' 110, 'Rated current I_Nom 50 Hz' 0.34 (60 Hz 0.34)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1490,7 +1680,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 8, Alternating voltage – central connection, column 120 V 60 Hz, ordering code W120R, rows 'Nominal voltage U_Nom' 120, 'Rated current I_Nom 60 Hz' 0.30 (50 Hz –)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1506,7 +1698,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 7, Alternating voltage – individual connection, column 200 V 50 Hz, ordering code W200, rows 'Nominal voltage U_Nom' 200, 'Rated current I_Nom 50 Hz' 0.29 (60 Hz –); also p. 8, Alternating voltage – central connection, column 200 V 50 Hz, W200",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1523,7 +1717,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 8, Alternating voltage – central connection, column 230 V 50/60 Hz, ordering code W230R, rows 'Nominal voltage U_Nom' 230, 'Rated current I_Nom 50 Hz' 0.16 (60 Hz 0.16)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1539,7 +1735,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 7, Alternating voltage – individual connection, column 230 V 50/60 Hz, ordering code W230, row 'Nominal voltage U_Nom' 230; row 'Rated current I_Nom 50 Hz' printed '023' (60 Hz printed '017'), apparent misprint for 0.23 / 0.17, confirmed by p. 8, Alternating voltage – central connection, column 230 V 50/60 Hz, W230, 'Rated current I_Nom' 0.23 / 0.17",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1562,7 +1760,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'Without manual override', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1575,7 +1775,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With manual override', code column N 3)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1589,7 +1791,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With manual override \"mushroom button\" (small)', code column N2 3)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1604,7 +1808,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With lockable manual override \"mushroom button\" (small)', code column N4 2), 3)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1619,7 +1825,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With lockable manual override \"mushroom button\" (large)', code column N5 2), 3), 4)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1634,7 +1842,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With manual override \"mushroom button\" (large), not lockable', code column N6 3), 4)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1649,7 +1859,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With lockable manual override \"nut\"', code column N7 2), 3)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1663,7 +1875,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 09 Manual override, row 'With concealed manual override (standard)', code column N9",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1684,7 +1898,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 10 Corrosion resistance (outside), row 'None (valve housing primed)', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1697,7 +1913,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 10 Corrosion resistance (outside), row 'Improved corrosion protection (240 h salt spray test according to EN ISO 9227)', code column J3",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1710,7 +1928,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 2, ordering code, box 10 Corrosion resistance (outside), row 'High corrosion protection (720 h salt spray test according to EN ISO 9227)', code column J5",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -1737,7 +1957,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, row 'Connector 3-pole (2 + PE) according to DIN EN 175301-803 – Standard', ordering code K4, protection class IP65, protection class I; also p. 7, Alternating voltage – individual connection, row K4",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1754,7 +1976,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, row 'Connector 3-pole (2 + PE) according to DIN EN 175301-803 – With potted-in plug base and sealing element', ordering code K4K, IP65, class I",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1771,7 +1995,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, row 'Connector 2-pole, DT04-2PA (Deutsch type)', ordering code K40, IP69K, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1788,7 +2014,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A – Pin assignment according to DESINA', ordering code K72L, IP65, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1805,7 +2033,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A – Standard', ordering code K73L, IP65, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1822,7 +2052,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 5, DC voltage – individual connection, row 'Connector 2-pole (Junior-Timer type) – Connector parallel to the valve axis', ordering code C4, IP66, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1839,7 +2071,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, terminal area 6 … 12 mm [0.23 … 0.47 inch] – With indicator light', ordering code DL, IP65, class I; also p. 8, Alternating voltage – central connection, row DL",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1857,7 +2091,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, terminal area 6 … 12 mm – With indicator light and interference protection circuit', ordering code DL1, IP65, class I; also p. 8, Alternating voltage – central connection, row DL1",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1875,7 +2111,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 8, Alternating voltage – central connection, row 'Cable gland, terminal area 6 … 12 mm – With indicator light and interference protection circuit 3)', ordering code DJL, IP65, class I; footnote 3 'Wire bridge between pin 2- and 4-'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1892,7 +2130,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, threaded connection 1/2\"-14 NPT – With indicator light', ordering code DAL, IP65, class I; also p. 8, Alternating voltage – central connection, row DAL",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1910,7 +2150,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, threaded connection 1/2\"-14 NPT – With indicator light and interference protection circuit', ordering code DAL1, IP65, class I; also p. 8, Alternating voltage – central connection, row DAL1",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1928,7 +2170,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector 7-pole (6 + PE) according to DIN EN 175201-804 – With indicator light', ordering code DK6L, IP65, class I; also p. 8, Alternating voltage – central connection, row DK6L",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1947,7 +2191,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector 7-pole (6 + PE) according to DIN EN 175201-804 – With indicator light and interference protection circuit', ordering code DK6L1, IP65, class I; also p. 8, Alternating voltage – central connection, row DK6L1",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1965,7 +2211,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change) – With indicator light, 3-pole', ordering code DK23L, IP65, class I; also p. 8, Alternating voltage – central connection, row DK23L",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -1983,7 +2231,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change) – With indicator light, 5-pole', ordering code DK25L, IP65, class I; also p. 8, Alternating voltage – central connection, row DK25L",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2001,7 +2251,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light', ordering code DK24L, IP65, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2020,7 +2272,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light and interference protection circuit', ordering code DK24L1, IP65, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2039,7 +2293,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 6, Direct voltage – central connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light and interference protection circuit', ordering code DK35L, IP65, class III",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -2060,7 +2316,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, row 'Without position switch', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2075,7 +2333,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group 'Inductive position switch type QM (valves with 2 spool positions)', row 'Monitored spool position \"a\"', code column QMAG24",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2090,7 +2350,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QM, row 'Monitored spool position \"b\"', code column QMBG24",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2105,7 +2367,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QM, row 'Monitored rest position', code column QM0G24",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2120,7 +2384,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group 'Inductive position switch type QR (valves with 3 spool positions)', row 'Monitored rest position', code column QR0G24S",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2135,7 +2401,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QR, row 'Monitored spool position \"a\" and \"b\"', code column QRABG24E",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2149,7 +2417,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group 'Inductive position switch type QS', row 'Monitored spool position \"a\"', code column QSAG24W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2163,7 +2433,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"b\"', code column QSBG24W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2177,7 +2449,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"0\"', code column QS0G24W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2191,7 +2465,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"0\" and \"a\"', code column QS0AG24W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2205,7 +2481,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"0\" and \"b\"', code column QS0BG24W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2219,7 +2497,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"a\" and \"b\"', code column QSABG24W",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -2240,7 +2520,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 13 Switching time increase, row 'Without switching time increase', code column 'no code'; the '/' printed in the header row between boxes 12 and 13 is this position's separator",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2253,7 +2535,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 13 Switching time increase, row 'With switching time increase (only with direct voltage and only with version \"N9\" and symbol \"73\")', code column A12",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -2274,7 +2558,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'Without throttle insert (standard)', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2288,7 +2574,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 0.6 [0.024] (printed '= B06')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2302,7 +2590,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 0.8 [0.031] (printed '= B08')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2316,7 +2606,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 1.0 [0.039] (printed '= B10')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2330,7 +2622,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 1.2 [0.047] (printed '= B12')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2344,7 +2638,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 1.5 [0.059] (printed '= B15')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2358,7 +2654,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 2.0 [0.079] (printed '= B20')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2372,7 +2670,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 2.5 [0.098] (printed '= B25')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2386,7 +2686,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 3.0 [0.120] (printed '= B30')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2400,7 +2702,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 4.0 [0.160] (printed '= B40')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2414,7 +2718,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 0.6 [0.024] (printed '= H06')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2428,7 +2734,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 0.8 [0.031] (printed '= H08')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2442,7 +2750,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 1.0 [0.039] (printed '= H10')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2456,7 +2766,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 1.2 [0.047] (printed '= H12')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2470,7 +2782,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 1.5 [0.059] (printed '= H15')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2484,7 +2798,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 2.0 [0.079] (printed '= H20')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2498,7 +2814,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 2.5 [0.098] (printed '= H25')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2512,7 +2830,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 3.0 [0.120] (printed '= H30')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2526,7 +2846,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 4.0 [0.160] (printed '= H40')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2540,7 +2862,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 0.6 [0.024] (printed '= R06')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2554,7 +2878,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 0.8 [0.031] (printed '= R08')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2568,7 +2894,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 1.0 [0.039] (printed '= R10')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2582,7 +2910,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 1.2 [0.047] (printed '= R12')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2596,7 +2926,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 1.5 [0.059] (printed '= R15')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2610,7 +2942,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 2.0 [0.079] (printed '= R20')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2624,7 +2958,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 2.5 [0.098] (printed '= R25')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2638,7 +2974,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 3.0 [0.120] (printed '= R30')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2652,7 +2990,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 4.0 [0.160] (printed '= R40')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2666,7 +3006,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 0.6 [0.024] (printed '= N06')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2680,7 +3022,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 0.8 [0.031] (printed '= N08')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2694,7 +3038,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 1.0 [0.039] (printed '= N10')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2708,7 +3054,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 1.2 [0.047] (printed '= N12')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2722,7 +3070,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 1.5 [0.059] (printed '= N15')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2736,7 +3086,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 2.0 [0.079] (printed '= N20')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2750,7 +3102,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 2.5 [0.098] (printed '= N25')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2764,7 +3118,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 3.0 [0.120] (printed '= N30')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2778,7 +3134,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 4.0 [0.160] (printed '= N40')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2792,7 +3150,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 0.6 [0.024] (printed '= X06')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2806,7 +3166,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 0.8 [0.031] (printed '= X08')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2820,7 +3182,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 1.0 [0.039] (printed '= X10')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2834,7 +3198,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 1.2 [0.047] (printed '= X12')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2848,7 +3214,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 1.5 [0.059] (printed '= X15')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2862,7 +3230,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 2.0 [0.079] (printed '= X20')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2876,7 +3246,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 2.5 [0.098] (printed '= X25')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2890,7 +3262,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 3.0 [0.120] (printed '= X30')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2904,7 +3278,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 4.0 [0.160] (printed '= X40')",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -2927,7 +3303,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 15 Clamping length, row '42 mm [1.65 inch] (standard)', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2940,7 +3318,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 15 Clamping length, row '22 mm [0.87 inch]', code column Z",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -2963,7 +3343,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 16 Control spool play, row 'Standard (recommended)', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2976,7 +3358,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 16 Control spool play, row 'Minimum (selection for reduced leakage values; higher oil cleanliness required)', code column T06",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -2989,7 +3373,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 16 Control spool play, row 'Increased (selection with high temperature difference hydraulic fluid/environment; leads to higher internal leakage values)', code column T12",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -3012,7 +3398,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 17 Seal material, row 'NBR seals', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3025,7 +3413,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 17 Seal material, row 'FKM seals', code column V",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3038,7 +3428,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 17 Seal material, row 'Recommended for operation with HFC hydraulic fluids together with high temperatures', code column MH",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3051,7 +3443,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 3, ordering code, box 17 Seal material, row 'Low-temperature version (only with version \"Without manual override\")', code column MT",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -3072,7 +3466,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 18, row 'Standard', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3085,7 +3481,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 18, row 'Solenoid coil as approved component with UR marking according to UL 906, edition 1982 5)', code column printed '= UR' (separator '=' plus value UR)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3098,7 +3496,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 18, row 'Approval according to CSA C22.2 No. 139-1982', code column printed '= CSA' (separator '=' plus value CSA)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3111,7 +3511,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 18, row 'Porting pattern according to ANSI B93.9 6)', code column printed '= AN' (separator '=' plus value AN)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -3134,7 +3536,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 19, row 'Without locating hole', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3148,7 +3552,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 19, row 'With locating hole and locking pin ISO 8752-3x8-St', code column printed '/62' (separator '/' plus value 62)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -3169,7 +3575,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 20, row 'Standard', code column 'no code'",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         },
         {
@@ -3183,7 +3591,9 @@
             "sourceId": "RE23178-2019-01",
             "locator": "p. 4, ordering code, box 20, row 'With reduced electric power consumption (only versions \"G24\" as well as \"K4\", \"DL\" and \"DKL\")', code column SO407; p. 11, Technical data, hydraulic, 'Maximum operating pressure – Port A, B, P – Version \"SO407\"' 315 bar [4550 psi], 'Maximum flow – Direct voltage DC – Version \"SO407\"' 60 l/min",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T09:42:22.303Z"
           }
         }
       ]
@@ -3223,7 +3633,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 5, DC voltage – individual connection, row K4 (✓ G12, G24, G48, G96, G110, G125, G205, G220; – G26); p. 7, Alternating voltage – individual connection, row K4 (✓ in every column: G96, W100, G96, W110, G110, W110, G180, W200, G205, W230)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3249,7 +3661,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 5, DC voltage – individual connection, row K4K, columns G12 ✓, G24 ✓, G26 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3275,7 +3689,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 5, DC voltage – individual connection, row K40, columns G12 ✓, G24 ✓, G26 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3299,7 +3715,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 5, DC voltage – individual connection, row K72L, column G24 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3323,7 +3741,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 5, DC voltage – individual connection, row K73L, column G24 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3349,7 +3769,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 5, DC voltage – individual connection, row C4, columns G12 ✓, G24 ✓, G26 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3386,7 +3808,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DL (✓ all columns G12 … G220); p. 8, Alternating voltage – central connection, row DL (✓ all columns W100 … W230)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3423,7 +3847,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DL1 (✓ all columns); p. 8, Alternating voltage – central connection, row DL1 (✓ all columns)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3448,7 +3874,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 8, Alternating voltage – central connection, row DJL, columns W100 ✓, W200 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3480,7 +3908,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DAL (✓ G12, G24, G125; – G48, G96, G110, G220); p. 8, Alternating voltage – central connection, row DAL (✓ W100, W110R, W110, W120R, W110, W230R, W230; – W200)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3511,7 +3941,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DAL1 (✓ G12, G24, G125); p. 8, Alternating voltage – central connection, row DAL1 (✓ W110R, W110, W120R, W110, W230R, W230; – W100, W200)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3542,7 +3974,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK6L (✓ G24, G48, G110, G125, G220; – G12, G96); p. 8, Alternating voltage – central connection, row DK6L (✓ W110R, W110, W120R, W110; – W100, W200, W230R, W230)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3573,7 +4007,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK6L1 (✓ G24, G48, G110, G125, G220); p. 8, Alternating voltage – central connection, row DK6L1 (✓ W110R, W110, W120R, W110)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3600,7 +4036,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK23L (✓ G24 only); p. 8, Alternating voltage – central connection, row DK23L (✓ W110R, W110, W120R, W110)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3627,7 +4065,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK25L (✓ G24 only); p. 8, Alternating voltage – central connection, row DK25L (✓ W110R, W110, W120R, W110)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3651,7 +4091,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK24L, column G24 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3675,7 +4117,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK24L1, column G24 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3699,7 +4143,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 6, Direct voltage – central connection, row DK35L, column G24 ✓ (all others –)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3770,7 +4216,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, Available corrosion resistance, row 'J3': Electrical connection 'K4' G12 ✓ G24 ✓; 'DL' G24 ✓ G48 ✓; 'K40', 'C4' G12 – G24 – G26 –; Manual override Without ✓, 'N' ✓",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3843,7 +4291,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, Available corrosion resistance, row 'J5': 'K4' G12 – G24 –; 'DL' G24 – G48 –; 'K40', 'C4' G12 ✓ G24 ✓ G26 ✓; Manual override Without ✓, 'N' ✓",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3875,7 +4325,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N, footnote 3 'Only direct voltage; not for version \"= UR\"'; DC codes from p. 5 and p. 6",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3899,7 +4351,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3931,7 +4385,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N2, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3955,7 +4411,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N2, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -3987,7 +4445,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N4, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4011,7 +4471,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N4, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4043,7 +4505,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N5, footnotes 3 and 4",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4067,7 +4531,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N5, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4091,7 +4557,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N5, footnote 4 'Only direct voltage; not for version \"SO407\"'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4123,7 +4591,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N6, footnotes 3 and 4",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4147,7 +4617,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N6, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4171,7 +4643,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N6, footnote 4",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4203,7 +4677,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N7, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4227,7 +4703,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 2, ordering code, box 09 Manual override, row N7, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4259,7 +4737,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 13 Switching time increase, row A12 'only with direct voltage and only with version \"N9\" and symbol \"73\"'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4281,7 +4761,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 13 Switching time increase, row A12",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4326,7 +4808,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 13 Switching time increase, row A12; p. 10, Function, section, 'Version \".73…A12\" (smooth switching behavior)'; p. 9, Symbols, all codes ending in 73 and notation '.73A' / '.73B'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4348,7 +4832,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 17 Seal material, row MT 'Low-temperature version (only with version \"Without manual override\")'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4370,7 +4856,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 4, ordering code, box 18, row '= UR', footnote 5 'Only for version \"K4\" with \"G12\", \"G24\" and \"W110\"'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4396,7 +4884,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 4, ordering code, box 18, row '= UR', footnote 5",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4418,7 +4908,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 4, ordering code, box 20, row SO407 'With reduced electric power consumption (only versions \"G24\" as well as \"K4\", \"DL\" and \"DKL\")'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4450,7 +4942,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 4, ordering code, box 20, row SO407; 'DKL' expanded to the DK…L ordering codes of p. 6 (Direct voltage – central connection) and p. 8 (Alternating voltage – central connection) — model reading, not printed",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4472,7 +4966,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 9, Symbols, code C46, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4494,7 +4990,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 9, Symbols, code C46, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4516,7 +5014,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 9, Symbols, code D46, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4538,7 +5038,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 9, Symbols, code D46, footnote 3",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4568,7 +5070,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 10, Function, section, 'Without spring return \"O\" (only possible with symbols A, C and D)'; p. 9, Symbols, drawing '…/O..' in the two-position group",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4598,7 +5102,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 10, Function, section, 'Without spring return with \"OF\" detent (only possible with symbols A, C and D)'; p. 9, Symbols, drawing '…/OF..' in the two-position group",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4622,7 +5128,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QM (valves with 2 spool positions)'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4646,7 +5154,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QM (valves with 2 spool positions)'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4670,7 +5180,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QM (valves with 2 spool positions)'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4694,7 +5206,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QR (valves with 3 spool positions)'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     },
     {
@@ -4718,7 +5232,9 @@
         "sourceId": "RE23178-2019-01",
         "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QR (valves with 3 spool positions)'",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T09:42:22.303Z"
       }
     }
   ],

@@ -95,7 +95,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 9, Symbols: two-position group (A, C, D with the …/O.. and …/OF.. drawings), single-solenoid group (B, Y), three-position group and the .A/.B notation; p. 10, Function, section; p. 23, legend items 1, 2, 20, 21",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -139,7 +141,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 10, Function, section: return springs (4); \"Without spring return O\"; \"Without spring return with OF detent\"; p. 2, ordering code box 06",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -309,7 +313,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "pp. 5–8, Electrical connections and available voltages, Ordering code rows; p. 7, Rectifier required",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -410,7 +416,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "pp. 5–8, Electrical connections and available voltages, Connector column; pp. 24–26, Electrical connections, assignment",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   },
   {
@@ -487,7 +495,9 @@
       "sourceId": "RE23178-2019-01",
       "locator": "p. 2, ordering code box 09 Manual override; p. 20, Dimensions: Direct voltage – manual overrides; p. 23, legend items 3–9",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T09:42:22.303Z"
     }
   }
 ]

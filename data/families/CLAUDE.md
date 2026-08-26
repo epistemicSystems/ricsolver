@@ -23,7 +23,7 @@ glob in `apps/decoder/src/data/families.ts`; the bench loads them like any other
 | `bom.json`, `kits.json`, `procedures.json` | `BomLine[]`, `Kit[]`, `Procedure[]` | every line carries `appliesWhen` (three-valued `Expr`) and provenance |
 | `discriminators.json` | `Discriminator[]` | `diagramAnchor` names an `anchor-<name>` in the diagram |
 | `diagram.json` | `Diagram` | primitives along the shaft axis; `itemNo` joins the BOM — see `docs/diagrams.md`. `diagram.svg` is the hand-drawn fallback |
-| `sources/` | — | source PDFs (gitignored) or a note with the official document id + locator |
+| `sources/` | — | source PDFs (gitignored) or a note with the official document id + locator, plus a `## Curation log` table of local timestamps — the curation-velocity metric reads it (`docs/pipeline-acceptance.md`) |
 | `drafts/` | — | pipeline output awaiting review (gitignored) |
 
 `pnpm validate` must pass before anything ships: schemas, `checkBundle` (every predicate references real positions/tokens, kits include real items), `checkDiagram` (callouts are BOM items, anchors match discriminators).

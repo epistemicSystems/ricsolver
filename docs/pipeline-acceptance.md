@@ -169,3 +169,41 @@ knowing the voltage prunes the connectors, and an undetermined spool never issue
    diff adjudicates what it produced.
 4. **Per-attempt time cap:** the 30-minute cap lost a run outright; with two concurrent runs the protocol still
    completed, but a 21-box sheet should be launched with three runs from the start.
+
+---
+
+# Curation velocity — the number Stage 2, Sprint 5.1 and Stage 5 ask for
+
+**The metric** (PRD §9, "hours from PDF to merged family"). Sprint 5.1's exit asks for family three's figure
+*compared with Stage 2*. What follows is what was actually measured; where a number does not exist it says so
+rather than reconstructing one from commit times, which were batched and would flatter the result.
+
+**Only family three was instrumented.** Its `sources/README.md` carries a timestamped curation log; the two
+earlier families do not, and their elapsed time is not recoverable — the Char-Lynn span contains the building
+of `/review` and the hermetic transport themselves. So the comparison Sprint 5.1 asks for is not hours vs
+hours. It is the two things every family does record: how many runs it took to reach an adjudicated draft, and
+how many rows a human then accepted.
+
+| Family | Paradigm | Route in | Rows | Runs to an adjudicated draft | PDF → adjudicated draft | Review |
+|---|---|---|---|---|---|---|
+| Char-Lynn 2000 ×3 (Stage 2) | `piecePart` | tables transcribed by hand into `packages/pipeline/src/charlynn-2000.ts`; the pipeline then re-derived them as the *acceptance test* | 798 (264 + 266 + 268) | 6 (G1–G2, B1–B4) — but those runs were checking a committed answer, not producing one | **not instrumented** | UI, 2026-08-25 |
+| A10VSO/31 | `piecePart` | `extract-grammar`, no baseline | 72 | 5 (runs 4 + 5 agreed; one hard availability cell needed the text layer) | **not instrumented** | `review:apply`, 72 rows, 2026-08-25 23:21 |
+| WE 6 /6X | `valveService` | `extract-grammar` ×3 + `extract-bom` ×1 | 303 | 3 launched, 2 completed (one hit the 30-minute cap) + 1 BOM run | **64 min** — 00:35 PDF on disk → 01:39 run 2 promoted | `review:apply`, 300 rows, 2026-08-26 04:42; 3 stay `placeholder` |
+
+**What the 64 minutes is.** Wall clock from the PDF landing on disk to a family that validates with its
+disagreement list adjudicated: 10 minutes of hand-authoring (scaffold, discriminators, procedures, diagram),
+11 for the hints and the engine's group-separator change, and 43 from the first run launching to run 2 being
+promoted — the runs concurrent, so that span is latency, not labour.
+
+**What it is not.** It excludes the human's own read of the on-domain document. `review:apply` takes seconds
+of machine time; what it records is that a person said yes, and *that* reading is what the plan means by
+"curation hours". It is instrumented for no family, and it is the honest gap in this metric — the review
+timestamp above marks when the answer was entered, not how long the reading took.
+
+**What the three rows do support.** Family three carries 4× the rows of family two, on a code shape the engine
+had not met (21 boxes, thirteen "no code" rows, two group separators, no printed example code), through the
+same protocol, with one *generic* engine change (separator carry-forward) and no family-specific code. Pipeline
+cost staying flat while families get harder is the curve the plan is watching; family four is where to check it.
+
+**The instrument, from here on:** every family's `sources/README.md` carries a `## Curation log` table with
+local timestamps. A family curated without one cannot contribute to this number.

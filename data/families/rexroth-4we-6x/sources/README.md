@@ -58,4 +58,5 @@ names one.
 | 01:23 | BOM run valid on attempt 1: 29 lines (pp. 2, 23, 27), 0 kits; three predicates adjudicated (rectifier plugs, M12 plug, PWM item) |
 | 01:24 | `pnpm validate` green for the family; engine tests (12 code shapes, constraints, safety) and bench tests green |
 | 01:39 | Run 3 valid on attempt 1; vs run 2: 16 blocking, 228 prose, no value/separator/availability disagreement; adjudicated (`docs/pipeline-acceptance.md`, third family); run 2 + C46/D46 attr promoted |
-| — | **Open:** review pass (`/review/rexroth-4we-6x`), first golden from a bench nameplate, one real valve resolved on the bench (plan 5.1 exit) |
+| 04:42 | **Review pass confirmed by the owner:** 300 draft rows accepted through `pnpm review:apply` (reviewer `tlva.minato@gmail.com`); the three gated lines stay `placeholder` — `applyReview` refuses to validate a row with no real value. `pnpm validate`: 0 drafts, 12 placeholder facts |
+| — | **Open:** first golden from a bench nameplate (add to `grammar.examples` and to this file), one real valve resolved on the bench (plan 5.1 exit) |

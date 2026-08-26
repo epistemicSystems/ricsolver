@@ -6,7 +6,9 @@
     "sourceId": "RE23178-2019-01",
     "locator": "p. 10, Function, section (1 housing, 2 solenoids, 3 control spool, 4 return springs, 5 manual override); pp. 18–23, Dimensions and legend (items 1, 2, 10, 18, 19, 25)",
     "extractedBy": "human",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T09:42:22.303Z"
   },
   "parts": [
     {
@@ -35,7 +37,7 @@
         "r": 0.27,
         "len": 0.7
       },
-      "x": -1.0,
+      "x": -1,
       "ex": -1.7,
       "anchor": "solenoid-a"
     },
@@ -66,7 +68,7 @@
         "h": 0.3,
         "d": 0.26
       },
-      "x": -1.0,
+      "x": -1,
       "ex": -1.7,
       "anchor": "connector",
       "attachedTo": "solenoid-a",
@@ -97,7 +99,7 @@
       "label": "Housing (1)",
       "primitive": {
         "shape": "box",
-        "w": 1.0,
+        "w": 1,
         "h": 0.52,
         "d": 0.5
       },
@@ -242,7 +244,7 @@
         "r": 0.27,
         "len": 0.7
       },
-      "x": 1.0,
+      "x": 1,
       "ex": 1.85,
       "anchor": "solenoid-b"
     },

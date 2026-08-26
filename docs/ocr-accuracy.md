@@ -19,8 +19,11 @@ shot on our own bench, and that difference biases the rate in a known direction.
 A synthetic probe (rendered plates) is also recorded here. It is a regression fixture with a known
 answer, not a rate, and must never be quoted as one.
 
-Between them the runs surfaced three engine findings that matter more than the rate does; they are
-the three "Finding" sections at the end of this file.
+Between them the runs surfaced three engine findings that matter more than the rate does. **All three
+are now fixed** — see the three "Finding" sections at the end of this file, each of which now carries
+what was done about it. Two of the fixes change how these ten reads score, in opposite directions:
+the run has been re-scored through the fixed engine and the headline is unchanged. See
+"Re-scored after the fixes" below.
 
 ## What is being measured
 
@@ -71,6 +74,11 @@ written. What that substitution costs is set out under "Seller photographs and b
    ```
 
    `familyId` is optional; without it the read is scored as text instead of through a grammar.
+
+   Since the truncation finding was fixed, a read also reports whether the end of the code was
+   visible (`OcrRead.complete`), and the table has an **End seen** column for it. It is recorded,
+   not scored: the golden and the read are parsed the same way, or the comparison stops being a
+   comparison. What it changes is the *bench* — an unseen tail settles nothing past it.
 4. Run the instrument and commit the table it writes:
 
    ```
@@ -97,7 +105,8 @@ written. What that substitution costs is set out under "Seller photographs and b
 
 | Date | Model | Photos | Exact | Holes | Wrong | Notes |
 |---|---|---|---|---|---|---|
-| 2026-08-26 | `cli` (`claude -p` transport) | 10 | 5 | 5 | 0 | **the Sprint 6.1 rate** · web-sourced seller photographs, not bench-shot — see below |
+| 2026-08-26 | `cli` (`claude -p` transport) | 10 | 5 | 5 | 0 | as read, before the findings were fixed · web-sourced seller photographs, not bench-shot — see below |
+| 2026-08-26 | (re-scored, no new model calls) | 10 | 5 | 5 | 0 | **the Sprint 6.1 rate** · the same ten reads through the fixed engine — two rows swapped, see below |
 
 A re-measurement on bench-shot photographs is worth doing when ten units next pass through, not
 because this rate is unsound but because it is the one number in the readout whose population we did
@@ -178,7 +187,7 @@ neutral estimate of it:**
 | 09-vq17-etched.jpg | vickers-vq-20 | `25VQ17A-11C20R` | `25V?17A-?1C2?P` | 0.50 | holes | laser-etched brushed aluminium, low contrast, scratched across the tail of the code · holes at vaneType, capacity, ports, shaft, portPosition, design, rot |
 | 10-vq21-greasy.jpg | vickers-vq-20 | `25VQ21A 11C20 LH` | `25VQ21A 11C20 LH` | 0.92 | exact | grease and dirt over the plate and its surround; the LH rotation suffix is set off from the code |
 
-**10 photos — exact 5 (50%) · holes 5 (50%) · wrong 0 (0%)**
+**As read, before the findings were fixed: 10 photos — exact 5 (50%) · holes 5 (50%) · wrong 0 (0%)**
 
 Nothing wrong entered a packet in 10 of 10 reads (100%). A "holes" read is a resolvable session: the technician answers what the photograph did not settle.
 
@@ -202,6 +211,35 @@ Nothing wrong entered a packet in 10 of 10 reads (100%). A "holes" read is a res
 - **Every read came back on the first attempt.** The validated-retry loop was never exercised.
 - **Two of the five holes were not the photograph's fault**, and one row scored better than it read.
   Both are findings about the engine rather than the camera; they are written up below.
+
+### Re-scored after the fixes
+
+Two of the three findings change how these ten reads score, and they pull in opposite directions.
+The run was re-scored through the fixed engine — the same ten transcriptions, no new model calls, so
+this is not a second measurement and cannot be quoted as one. It is the same measurement with the
+instrument's two known defects removed.
+
+| Photo | Was | Now | Why |
+|---|---|---|---|
+| 01-a10vso-45-so405 | exact | **holes** at `$end` | The read dropped the `-SO405` its plate prints plainly. The old scorer compared position by position and the grammar has no box for a special-version suffix, so it never saw the loss. |
+| 02-a10vso-18-worn | holes at `throughdrive` | **exact** | The hole was the plate's spacing, not the photograph: `N 00` for the token `N00`. `punctuationOptional` reads it, and the position was legible all along. |
+| 06-charlynn-1044 | holes at `product`, `design` | holes at `design` | Same spacing fix closes `product` (`104 1044` for `104-1044`). `design` stays open — that one is a real misread, `005` read as `C05`. |
+| 03-a10vso-100 | holes | holes | Now also `$end`: the read's `-S?405` against a golden `-SO405`. It differs only where the read put `?`, so it is a hole, and the row's verdict does not move. |
+| 09-vq17-etched | holes | holes | Now also `$end`: the golden's trailing `R` is gone from the read. The row was already holes. |
+
+**Re-scored: exact 5 · holes 5 · wrong 0.** The headline is unchanged and the two swaps cancel, which
+is a coincidence of ten photographs and not a result. The composition is what moved, and both moves
+are corrections:
+
+- **One row was flattered and now is not.** A read that silently dropped the factory's record that
+  the unit is not a catalogue build scored as a perfect read. It no longer can, here or on the bench:
+  the same suffix now withholds the packet outright.
+- **One row was punished for the plate's typography and now is not.** Nothing about that photograph
+  was unreadable; the parser could not read spaced groups. Of the five holes in the original run, one
+  was entirely this and another half of it.
+
+**`wrong` stayed 0 through both changes**, which is the number that has to hold. Neither fix moved a
+read into `wrong`, and one of them moved a silently-wrong *packet* out of existence.
 
 ## Synthetic probe (2026-08-26) — a fixture, not the rate
 
@@ -251,7 +289,7 @@ directory up and for the repo's grammar was denied both by the permission layer.
   not miscalibrated about what it read — it was confident, and correct, about `4WE 6 D6X/E?`.
   Nothing in the system knew that string was only part of a code. See below.
 
-## Finding: a truncated code is read as a positive assertion of absence
+## Finding: a truncated code is read as a positive assertion of absence — **fixed**
 
 The `wrong` row is not an OCR defect. It is an engine one, it predates this sprint, and it
 does not need a camera to happen.
@@ -284,14 +322,35 @@ thing — but OCR makes it systematic, because obscured tails are exactly what a
 produces.
 
 **The fix is not better confidence.** The model was not wrong about what it saw; the system
-had no way to know the string was incomplete. What is missing is a notion of *completeness*
+had no way to know the string was incomplete. What was missing is a notion of *completeness*
 travelling with the code text, so that absence-as-value settles a position only when the
 input is known to be a whole code, and unread trailing positions stay holes — which the
-resolver already knows how to turn into questions. That touches parse semantics and the
-schema feature added in Sprint 5.1, so it is a decision to take deliberately rather than a
-patch to slip in here.
+resolver already knows how to turn into questions.
 
-## Finding: a faithful transcription can score worse than a tidied one
+### What was done
+
+`parse` takes `{ complete }`, default true, and `Evidence{kind:"codeText"}` carries the same flag
+(TDD §4.1). Past the end of a partial read every position stays a hole. The second command above now
+reads:
+
+```
+pnpm decode rexroth-4we-6x "4WE 6 E6X/EG24N9K4" --partial
+  → partial · candidates 119232 · still needed: clamping, locating
+  → R900005694 in undetermined, not dropped
+  → replacement code: none
+```
+
+`print` got the same rule on the way out: a hole at a position where absence is a value can no longer
+print nothing, because that silently picks the absent token and hands back a determined code for a
+unit nobody has read. Where a position has no such token an omitted box is exactly what a hole means,
+so nothing changed and `parse ∘ print` still round-trips.
+
+The camera supplies the flag (`OcrRead.complete`, a prompt rule about the *photograph*, not the code)
+and the technician confirms it on the capture card — they hold the plate and can tilt it to the light.
+Checked, a read resolves exactly as a typed code does. `tests/paradigm-valve.test.ts` carries the
+regression as five cases on the real WE family.
+
+## Finding: a faithful transcription can score worse than a tidied one — **fixed**
 
 `02-a10vso-18-worn` read `A10VSO 18 DFR1/31 R-PPA 12 N 00` against a golden of
 `A10VSO 18 DFR1/31R-PPA12N00` and scored **holes at `throughdrive`**. The read is not wrong. It is
@@ -326,14 +385,27 @@ has the answer to, and the read rate understates what the camera achieved.
 
 **The fix does not belong in the prompt.** Teaching the model to tidy its output is teaching it to
 edit what it sees, which is exactly what rule 1 and the no-family-hint rule exist to prevent. It
-belongs in the normalizer, which is grammar data: for these families whitespace inside a code
-carries no information, and `normalize` should be able to say so — a third flag alongside
-`uppercase` and `collapseWhitespace`, set per family. That is a schema change plus a data change,
-which is the shape this codebase wants ("if a family needs application code, the schema is wrong"),
-but it is a deliberate change to the parse surface rather than a patch to slip in beside a
-measurement. Left for its own commit, like the truncation finding above.
+belongs in grammar data: for these families whitespace inside a code carries no information, and
+`normalize` should be able to say so.
 
-## Finding: a special code the grammar has no position for is invisible to the score
+### What was done
+
+The mechanism turned out to be narrower than the prose above, and it is not `collapseWhitespace`. The
+space lands *inside a token value* — the plate stamps `N 00` where the token is `N00`, and `104 1044`
+where the token is `104-1044` — and the parser skips whitespace only *between* positions, so no amount
+of collapsing runs reaches it.
+
+So it is fixed at match time, as grammar data: `normalize.punctuationOptional` lets a token match
+across whitespace the plate inserted and across a separator of its own the plate left out. The
+alphanumerics still have to match exactly and in order, so it widens how a code may be *written*,
+never what a position accepts as content — `104 1044 C05` still opens `design`, because that `C` is a
+real misread and not a spelling. All four commands above now report one candidate.
+
+The four real families carry the flag. It changes no golden in any of them, and its blast radius is
+the 186 tokens in the repo that contain punctuation, all of them group-separated product codes. The
+fixtures deliberately stay strict, so both matching paths keep their tests.
+
+## Finding: a special code the grammar has no position for is invisible to the score — **fixed**
 
 `01-a10vso-45-so405` scored **exact** on a read that dropped `-SO405`, which its plate prints
 plainly. The A10VSO grammar has no position for the special suffix, so `parse` leaves it as trailing
@@ -351,19 +423,44 @@ are scored on thirteen positions, and the special code is not one of them.
 
 **For the product it is a gap**, and it is the truncation finding above wearing different clothes. An
 `SO` number is the factory's record that the unit departs from the catalogue build — the kind of
-fact that decides whether a seal kit fits. Today a code carrying one parses to a catalogue packet,
-with a `trailing text` diagnostic as the only signal that anything was dropped, and the diagnostic
-does not stop `status: resolved`. Both findings are the same shape: the grammar's silence about part
-of a code reads downstream as a claim about the unit. Whatever notion of completeness fixes the
-truncation case should decide this one too.
+fact that decides whether a seal kit fits. A code carrying one parsed to a catalogue packet, with a
+`trailing text` diagnostic as the only signal that anything was dropped, and the diagnostic did not
+stop `status: resolved`. Both findings are the same shape: the grammar's silence about part of a code
+reads downstream as a claim about the unit.
+
+### What was done
+
+Both sides, as the finding asks — the same notion of completeness decides them.
+
+*The product.* `parse` reports the tail no position matched, `resolve` carries it onto the packet as
+`unaccounted`, and — like a constraint violation — it withholds the packet and suppresses the
+replacement code. The bench and the decoder page both say what has no box rather than resolving
+around it.
+
+```
+pnpm decode rexroth-a10vso-31 "A10VSO45DFR1/31R-PPA12N00-SO405"
+  → partial · ! not in the grammar: -SO405 — packet withheld, no replacement code
+```
+
+*The score.* `scoreRead` compares the two tails as well as the positions. A read that dropped a
+suffix the golden carries is a hole; one that differs inside the tail by anything but a `?` is wrong.
+That is what moves `01-a10vso-45-so405` from exact to holes in the re-score above.
+
+This is a gap in the *grammar*, not only in the score: the honest end state is an A10VSO position for
+the `SO` suffix, authored from Rexroth's own list. Until that exists, withholding is the right
+behaviour — the packet says it does not know rather than describing a pump the plate does not.
 
 ## What is deliberately not done
 
 - **No image preprocessing.** No thresholding, deskew, or contrast work. The only transform is a
   downscale to a 1600px long edge, which is payload sizing. Sprint 6.1 bought the number first, and
-  the number does not ask for the work: no read went wrong, and the five holes came from character
-  ambiguity and from the whitespace finding below — neither of which thresholding or deskew touches.
-  The case for preprocessing would have to come from a bench population, not this one.
+  the number does not ask for the work: no read went wrong, and the holes came from character
+  ambiguity, from a dropped special-version suffix, and from the whitespace finding — none of which
+  thresholding or deskew touches. The case for preprocessing would have to come from a bench
+  population, not this one.
+- **No A10VSO position for the `SO` suffix.** Authoring one needs Rexroth's own list of special
+  versions, which the source audit has not cleared. Until then a code carrying one withholds its
+  packet, which is the honest behaviour and not a substitute for the data.
 - **No family hint in the prompt.** The model is never told which family it is looking at, because a
   hint is exactly what would let it "correct" a character it could not read into a legal one. A `?`
   is always the right answer where the photograph does not settle it.

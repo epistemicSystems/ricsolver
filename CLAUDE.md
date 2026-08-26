@@ -23,6 +23,7 @@ pnpm pipeline:extract-bom <familyId> --doc …    # parts tables → drafts/bom.
 pnpm pipeline:diff <familyId>      # acceptance: drafts vs committed — blocking (values/attrs/qty/exprs) fails, prose (wording) reports
 pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev
 pnpm ocr:eval <photoDir> --out docs/ocr-accuracy.md   # nameplate read-correct rate (needs ANTHROPIC_API_KEY); see packages/proxy/CLAUDE.md
+pnpm assist:smoke [--out docs/assist-smoke.md]        # the freeform + ask-the-manual prompts against a real model (claude -p; spends calls, never in CI)
 pnpm dev                           # the bench at :5173 (builds @resolver/ui first); no service worker in dev
 ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr VITE_FREEFORM_URL=/__ocr/freeform VITE_MANUAL_URL=/__ocr/manual pnpm dev   # …with the three model-assisted cards live
 pnpm build && pnpm --filter @resolver/web exec vite preview --port 4174   # the bench as installed: PWA + airplane mode (see apps/web/CLAUDE.md)

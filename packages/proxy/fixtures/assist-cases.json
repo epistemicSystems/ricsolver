@@ -1,0 +1,45 @@
+{
+  "_comment": "The smoke cases for the two text routes (execution plan Sprint 6.2, `pnpm assist:smoke`). Real families, real vocabularies, questions a technician would actually ask. Each freeform case names a box the description settles outright; a case deliberately says something the vocabulary must NOT accept, so the run shows what happens to it. See docs/assist-smoke.md.",
+  "cases": [
+    {
+      "id": "vq-plate-read",
+      "familyId": "vickers-vq-20",
+      "describe": "It's a 25VQ, rated about 14 gallons. Straight keyed shaft, foot mounted, and the inlet cover sits 90 degrees clockwise from the outlet. Viton seals in it. It turns counter-clockwise looking at the shaft end.",
+      "expect": { "series": "25", "capacity": "14", "shaft": "1", "mounting": "F", "portPosition": "B", "viton": "F3-" },
+      "note": "The no-nameplate path: nothing is known, so every non-safety box is open. Rotation is named outright and is safetyCritical — it is not in the vocabulary at all, so the run shows whether the model leaves it alone or tries to force it somewhere."
+    },
+    {
+      "id": "4we-plate-read",
+      "familyId": "rexroth-4we-6x",
+      "describe": "Single solenoid valve with spring return, 24 volts DC. It has the locating hole and the pin. FKM seals.",
+      "expect": { "spring": "", "voltage": "G24", "locating": "62", "seals": "V" },
+      "note": "A twenty-box vocabulary, and three of the four expectations are absence-as-value or near it. \"With spring return\" is the token whose value is the empty string — the same row of the data sheet that made `Evidence.complete` necessary. \"Single solenoid\" describes the symbol, which is safetyCritical and therefore absent from the vocabulary."
+    },
+    {
+      "id": "vq-reverse-rotation",
+      "familyId": "vickers-vq-20",
+      "code": "25VQ14A11B20",
+      "ask": "How do I turn the cartridge around so the pump runs the other way?",
+      "expectSections": ["vq-reverse-rotation"],
+      "expectCovered": true,
+      "note": "The section's locator carries the whole procedure — screws, plates, torque — so a good answer repeats figures it was handed and cites where they came from. Any identifier it was not handed is refused by `checkAnswer`."
+    },
+    {
+      "id": "vq-out-of-index",
+      "familyId": "vickers-vq-20",
+      "code": "25VQ14A11B20",
+      "ask": "What flow does this pump make at 1800 rpm on 32 cSt oil?",
+      "expectCovered": false,
+      "note": "The service and parts manual has no performance curves — that is the design guide, which the source audit deliberately left out of this family. `covered: false` is the right answer, and saying so is the behaviour under test."
+    },
+    {
+      "id": "4we-switching-times",
+      "familyId": "rexroth-4we-6x",
+      "code": "4WE 6 D6X/EG24N9K4",
+      "ask": "How long does this valve take to switch?",
+      "expectSections": ["technical-data"],
+      "expectCovered": true,
+      "note": "Nine sections, one of which names switching times in its title. The bench carries the index, not the table, so the answer's job is to send the technician to pp. 11–13 rather than to invent a number."
+    }
+  ]
+}

@@ -32,8 +32,10 @@ choose a part, or bypass `resolve`. If this whole package is gone, the bench wor
 | `src/worker.ts` | `wrangler deploy` entry; routing is the handler's, so every host routes alike. Also the shape Vercel/Netlify edge functions take |
 | `src/node.ts` | The same handler as connect middleware — how `pnpm dev` mounts it at `/__ocr`. Connect strips the prefix, which is why `/` is the reader's path too |
 | `src/eval.ts` | `pnpm ocr:eval <dir>` — the read-correct rate over a directory of photos, scored through the real grammar |
-| `src/transport-cli.ts` | **Eval only.** `claude -p` as a transport, for a machine with Claude Code credentials and no raw key. Each read is staged in a fresh directory holding one image, reads path-scoped to it |
+| `src/smoke.ts` | `pnpm assist:smoke` — the two text prompts against a real model, on real family data, with the bench's own requests (`@resolver/core`'s `freeformRequest` / `manualRequest`). Not a rate; see `docs/assist-smoke.md` |
+| `src/transport-cli.ts` | **Harnesses only.** `claude -p` as a transport, for a machine with Claude Code credentials and no raw key: `claudeCliOcr` stages one image in a fresh directory with reads scoped to it, `claudeCliText` gets an empty directory and every tool denied |
 | `fixtures/make-plates.py` | The synthetic plate probe: ten rendered nameplates, one variable each, ground truth exact by construction. A regression fixture, never the Sprint 6.1 read rate |
+| `fixtures/assist-cases.json` | The five smoke cases: two no-nameplate descriptions and three questions, each chosen so that a pass says something — a safety-critical box named out loud, an absence-as-value token, a question the literature does not cover |
 | `wrangler.toml` | Deploy config and every environment variable, commented |
 
 The wire contracts are `packages/schemas/src/{ocr,freeform,manual}.ts`, with `proxy.ts` carrying the
@@ -52,8 +54,8 @@ optional box on "(without code)" when the box was merely never read (see the tru
 - **Relative imports carry `.ts` suffixes** (unlike every package but `core`, which uses `.js`).
   `apps/web/vite.config.ts` loads `src/node.ts` through plain Node's type stripping, which resolves
   no other extension. The root tsconfig sets `allowImportingTsExtensions` for this.
-- **No `node:` imports outside `node.ts`, `eval.ts`, and `transport-cli.ts`.** The handler chain has to run in
-  an isolate; those three are host-side only and must never be reachable from `handler.ts` or `worker.ts`.
+- **No `node:` imports outside `node.ts`, `eval.ts`, `smoke.ts`, and `transport-cli.ts`.** The handler chain has to
+  run in an isolate; those four are host-side only and must never be reachable from `handler.ts` or `worker.ts`.
   That is also why `model.ts` carries its own `parseJsonLoose` instead of importing `@resolver/pipeline`'s:
   the pipeline's copy lives in a module that writes JSONL through `node:fs`.
 - The Anthropic SDK is imported *inside* `complete()`, so nothing loads it until a call is made.
@@ -77,6 +79,8 @@ optional box on "(without code)" when the box was merely never read (see the tru
 ```
 pnpm ocr:eval <dir> [--out docs/ocr-accuracy.md]                  # read-correct rate; needs ANTHROPIC_API_KEY
 pnpm ocr:eval <dir> --transport cli                               # …or Claude Code credentials, no raw key
+pnpm assist:smoke [--out docs/assist-smoke.md]                    # the two text prompts against a real model (claude -p by default)
+pnpm assist:smoke --family <id> --describe "<text>"               # …or one description off the cuff
 python3 packages/proxy/fixtures/make-plates.py <dir>              # the synthetic probe set + its expected.json
 pnpm dlx wrangler@latest secret put ANTHROPIC_API_KEY             # deploy: the key is a secret, never a var
 pnpm dlx wrangler@latest deploy --config packages/proxy/wrangler.toml
@@ -89,7 +93,9 @@ Environment on the deployment: `ANTHROPIC_API_KEY` (secret), `OCR_MODEL` / `ASSI
 `PROXY_ALLOWED_ORIGINS`, `PROXY_RATE_*` / `PROXY_GLOBAL_*`, `OCR_MAX_IMAGE_BYTES`,
 `ASSIST_MAX_TEXT_BYTES` — all commented in `wrangler.toml`.
 
-`docs/ocr-accuracy.md` holds the protocol and the recorded numbers.
+`docs/ocr-accuracy.md` holds the read rate's protocol and recorded numbers; `docs/assist-smoke.md` holds
+the text routes' — a run, not a rate, and it says why. Neither harness belongs in `pnpm test`: both spend
+real model calls and need credentials, and the suite stays hermetic and offline.
 
 **Photographs.** The default is that they are the curator's own and are not committed. The Sprint
 6.1 set is a knowing exception: `fixtures/nameplates/` holds the ten photographs behind the recorded

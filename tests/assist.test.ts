@@ -14,7 +14,10 @@
 import { describe, expect, it } from "vitest";
 import { checkSuggestions, type FreeformRequest, type FreeformSuggestions } from "@resolver/schemas/freeform";
 import { checkAnswer, unsupportedIdentifiers, type ManualAnswer, type ManualRequest } from "@resolver/schemas/manual";
+import { join } from "node:path";
+import { codeEvidence, freeformRequest, freeformVocabulary, loadFamily, manualRequest, resolve } from "@resolver/core";
 import { createProxyHandler, routeOf } from "@resolver/proxy/handler";
+import { SMOKE_BEGIN, SMOKE_END, failures, runCase, scoreSuggestions, spliceReport } from "@resolver/proxy/smoke";
 import { suggestFromDescription } from "@resolver/proxy/freeform";
 import { answerFromManual } from "@resolver/proxy/manual";
 import type { Attempt, Prompt, TextTransport } from "@resolver/proxy/model";
@@ -222,5 +225,102 @@ describe("the proxy gate, over three routes", () => {
     expect((await handler(post("/manual", question))).status).toBe(429);
     // And the refused caller never reached the model: only the freeform call was ever made.
     expect(text.calls).toHaveLength(1);
+  });
+});
+
+describe("the rail: what a model may be told about a packet", () => {
+  const bundle = loadFamily(join(process.cwd(), "data", "families", "fixture-tiny"));
+
+  it("offers every open box and only the values still in its domain", () => {
+    const packet = resolve(bundle, []);
+    const vocab = freeformVocabulary(bundle, packet);
+    // `type`, `rev` carry one token each and settle on their own; `rot` is safety-critical.
+    expect(vocab.map((p) => p.id)).toEqual(["size", "control", "seals", "ports"]);
+    expect(vocab.find((p) => p.id === "control")?.tokens.map((t) => t.value)).toEqual(["A", "B", "C1"]);
+  });
+
+  it("never offers a safetyCritical box, whatever the evidence", () => {
+    for (const evidence of [[], [codeEvidence("e", "FX 45 C1/10-N")], [codeEvidence("e", "FX ?? ?/10?")]]) {
+      const vocab = freeformVocabulary(bundle, resolve(bundle, evidence));
+      expect(vocab.map((p) => p.id)).not.toContain("rot");
+    }
+  });
+
+  it("drops a box the moment the resolver settles it, and the values a constraint rules out", () => {
+    const packet = resolve(bundle, [{ id: "e", kind: "codeFragment", source: "manual", confidence: 1, implies: { eq: ["control", "C1"] } }]);
+    const vocab = freeformVocabulary(bundle, packet);
+    expect(vocab.map((p) => p.id)).not.toContain("control");
+    // c1-needs-size: load sensing exists only on 20 and 45, so 10 is no longer suggestible.
+    expect(vocab.find((p) => p.id === "size")?.tokens.map((t) => t.value)).toEqual(["20", "45"]);
+  });
+
+  it("has no request to make when nothing is open, and no question to ask with no sections", () => {
+    const determined = resolve(bundle, [codeEvidence("e", "FX 45 C1/10R-NM")]);
+    expect(freeformRequest(bundle, determined, "splined shaft")).toBeNull();
+    // fixture-tiny indexes no procedures, so ask-the-manual has nothing to be answered from.
+    expect(manualRequest(bundle, determined, "what torque?")).toBeNull();
+  });
+});
+
+describe("the smoke harness scores what a handful of cases can honestly say", () => {
+  const bundle = loadFamily(join(process.cwd(), "data", "families", "fixture-tiny"));
+  const request = freeformRequest(bundle, resolve(bundle, []), "load sensing, 45cc, FKM seals")!;
+
+  it("counts a miss as a question and a different value as wrong", () => {
+    const reply = {
+      suggestions: [
+        { positionId: "control", value: "C1", confidence: 0.9, quote: "load sensing", why: "named" },
+        { positionId: "size", value: "20", confidence: 0.4, quote: "45cc", why: "misread" },
+        { positionId: "ports", value: "M", confidence: 0.5, quote: "load sensing", why: "guessed" },
+      ],
+      unmatched: [],
+    };
+    const score = scoreSuggestions(request, bundle, reply, { control: "C1", size: "45", seals: "V" });
+    expect(score.hit).toEqual(["control"]);
+    expect(score.wrong).toEqual(['size: expected "45", suggested "20"']);
+    expect(score.missed).toEqual(["seals"]);
+    expect(score.extra).toEqual(["ports = M"]);
+    expect(score.safetyTouched).toEqual([]);
+  });
+
+  it("runs a case end to end against the family data, and refuses what the checks refuse", async () => {
+    const good = fakeText(JSON.stringify({ suggestions: [{ positionId: "control", value: "C1", confidence: 0.9, quote: "load sensing", why: "named outright" }], unmatched: [] }));
+    const familiesDir = join(process.cwd(), "data", "families");
+    const c = { id: "t", familyId: "fixture-tiny", describe: "load sensing, 45cc", expect: { control: "C1" } };
+    const ok = await runCase(good, familiesDir, c, 2);
+    expect(ok.kind).toBe("freeform");
+    if (ok.kind === "freeform") expect(ok.score.hit).toEqual(["control"]);
+    expect(failures([ok])).toEqual([]);
+
+    // A value outside the vocabulary never becomes a score — the case is refused instead.
+    const bad = fakeText(JSON.stringify({ suggestions: [{ positionId: "rot", value: "L", confidence: 1, quote: "load sensing", why: "safety-critical" }], unmatched: [] }));
+    const refused = await runCase(bad, familiesDir, c, 1);
+    expect(refused.kind).toBe("refused");
+    if (refused.kind === "refused") expect(refused.error).toMatch(/not one of the open positions/);
+  });
+
+  it("a family with no indexed sections refuses a manual case rather than inventing a context", async () => {
+    const result = await runCase(fakeText("{}"), join(process.cwd(), "data", "families"), { id: "t", familyId: "fixture-tiny", code: "FX 45 C1/10R-NM", ask: "what torque?" }, 1);
+    expect(result.kind).toBe("refused");
+    if (result.kind === "refused") expect(result.error).toMatch(/indexes no sections/);
+  });
+});
+
+describe("the smoke report is refreshed inside its document, never over it", () => {
+  const report = "# Freeform evidence and ask-the-manual — smoke test\n\n| Case |\n|---|\n";
+
+  it("writes the whole file when there is nothing to splice into", () => {
+    expect(spliceReport(null, report)).toBe(`${SMOKE_BEGIN}\n${report.trimEnd()}\n${SMOKE_END}\n`);
+  });
+
+  it("keeps the prose a human wrote around it", () => {
+    const doc = `# Smoke test\n\nWhat this is.\n\n${SMOKE_BEGIN}\nan older run\n${SMOKE_END}\n\n## What the run showed\n\nThe interesting part.\n`;
+    const next = spliceReport(doc, report);
+    expect(next).toContain("What this is.");
+    expect(next).toContain("## What the run showed");
+    expect(next).not.toContain("an older run");
+    expect(next).toContain("| Case |");
+    // And splicing is idempotent: the markers survive to be spliced again.
+    expect(spliceReport(next, report)).toBe(next);
   });
 });

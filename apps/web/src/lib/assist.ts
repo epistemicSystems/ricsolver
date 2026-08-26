@@ -9,19 +9,23 @@
  *
  * The two rules that make them safe live here, not in the model:
  *
- *   - **The vocabulary is the resolver's own state.** `freeformVocabulary` offers only boxes
- *     that are still holes, only the tokens still in their domains, and never a safety-critical
- *     box — a transcription may settle those, an interpretation of prose may not. Whatever
- *     comes back is checked against that same request again here, because a proxy is a network
- *     service and this is the last place before the evidence log.
+ *   - **The vocabulary is the resolver's own state.** `freeformVocabulary` (in `@resolver/core`,
+ *     so the bench and the smoke harness build the same request) offers only boxes that are
+ *     still holes, only the tokens still in their domains, and never a safety-critical box.
+ *     Whatever comes back is checked against that same request again here, because a proxy is
+ *     a network service and this is the last place before the evidence log.
  *   - **An answer is display only.** `askTheManual` returns text and citations for the screen.
  *     Nothing in this file writes evidence; `suggestionEvidence` is the one conversion, and it
  *     runs when a technician taps a chip.
  */
 import type { Evidence, FamilyBundle } from "@resolver/schemas";
-import { FreeformSuggestions, checkSuggestions, type FreeformPosition, type FreeformRequest, type FreeformSuggestion, type FreeformSuggestions as Suggestions } from "@resolver/schemas/freeform";
-import { ManualAnswer, checkAnswer, type ManualRequest, type ManualSection } from "@resolver/schemas/manual";
-import { isDetermined, type RepairPacket } from "@resolver/core/browser";
+import { FreeformSuggestions, checkSuggestions, type FreeformSuggestion, type FreeformSuggestions as Suggestions } from "@resolver/schemas/freeform";
+import { ManualAnswer, checkAnswer } from "@resolver/schemas/manual";
+import { freeformRequest, manualRequest, type RepairPacket } from "@resolver/core/browser";
+
+// The rail — which boxes may be suggested at all, and what a question is asked against — is
+// `@resolver/core/src/assist.ts`, so the bench and the smoke harness build the same request.
+export { freeformVocabulary, freeformRequest, manualRequest, manualSections } from "@resolver/core/browser";
 
 /** Each feature's only switch. Unset → its card never renders, on any screen. */
 const env = (key: string): string => ((import.meta.env[key] as string | undefined) ?? "").trim();
@@ -62,30 +66,6 @@ async function ask<T>(endpoint: string, body: unknown, parse: (raw: unknown) => 
 // Freeform evidence.
 // ---------------------------------------------------------------------------
 
-/**
- * The boxes a description may speak to: still open, not safety-critical, and carrying only
- * the values `narrow` has left in their domains. This is the model's entire option set, and
- * it is the resolver's current state — so a suggestion can never reopen something already
- * settled or name something already ruled out.
- */
-export function freeformVocabulary(bundle: FamilyBundle, packet: RepairPacket): FreeformPosition[] {
-  const out: FreeformPosition[] = [];
-  for (const p of bundle.grammar.positions) {
-    if (p.safetyCritical) continue;
-    const slot = packet.ast[p.id];
-    if (!slot || isDetermined(slot)) continue;
-    out.push({ id: p.id, label: p.label, tokens: slot.domain.map((t) => ({ value: t.value, meaning: t.meaning })) });
-  }
-  return out;
-}
-
-export function freeformRequest(bundle: FamilyBundle, packet: RepairPacket, text: string): FreeformRequest | null {
-  const vocabulary = freeformVocabulary(bundle, packet);
-  if (vocabulary.length === 0) return null;
-  const { displayName, manufacturer, series } = bundle.family;
-  return { text: text.trim(), family: { displayName, manufacturer, series }, vocabulary };
-}
-
 /** One description → suggestions, re-checked here against the very request that went out. */
 export async function readDescription(bundle: FamilyBundle, packet: RepairPacket, text: string, signal?: AbortSignal): Promise<Suggestions> {
   const endpoint = freeformEndpoint();
@@ -125,23 +105,6 @@ export const suggestionEvidence = (id: string, s: Pick<FreeformSuggestion, "posi
 // ---------------------------------------------------------------------------
 // Ask-the-manual.
 // ---------------------------------------------------------------------------
-
-/** The sections the bundle indexes — the whole of what a question can be answered from. */
-export const manualSections = (bundle: FamilyBundle): ManualSection[] =>
-  bundle.procedures.map((p) => ({ id: p.id, title: p.title, sourceId: p.sourceId, locator: p.locator }));
-
-export function manualRequest(bundle: FamilyBundle, packet: RepairPacket, question: string): ManualRequest | null {
-  const sections = manualSections(bundle);
-  if (sections.length === 0) return null;
-  const { displayName, manufacturer, series, revision } = bundle.family;
-  return {
-    question: question.trim(),
-    family: { displayName, manufacturer, series, revision },
-    spec: packet.spec.filter((s) => s.value !== null).map((s) => ({ label: s.label, value: s.meaning ? `${s.value} — ${s.meaning}` : String(s.value) })),
-    parts: packet.selection.bom.map((l) => ({ itemNo: l.itemNo, partNo: l.partNo, desc: l.desc })),
-    sections,
-  };
-}
 
 /** One question → one cited answer. Display only: nothing here becomes evidence, ever. */
 export async function askTheManual(bundle: FamilyBundle, packet: RepairPacket, question: string, signal?: AbortSignal): Promise<ManualAnswer> {

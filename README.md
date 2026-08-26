@@ -40,7 +40,7 @@ pnpm decode fixture-tiny "FX 20 C1/10L-VM"     # full resolution
 pnpm decode fixture-tiny "FX 45 ?/10-N"        # partial: holes, legal tokens, next question
 pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages] …   # model-assisted draft under drafts/
 pnpm pipeline:diff <familyId>                  # acceptance: model draft vs committed transcription
-pnpm dev                                       # the bench at http://localhost:5173 (builds the UI package first); VITE_THREE_VIEW=1 enables the 3D toggle
+pnpm dev                                       # the bench at :5173 and the public decoder at :5174 (builds the UI package first); VITE_THREE_VIEW=1 enables the 3D toggle
 #   /review/<familyId> under pnpm dev is the validation tool: accept rows → validated provenance written back to data/families
 pnpm review:apply <familyId> <decisions.json>  # the same review, headless
 pnpm storybook                                 # the component catalog at http://localhost:6006
@@ -85,5 +85,10 @@ and a BOM line depends on it, while leaving the control position open because no
   validated transcription: the grammar converged to a **zero-blocking diff**; the BOM to 2–3 vision misreads per run
   on a fixed pool of hard cells, every finding adjudicated in the validated data's favor. The full run log, the
   answer-key-leak lesson, and the residual-risk design are in `docs/pipeline-acceptance.md`.
-- **Next.** Rexroth A10VSO/31 through the pipeline as its first new family, once RE 92711 / RE-A 92711 is in hand
-  (parts stay `placeholder`); the Stage 3 decoder page, which only needs `parse`.
+- **Stage 3's decoder page built.** `apps/decoder` is the public demand instrument: entry field + decode strip +
+  spec, grammars only (no BOMs, no fixtures), family chips seeded with datasheet examples, opt-in capture and
+  concierge links behind `VITE_CAPTURE_URL` / `VITE_CONCIERGE_EMAIL` (family and code only, no PII).
+  `.github/workflows/deploy-decoder.yml` deploys it to GitHub Pages on every push to `main` — the live URL exists
+  once this branch merges.
+- **Next.** Merge → live decoder URL (Sprint 3.2: share it where techs are); Rexroth A10VSO/31 through the pipeline
+  as its first new family, once RE 92711 / RE-A 92711 is in hand (parts stay `placeholder`).

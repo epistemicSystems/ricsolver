@@ -1,0 +1,39 @@
+# The public decoder page (execution plan Sprint 3.1) — static deploy to GitHub Pages.
+# Runs on every push to main and by hand. Enables Pages on first run if the repo allows it;
+# the page serves at https://<owner>.github.io/<repo>/. Rebind to Cloudflare/Vercel later
+# without touching the app: it is a plain static build with DECODER_BASE.
+name: deploy-decoder
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @resolver/ui build
+      - run: DECODER_BASE=/${{ github.event.repository.name }}/ pnpm --filter @resolver/decoder build
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/decoder/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

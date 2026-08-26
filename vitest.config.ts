@@ -28,7 +28,7 @@ export default defineConfig({
         test: {
           name: "ui",
           environment: "jsdom",
-          include: ["packages/ui/src/**/*.test.tsx", "apps/web/src/**/*.test.tsx"],
+          include: ["packages/ui/src/**/*.test.tsx", "apps/web/src/**/*.test.tsx", "apps/decoder/src/**/*.test.tsx"],
           setupFiles: ["./vitest.setup.ts"],
         },
       },

@@ -36,6 +36,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 | `packages/ui` | Design system `@resolver/ui`; synced to claude.ai/design. See `packages/ui/CLAUDE.md` |
 | `packages/pipeline` | Curation pipeline: document → draft family data with provenance. Deterministic transcription generators, model-assisted `extract-grammar` / `extract-bom` (Anthropic SDK or `claude -p` transport, validated-retry loop, JSONL audit logs), `diff` acceptance tool, review write side |
 | `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
+| `apps/decoder` | The public decoder page (Sprint 3.1): entry + decode strip, grammars only, static Pages deploy. See `apps/decoder/CLAUDE.md` |
 | `data/families/<id>/` | One directory per (family, revision). See `data/families/CLAUDE.md` before authoring |
 | `tests/` | Engine tests: goldens (from `grammar.examples`), round-trip, constraints, narrowing, safety, facts |
 | `docs/` | Product and engineering docs, source audit, `diagrams.md`, `design/` (Claude Design handoff specs) |

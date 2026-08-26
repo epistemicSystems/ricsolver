@@ -5,14 +5,20 @@
   "type": "module",
   "description": "Curation pipeline: documents in, draft family data with provenance out. Today: deterministic transcription generators and the review write side; model-assisted extraction follows (TDD §7.2).",
   "exports": {
-    "./review-apply": "./src/review-apply.ts"
+    "./*": "./src/*.ts"
   },
   "scripts": {
     "charlynn-2000": "tsx src/charlynn-2000.ts",
-    "review-apply": "tsx src/review-apply.ts"
+    "review-apply": "tsx src/review-apply.ts",
+    "extract-grammar": "tsx src/extract-grammar.ts",
+    "extract-bom": "tsx src/extract-bom.ts",
+    "diff": "tsx src/diff.ts"
   },
   "dependencies": {
-    "@resolver/schemas": "workspace:*"
+    "@anthropic-ai/sdk": "^0.120.0",
+    "@resolver/core": "workspace:^",
+    "@resolver/schemas": "workspace:*",
+    "zod": "^3.24.0"
   },
   "devDependencies": {
     "tsx": "^4.19.0",

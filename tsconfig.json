@@ -15,8 +15,8 @@
       "@resolver/schemas/review": [
         "./packages/schemas/src/review.ts"
       ],
-      "@resolver/pipeline/review-apply": [
-        "./packages/pipeline/src/review-apply.ts"
+      "@resolver/pipeline/*": [
+        "./packages/pipeline/src/*"
       ],
       "@resolver/core": [
         "./packages/core/src/index.ts"

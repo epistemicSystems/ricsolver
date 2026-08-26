@@ -6,6 +6,7 @@ import path from "node:path";
 const alias = [
   { find: /^@resolver\/schemas$/, replacement: path.resolve(__dirname, "packages/schemas/src/index.ts") },
   { find: /^@resolver\/schemas\/review$/, replacement: path.resolve(__dirname, "packages/schemas/src/review.ts") },
+  { find: /^@resolver\/pipeline\/(.*)$/, replacement: path.resolve(__dirname, "packages/pipeline/src") + "/$1.ts" },
   { find: /^@resolver\/core\/browser$/, replacement: path.resolve(__dirname, "packages/core/src/browser.ts") },
   { find: /^@resolver\/core$/, replacement: path.resolve(__dirname, "packages/core/src/index.ts") },
   { find: /^@resolver\/ui$/, replacement: path.resolve(__dirname, "packages/ui/src/index.ts") },

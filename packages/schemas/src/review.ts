@@ -299,7 +299,7 @@ function stripValidation(x: unknown): unknown {
 }
 
 /** JSON with recursively sorted keys, so key order never defeats a content match. */
-function stableStringify(x: unknown): string {
+export function stableStringify(x: unknown): string {
   if (Array.isArray(x)) return `[${x.map(stableStringify).join(",")}]`;
   if (!isRaw(x)) return JSON.stringify(x);
   const keys = Object.keys(x).sort();

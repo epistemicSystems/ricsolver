@@ -11,6 +11,9 @@
     "dev": "pnpm --filter @resolver/ui build && pnpm -r --parallel dev",
     "storybook": "pnpm --filter @resolver/ui storybook",
     "pipeline:charlynn-2000": "tsx packages/pipeline/src/charlynn-2000.ts",
+    "pipeline:extract-grammar": "tsx packages/pipeline/src/extract-grammar.ts",
+    "pipeline:extract-bom": "tsx packages/pipeline/src/extract-bom.ts",
+    "pipeline:diff": "tsx packages/pipeline/src/diff.ts",
     "review:apply": "tsx packages/pipeline/src/review-apply.ts"
   },
   "devDependencies": {

@@ -18,6 +18,9 @@ pnpm typecheck                     # root tsc + packages/ui + apps/web
 pnpm build                         # packages/ui/dist then apps/web/dist
 pnpm decode <familyId> "<code>"    # bench CLI: decode strip, diagnostics, candidate count
 pnpm pipeline:charlynn-2000        # regenerate data/families/danfoss-charlynn-2000-* (keeps validated provenance on unchanged rows)
+pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages][|role] …   # model draft → drafts/grammar.draft.json; --transport api (SDK, needs key) | cli (claude -p)
+pnpm pipeline:extract-bom <familyId> --doc …    # parts tables → drafts/bom.draft.json + kits.draft.json, predicates over the committed grammar
+pnpm pipeline:diff <familyId>      # acceptance: drafts vs committed — blocking (values/attrs/qty/exprs) fails, prose (wording) reports
 pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev
 pnpm dev                           # the bench at :5173 (builds @resolver/ui first)
 pnpm storybook                     # component catalog at :6006
@@ -31,7 +34,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 | `packages/schemas` | Zod schemas — the single definition of every concept — plus `checkBundle` / `checkDiagram` cross-file checks |
 | `packages/core` | Pure resolver: `parse`, `print`, `narrow`, `select`, `resolve`, facts. `browser.ts` is the barrel without Node loaders |
 | `packages/ui` | Design system `@resolver/ui`; synced to claude.ai/design. See `packages/ui/CLAUDE.md` |
-| `packages/pipeline` | Curation pipeline: document → draft family data with provenance. Today one deterministic generator per transcribed family |
+| `packages/pipeline` | Curation pipeline: document → draft family data with provenance. Deterministic transcription generators, model-assisted `extract-grammar` / `extract-bom` (Anthropic SDK or `claude -p` transport, validated-retry loop, JSONL audit logs), `diff` acceptance tool, review write side |
 | `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
 | `data/families/<id>/` | One directory per (family, revision). See `data/families/CLAUDE.md` before authoring |
 | `tests/` | Engine tests: goldens (from `grammar.examples`), round-trip, constraints, narrowing, safety, facts |

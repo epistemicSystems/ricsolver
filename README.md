@@ -38,6 +38,8 @@ pnpm validate                                  # every family validates, with fa
 pnpm test                                      # core tests + UI component tests + bench state tests
 pnpm decode fixture-tiny "FX 20 C1/10L-VM"     # full resolution
 pnpm decode fixture-tiny "FX 45 ?/10-N"        # partial: holes, legal tokens, next question
+pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages] …   # model-assisted draft under drafts/
+pnpm pipeline:diff <familyId>                  # acceptance: model draft vs committed transcription
 pnpm dev                                       # the bench at http://localhost:5173 (builds the UI package first); VITE_THREE_VIEW=1 enables the 3D toggle
 #   /review/<familyId> under pnpm dev is the validation tool: accept rows → validated provenance written back to data/families
 pnpm review:apply <familyId> <decisions.json>  # the same review, headless

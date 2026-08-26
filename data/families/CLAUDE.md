@@ -25,6 +25,11 @@ tiny and never make it resemble a real part number.
 `packages/pipeline/src/charlynn-2000.ts`; edit the generator, not the JSON, and re-run it. Each directory's
 `sources/README.md` lists the documents, pages, and the misprints that were recorded rather than corrected.
 
+Model-assisted drafts come from `pnpm pipeline:extract-grammar` / `pipeline:extract-bom` (source PDFs in
+`sources/`, output under `drafts/`, request/response logs beside them). `pnpm pipeline:diff <familyId>`
+compares drafts against the committed files; a `sources/extraction-hints.md` may carry the family's naming
+conventions (position ids, attr spellings) — never values.
+
 ## Provenance rules
 
 - Every token, constraint, BOM line, kit, procedure, and discriminator carries `provenance` — `sourceId` + `locator` ("p. 12, table 3"), `extractedBy`, `status`.

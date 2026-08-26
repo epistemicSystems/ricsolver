@@ -136,6 +136,7 @@ BOM-specific rules:
 - kits[].includes lists item numbers only when the document enumerates the kit's contents; otherwise use [].
 - Include every item row of this family's column — a missing line is a part a technician cannot order.
 - Verification pass before you answer: re-read every parts-table row in the PDF and confirm (a) the row exists for this revision, (b) exactly which per-variant columns are filled — count column boundaries from the header, do not eyeball alignment, and (c) the part number's spelling character-by-character in THIS revision's column — adjacent revision columns may differ by a single digit.
+- The quantity columns, not the part-number columns, decide the predicate: a row that prints the same part number for every revision can still be variant-limited. A blank trailing quantity cell is deliberately empty — never assume a row applies to a variant whose cell you did not positively see filled.
 
 ${SHARED_RULES}${input.hints ? `\n\nAuthoring conventions for this family (naming only — every value still comes from the documents):\n${input.hints}` : ""}`;
   return { instructions, documents: input.documents };

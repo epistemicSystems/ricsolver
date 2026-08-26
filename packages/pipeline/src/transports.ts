@@ -81,6 +81,8 @@ export function claudeCliTransport(opts: ClaudeCliOptions = {}): ModelTransport 
         ...task.documents.map(
           (d) => `- ${d.sourceId}: ${docPath(d.path)} — ${d.role}${d.pages ? `; read pages ${d.pages}` : ""}`,
         ),
+        "",
+        "Deliverable: your final reply text IS the pipeline's input. Output the complete JSON document as the text of your reply — however long it is. Do not write it to a file and do not reply with a summary; anything other than the JSON itself is discarded.",
       ];
       for (const a of attempts) {
         sections.push("", "--- Your previous attempt produced:", a.response, "", repairMessage(a.errors));

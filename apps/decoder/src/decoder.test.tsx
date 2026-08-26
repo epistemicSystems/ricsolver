@@ -2,15 +2,19 @@ import { describe, expect, it } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { Decoder } from "./Decoder";
-import { families } from "./data/families";
+import { bundledFamilyDirs, families } from "./data/families";
 
 const CODE_FIELD = "Model code — type or paste from the nameplate";
 
 describe("public decoder (Sprint 3.1)", () => {
   it("bundles only real families — synthetic fixtures never ship on the public page", () => {
     expect(families.length).toBeGreaterThan(0);
+    // The glob itself excludes fixtures, so their data is absent from the bundle — not merely hidden from the chips.
+    expect(bundledFamilyDirs.length).toBeGreaterThan(0);
+    expect(bundledFamilyDirs.some((d) => d.startsWith("fixture-"))).toBe(false);
     expect(families.some((f) => f.family.familyId.startsWith("fixture-"))).toBe(false);
     expect(families.map((f) => f.family.familyId)).toContain("danfoss-charlynn-2000-005");
+    expect(families.map((f) => f.family.familyId)).toContain("rexroth-a10vso-31");
   });
 
   it("a tapped family chip loads that family's own datasheet example and decodes it", async () => {

@@ -8,7 +8,8 @@ fills itself in). It shares nothing with the bench beyond `@resolver/ui` and the
 
 - Bundles `family.json` + `grammar.json` only (`src/data/families.ts`): no BOMs, kits,
   diagrams, sessions, or review surface ever ship here. Synthetic `fixture-*` families are
-  excluded — engine fixtures are not public content.
+  excluded **in the glob** — engine fixtures are not public content, and a runtime filter would
+  still ship their data; `decoder.test.tsx` checks the glob's keys.
 - Same styling contract as apps/web: no Tailwind of its own, only the `@resolver/ui`
   allow-list classes exist (`allowlist.test.tsx` enforces it).
 - No backend and no writes. The two outbound affordances are build-time-configured and

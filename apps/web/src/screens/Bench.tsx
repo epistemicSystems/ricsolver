@@ -14,7 +14,7 @@ import { benchState, exportFileName, toBomRows, toSessionRows, type BenchState, 
 import { usePwaStore } from "../store/pwa";
 import { useSessionStore, type Session } from "../store/session";
 import { DiagramPane } from "./bench/DiagramPane";
-import { EntryLeft, EntryRight, OCR_STUB_CONFIDENCE } from "./bench/EntryPanes";
+import { EntryLeft, EntryRight } from "./bench/EntryPanes";
 import { ResolvedRight } from "./bench/ResolvedRight";
 import { ResolvingRight } from "./bench/ResolvingRight";
 
@@ -93,7 +93,8 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
   };
 
   const submitCode = (code: string) => add(codeEvidence(newId(), code));
-  const useOcr = (text: string) => add({ ...codeEvidence(newId(), text, "ocr"), confidence: OCR_STUB_CONFIDENCE });
+  /** A confirmed nameplate read: the photo is how it arrived, the confidence is what to distrust. */
+  const useOcr = (text: string, confidence: number) => add({ ...codeEvidence(newId(), text, "ocr"), confidence });
   const pickFamily = (f: BenchFamily) => {
     if (!f.familyId) {
       setNote(`Only ${families.map((x) => x.bundle.family.displayName).join(", ")} is loaded on this bench — other families sync from the library.`);

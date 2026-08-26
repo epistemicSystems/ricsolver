@@ -1,0 +1,23 @@
+{
+  "name": "@resolver/proxy",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "The runtime model proxy (TDD §7.1, §9): one rate-limited serverless function so no API key ships to the browser. Nameplate photo in, validated transcription out; the resolver never calls it.",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "ocr:eval": "tsx src/eval.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.120.0",
+    "@resolver/core": "workspace:^",
+    "@resolver/schemas": "workspace:*",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

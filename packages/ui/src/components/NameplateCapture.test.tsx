@@ -33,4 +33,27 @@ describe("NameplateCapture", () => {
     render(<NameplateCapture phase="confirm" text="" />);
     expect(screen.getByRole("button", { name: "Use this code" })).toBeDisabled();
   });
+
+  it("says the photo is with the model while it reads, and can be cancelled", async () => {
+    const user = userEvent.setup();
+    const onRetake = vi.fn();
+    render(<NameplateCapture phase="reading" onRetake={onRetake} />);
+    expect(screen.getByRole("status")).toHaveTextContent("Reading the nameplate");
+    expect(screen.queryByRole("textbox")).not.toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Cancel" }));
+    expect(onRetake).toHaveBeenCalledTimes(1);
+  });
+
+  it("a failed read leaves the shutter usable and points at the keyboard", () => {
+    render(<NameplateCapture phase="idle" error="The nameplate could not be read." />);
+    expect(screen.getByRole("status")).toHaveTextContent("The nameplate could not be read. Type the code instead");
+    expect(screen.getByRole("button", { name: "Photograph the nameplate" })).toBeEnabled();
+  });
+
+  it("shows the plate's other lines without letting them into the code", () => {
+    render(<NameplateCapture phase="confirm" text="FX 45 C1/10-N" otherLines={["S/N 4471-2", "2019-04"]} />);
+    expect(screen.getByText("Also on the plate — not part of the code:")).toBeInTheDocument();
+    expect(screen.getByText("S/N 4471-2")).toBeInTheDocument();
+    expect(screen.getByRole("textbox", { name: /confirm or correct/ })).toHaveValue("FX 45 C1/10-N");
+  });
 });

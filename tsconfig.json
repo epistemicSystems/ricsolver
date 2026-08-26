@@ -8,6 +8,9 @@
     "exactOptionalPropertyTypes": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
+    // packages/proxy imports with .ts suffixes: the dev-server mount loads it through plain
+    // Node (type stripping), which resolves no other extension. See packages/proxy/CLAUDE.md.
+    "allowImportingTsExtensions": true,
     "paths": {
       "@resolver/schemas": [
         "./packages/schemas/src/index.ts"
@@ -15,8 +18,14 @@
       "@resolver/schemas/review": [
         "./packages/schemas/src/review.ts"
       ],
+      "@resolver/schemas/ocr": [
+        "./packages/schemas/src/ocr.ts"
+      ],
       "@resolver/pipeline/*": [
         "./packages/pipeline/src/*"
+      ],
+      "@resolver/proxy/*": [
+        "./packages/proxy/src/*"
       ],
       "@resolver/core": [
         "./packages/core/src/index.ts"
@@ -33,6 +42,7 @@
     "packages/core/**/*.ts",
     "packages/schemas/**/*.ts",
     "packages/pipeline/**/*.ts",
+    "packages/proxy/**/*.ts",
     "tests/**/*.ts"
   ]
 }

@@ -1,0 +1,30 @@
+# Deployment of the runtime model proxy (TDD §9, execution plan Sprint 6.1).
+#
+#   pnpm dlx wrangler@latest secret put ANTHROPIC_API_KEY   # never a var, never in the tree
+#   pnpm dlx wrangler@latest deploy --config packages/proxy/wrangler.toml
+#
+# Then build the bench with VITE_OCR_URL=https://<worker>/ocr, and set OCR_ALLOWED_ORIGINS
+# to the bench's exact origin — an unlisted Origin is refused before the model is reached.
+# `pnpm dev` needs none of this: apps/web mounts the same handler at /__ocr.
+
+name = "resolver-ocr"
+main = "src/worker.ts"
+compatibility_date = "2026-08-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# claude-opus-5 is the default in code; set it here to pin or to try another model, and
+# record whichever ran with the accuracy table (docs/ocr-accuracy.md).
+# OCR_MODEL = "claude-opus-5"
+
+# Exact origins, comma-separated. Unset means same-origin only, which no deployed bench is.
+# OCR_ALLOWED_ORIGINS = "https://bench.example"
+
+# Limits. Defaults (6 burst / 6 per minute per bench, 30 / 30 for the function, 5 MB an
+# image) live in handler.ts; the global bucket is the spend ceiling, because the proxy has
+# no authentication in v1 and a vision call costs money.
+# OCR_RATE_BURST = "6"
+# OCR_RATE_PER_MINUTE = "6"
+# OCR_GLOBAL_BURST = "30"
+# OCR_GLOBAL_PER_MINUTE = "30"
+# OCR_MAX_IMAGE_BYTES = "5242880"

@@ -1,40 +1,126 @@
 import * as React from "react";
 import { Button, CodeInput, DecodeStrip, FamilyChip, NameplateCapture, SectionHeading, SessionLog, type NameplateCapturePhase, type SessionRow } from "@resolver/ui";
+import type { OcrRead } from "@resolver/schemas/ocr";
 import type { LoadedFamily } from "../../data/families";
 import type { BenchFamily } from "../../data/library";
+import { OcrError, ocrConfigured, prepareImage, readNameplate, subscribeOnline } from "../../lib/ocr";
 import { familyForCode } from "../../lib/route";
 import { countLabel, liveDecode, sessionCountLabel, toSegments } from "../../lib/view";
-
-/**
- * Real OCR is a later sprint (execution plan 6.1). Until then the confirm phase opens on a stub read
- * so the confirmation contract — every character checked before it becomes evidence — is exercised.
- */
-export const OCR_STUB_READ = "FX 45 ?/10-N";
-export const OCR_STUB_CONFIDENCE = 0.82;
 
 export interface EntryLeftProps {
   families: BenchFamily[];
   /** Shown under the family grid, e.g. when an unloaded family was picked. */
   note: string | null;
-  onUseCode: (text: string) => void;
+  /** The confirmed read; `confidence` is the model's, or 1 where the technician corrected it. */
+  onUseCode: (text: string, confidence: number) => void;
   onPickFamily: (family: BenchFamily) => void;
+}
+
+/**
+ * Nameplate capture (execution plan Sprint 6.1). The photograph is taken by the platform's
+ * own camera — `capture="environment"` on a file input, which is a native camera on an iPad
+ * and a file picker on a laptop — then read by the proxy, then confirmed character by
+ * character. The card renders only when a proxy is configured *and* the bench is online;
+ * every other path into a session (typing, a family chip, a discriminator) is untouched, so
+ * an airplane-mode bench simply has one fewer card.
+ */
+/** The captured frame, when the browser can give us one. A missing preview is never a failure. */
+const previewUrl = (file: File): string | null => {
+  try {
+    return typeof URL.createObjectURL === "function" ? URL.createObjectURL(file) : null;
+  } catch {
+    return null;
+  }
+};
+
+function NameplateReader({ onUseCode }: { onUseCode: EntryLeftProps["onUseCode"] }) {
+  const [phase, setPhase] = React.useState<NameplateCapturePhase>("idle");
+  const [read, setRead] = React.useState<OcrRead | null>(null);
+  const [text, setText] = React.useState("");
+  const [error, setError] = React.useState<string | null>(null);
+  const [preview, setPreview] = React.useState<string | null>(null);
+  const fileRef = React.useRef<HTMLInputElement>(null);
+  const abortRef = React.useRef<AbortController | null>(null);
+
+  const reset = React.useCallback(() => {
+    abortRef.current?.abort();
+    abortRef.current = null;
+    setPreview((url) => {
+      if (url && typeof URL.revokeObjectURL === "function") URL.revokeObjectURL(url);
+      return null;
+    });
+    setRead(null);
+    setText("");
+    setPhase("idle");
+  }, []);
+  React.useEffect(() => () => abortRef.current?.abort(), []);
+
+  const onFile = async (file: File | undefined) => {
+    if (!file) return;
+    const controller = new AbortController();
+    abortRef.current = controller;
+    setError(null);
+    setPreview(previewUrl(file));
+    setPhase("reading");
+    try {
+      const result = await readNameplate(await prepareImage(file), controller.signal);
+      if (controller.signal.aborted) return;
+      setRead(result);
+      setText(result.text);
+      setPhase("confirm");
+    } catch (e) {
+      if (e instanceof DOMException && e.name === "AbortError") return;
+      setError(e instanceof OcrError ? e.message : "The nameplate could not be read.");
+      reset();
+    }
+  };
+
+  return (
+    <>
+      <input
+        ref={fileRef}
+        type="file"
+        accept="image/*"
+        capture="environment"
+        className="hidden"
+        aria-label="Nameplate photograph"
+        onChange={(e) => {
+          const file = e.target.files?.[0];
+          e.target.value = "";
+          void onFile(file);
+        }}
+      />
+      <NameplateCapture
+        phase={phase}
+        text={text}
+        confidence={read?.confidence ?? null}
+        otherLines={read?.otherLines ?? []}
+        error={error}
+        viewfinder={preview ? <img src={preview} alt="The photographed nameplate" className="w-full" /> : undefined}
+        onCapture={() => fileRef.current?.click()}
+        onRetake={reset}
+        onTextChange={setText}
+        onUse={(confirmed) => {
+          // A corrected read is the technician's own reading of the plate, so it carries
+          // their certainty, not the model's.
+          onUseCode(confirmed, read && confirmed === read.text.trim() ? read.confidence : 1);
+          reset();
+        }}
+      />
+    </>
+  );
 }
 
 /** Entry, left pane: photograph the nameplate, or start from the family when there is no readable code. */
 export function EntryLeft({ families, note, onUseCode, onPickFamily }: EntryLeftProps) {
-  const [phase, setPhase] = React.useState<NameplateCapturePhase>("idle");
-  const [text, setText] = React.useState(OCR_STUB_READ);
+  const online = React.useSyncExternalStore(
+    subscribeOnline,
+    () => navigator.onLine,
+    () => true,
+  );
   return (
     <>
-      <NameplateCapture
-        phase={phase}
-        text={text}
-        confidence={OCR_STUB_CONFIDENCE}
-        onCapture={() => setPhase("confirm")}
-        onRetake={() => setPhase("idle")}
-        onTextChange={setText}
-        onUse={onUseCode}
-      />
+      {ocrConfigured() && online && <NameplateReader onUseCode={onUseCode} />}
       <section className="space-y-3 rounded-lg border border-border bg-card p-4">
         <SectionHeading>No readable code — start from the family</SectionHeading>
         <div className="grid grid-cols-2 gap-2">

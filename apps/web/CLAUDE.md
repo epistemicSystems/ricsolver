@@ -16,16 +16,31 @@ evidence walks the bench backwards through the same frame. Spec: `docs/design/be
 | `src/lib/csv.ts` | The session-timing export (TDD §6 Timing): `timingCsv(sessions, bundleFor)` — one row per session, oldest first, `secondsToResolve` = `startedAt` → first repair-resolved. The north-star number comes from this file and nowhere else |
 | `src/pwa.ts` + `src/store/pwa.ts` | Service-worker registration (`registerBench()`, called once in `main.tsx`) and the offline status the entry pane shows: `cached`, `updateReady`. `registerType: "prompt"` — an update never reloads a live session |
 | `src/lib/features.ts` | Flags — `VITE_THREE_VIEW=1` shows the 3D toggle |
+| `src/lib/ocr.ts` | Nameplate OCR (plan Sprint 6.1): `VITE_OCR_URL` is the model proxy's endpoint and the feature's only switch. Unset, or offline, and `EntryLeft` renders no camera card at all. The photo is downscaled and POSTed; the reply is validated as an `OcrRead` before it is shown, and becomes `Evidence{source:"ocr"}` only when the technician presses "Use this code" |
 | `src/screens/Review.tsx` | `/review` + `/review/<family>` — Sprint 2.3 validation tool over `@resolver/schemas/review` rows; POSTs to the dev server's `/__review` endpoint (`vite.config.ts`), which writes `data/families` through `@resolver/pipeline`. Dev-only: a static build browses provenance read-only |
 
 ## Rules
 
+- Nothing in a resolution path may import `src/lib/ocr.ts`. A model read is an input to the evidence log like a
+  typed code; a corrected read carries the technician's certainty (confidence 1), an unedited one the model's.
 - All resolution state comes from `@resolver/core`: `resolve(bundle, evidence)` → packet → view-models. Never re-derive parsing, domains, or BOM logic in the app.
 - Retraction appends `{retracts: id}`; nothing is ever removed from `evidence`.
 - **Only allow-listed classes.** The app runs no Tailwind; `@resolver/ui/style.css` is the whole stylesheet. Write `className` as string literals from `packages/ui/README.md`'s table — `src/allowlist.test.tsx` fails on anything else, including computed classNames and `cn()`.
 - Layout glue is the UI package's components (`BenchShell`, `SectionHeading`, cards as `rounded-lg border border-border bg-card p-4`). Needing a class outside the list means the design system needs the component, not the app the class.
 - Tests live next to the screens (`bench.*.test.tsx`) and run from the repo root against `fixture-tiny`; keep one per shell state (`bench.log.test.tsx` covers the bench log, CSV, and offline status on the entry pane).
 - The bench log on the entry pane (`SessionLog` rows + "Export timing CSV") is the only place sessions are listed. It has no delete: the log is the metric's record, and test sessions are filtered in the spreadsheet, not erased on the bench.
+
+## The nameplate reader in dev
+
+`vite.config.ts` mounts `@resolver/proxy` at `/__ocr` (dev only, registered ahead of the SPA fallback and
+imported on first use). With no key it answers 503 and the card stays hidden — the bench never depends on it:
+
+```
+ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr pnpm dev
+```
+
+A deployed bench points `VITE_OCR_URL` at the worker's URL instead, and the worker's `OCR_ALLOWED_ORIGINS`
+must name the bench's origin. Deploy and limits: `packages/proxy/CLAUDE.md`.
 
 ## Offline (PWA)
 

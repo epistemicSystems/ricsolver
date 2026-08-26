@@ -115,6 +115,9 @@ importers:
       '@resolver/pipeline':
         specifier: workspace:*
         version: link:../../packages/pipeline
+      '@resolver/proxy':
+        specifier: workspace:*
+        version: link:../../packages/proxy
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.31
@@ -141,6 +144,28 @@ importers:
         version: link:../schemas
 
   packages/pipeline:
+    dependencies:
+      '@anthropic-ai/sdk':
+        specifier: ^0.120.0
+        version: 0.120.0(zod@3.25.76)
+      '@resolver/core':
+        specifier: workspace:^
+        version: link:../core
+      '@resolver/schemas':
+        specifier: workspace:*
+        version: link:../schemas
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+    devDependencies:
+      tsx:
+        specifier: ^4.19.0
+        version: 4.23.12
+      typescript:
+        specifier: ^5.7.0
+        version: 5.9.3
+
+  packages/proxy:
     dependencies:
       '@anthropic-ai/sdk':
         specifier: ^0.120.0

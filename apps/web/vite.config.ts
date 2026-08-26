@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 import path from "node:path";
 import type { ReviewDecision } from "@resolver/schemas/review";
+import type { NodeMiddleware } from "@resolver/proxy/node";
 
 /**
  * Dev-only write side of /review/<family> (TDD §7.2 step 4, plan Sprint 2.3): the review
@@ -49,6 +50,32 @@ function reviewWriter(): Plugin {
 }
 
 /**
+ * Dev-only mount of the runtime model proxy (TDD §7.1, plan Sprint 6.1), so the whole
+ * camera → read → confirm → evidence path can be walked before anything is deployed:
+ * set ANTHROPIC_API_KEY and VITE_OCR_URL=/__ocr. In production `VITE_OCR_URL` points at
+ * the deployed worker (`packages/proxy`) and nothing of it is bundled here. With no key
+ * the mount answers 503 and the bench simply never shows the camera card.
+ */
+function ocrProxy(): Plugin {
+  return {
+    name: "resolver:ocr-proxy",
+    apply: "serve",
+    configureServer(server: ViteDevServer) {
+      // Registered synchronously so it sits ahead of Vite's SPA fallback; the proxy itself
+      // is imported on the first request, so a dev server that never photographs anything
+      // never loads it.
+      let mounted: NodeMiddleware | null = null;
+      server.middlewares.use("/__ocr", (req, res, next) => {
+        void (async () => {
+          mounted ??= (await import("@resolver/proxy/node")).ocrMiddleware();
+          mounted(req, res, next);
+        })();
+      });
+    },
+  };
+}
+
+/**
  * The bench is a PWA (TDD §6, plan Sprint 4.4): the shell and the bundled family data are
  * precached, so resolution, viewing, and export never touch the network. `prompt`, not
  * `autoUpdate`: a new build waits for "Reload for the update" instead of reloading a session out
@@ -76,12 +103,12 @@ const pwa = VitePWA({
     // The family data rides inside the main chunk (import.meta.glob, eager); leave room for it and for three.js.
     maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
     cleanupOutdatedCaches: true,
-    // The dev-only review endpoint is never a page.
-    navigateFallbackDenylist: [/^\/__review/],
+    // The dev-only review and OCR endpoints are never pages.
+    navigateFallbackDenylist: [/^\/__review/, /^\/__ocr/],
   },
 });
 
 export default defineConfig({
-  plugins: [react(), reviewWriter(), pwa],
+  plugins: [react(), reviewWriter(), ocrProxy(), pwa],
   resolve: { dedupe: ["react", "react-dom"] },
 });

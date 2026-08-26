@@ -1,0 +1,239 @@
+/**
+ * The read-correct rate (execution plan Sprint 6.1: "ten real nameplate photos; record the
+ * read-correctly rate honestly").
+ *
+ * Honestly means two numbers, not one, because the product's claim is "never wrong,
+ * sometimes not done" and a string-equality score cannot tell those apart:
+ *
+ *   - **exact** — the read parses to the same AST as the golden code. Nothing to correct.
+ *   - **holes** — every position the read determined is right, and the rest are holes. The
+ *     packet is not resolved, the resolver asks, and the technician answers. Not a failure.
+ *   - **wrong** — some position is determined and *different*. This is the number that must
+ *     stay at zero: a wrong character that still parses is a silently wrong packet, and it
+ *     is the only outcome that can put the wrong part in a technician's hand.
+ *
+ * Scoring runs through the real grammar, so "correct" means what the resolver means by it,
+ * not what a diff means. Without a `familyId` the comparison falls back to normalized text.
+ *
+ * Usage:
+ *   pnpm ocr:eval <dir> [--model <id>] [--out docs/ocr-accuracy.md] [--max-attempts N]
+ *
+ * `<dir>/expected.json`: { "photos": [{ "file": "01.jpg", "familyId": "…", "code": "…", "note": "…" }] }
+ * Photographs are the curator's own and are never committed (data/families/CLAUDE.md rules
+ * for sources apply); only the scored table is.
+ */
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
+import { basename, extname, join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { z } from "zod";
+import type { FamilyBundle } from "@resolver/schemas";
+import { OcrMediaType } from "@resolver/schemas/ocr";
+import { isDetermined, loadFamily, parse } from "@resolver/core";
+import { anthropicOcr, readNameplate, type OcrImage } from "./ocr.ts";
+
+export const EvalPhoto = z.object({
+  /** File name inside the directory. */
+  file: z.string().min(1),
+  /** The code as a human read it off the plate — the golden. */
+  code: z.string().min(1),
+  /** Scores through this family's grammar when set; plain text comparison when not. */
+  familyId: z.string().optional(),
+  /** Conditions worth knowing when the number is read later: glare, paint, angle, wear. */
+  note: z.string().optional(),
+});
+export const EvalSet = z.object({ photos: z.array(EvalPhoto).min(1) });
+export type EvalPhoto = z.infer<typeof EvalPhoto>;
+
+export type Verdict = "exact" | "holes" | "wrong";
+
+export interface Score {
+  verdict: Verdict;
+  /** Positions the read settled that disagree with the golden — must be empty. */
+  wrongPositions: string[];
+  /** Positions the golden settles and the read left open. */
+  holePositions: string[];
+}
+
+const genericNormalize = (s: string): string =>
+  s
+    .trim()
+    .replace(/[‐-―−]/g, "-")
+    .toUpperCase()
+    .replace(/\s+/g, " ");
+
+/**
+ * Score one read. Through the grammar when a bundle is given — position by position, which
+ * is the only comparison that distinguishes "left a hole" from "read it wrong" — and
+ * character by character otherwise, where a `?` in the read stands for a hole.
+ */
+export function scoreRead(read: string, expected: string, bundle: FamilyBundle | null): Score {
+  if (bundle) {
+    const grammar = bundle.grammar;
+    const got = parse(grammar, read).ast;
+    const want = parse(grammar, expected).ast;
+    const wrongPositions: string[] = [];
+    const holePositions: string[] = [];
+    for (const p of grammar.positions) {
+      const g = got[p.id];
+      const w = want[p.id];
+      if (!isDetermined(w)) continue; // the golden itself does not settle it; nothing to score
+      if (!isDetermined(g)) holePositions.push(p.id);
+      else if (g.token.value !== w.token.value) wrongPositions.push(p.id);
+    }
+    return { verdict: wrongPositions.length > 0 ? "wrong" : holePositions.length > 0 ? "holes" : "exact", wrongPositions, holePositions };
+  }
+
+  const got = genericNormalize(read);
+  const want = genericNormalize(expected);
+  if (got === want) return { verdict: "exact", wrongPositions: [], holePositions: [] };
+  if (got.length !== want.length) return { verdict: "wrong", wrongPositions: ["(length)"], holePositions: [] };
+  const wrongPositions: string[] = [];
+  const holePositions: string[] = [];
+  for (let i = 0; i < want.length; i++) {
+    if (got[i] === want[i]) continue;
+    if (got[i] === "?") holePositions.push(`char ${i + 1}`);
+    else wrongPositions.push(`char ${i + 1}`);
+  }
+  return { verdict: wrongPositions.length > 0 ? "wrong" : "holes", wrongPositions, holePositions };
+}
+
+export interface ScoredRead extends Score {
+  file: string;
+  expected: string;
+  read: string;
+  confidence: number;
+  otherLines: string[];
+  note: string | undefined;
+  familyId: string | undefined;
+  attempts: number;
+}
+
+export interface Summary {
+  total: number;
+  exact: number;
+  holes: number;
+  wrong: number;
+  /** Reads that put nothing wrong in the packet: exact + holes. */
+  safe: number;
+}
+
+export const summarize = (rows: ScoredRead[]): Summary => ({
+  total: rows.length,
+  exact: rows.filter((r) => r.verdict === "exact").length,
+  holes: rows.filter((r) => r.verdict === "holes").length,
+  wrong: rows.filter((r) => r.verdict === "wrong").length,
+  safe: rows.filter((r) => r.verdict !== "wrong").length,
+});
+
+const pct = (n: number, of: number): string => (of === 0 ? "—" : `${Math.round((n / of) * 100)}%`);
+
+/** The table that goes in `docs/ocr-accuracy.md`; the run stamps it with model and date. */
+export function markdownReport(rows: ScoredRead[], meta: { model: string; at: string; dir: string }): string {
+  const s = summarize(rows);
+  const lines = [
+    `Run ${meta.at} · model \`${meta.model}\` · ${meta.dir}`,
+    "",
+    `| Photo | Family | Golden | Read | Conf. | Verdict | Notes |`,
+    `|---|---|---|---|---|---|---|`,
+    ...rows.map((r) => {
+      const detail =
+        r.verdict === "wrong"
+          ? `**wrong at ${r.wrongPositions.join(", ")}**`
+          : r.verdict === "holes"
+            ? `holes at ${r.holePositions.join(", ")}`
+            : "";
+      return `| ${r.file} | ${r.familyId ?? "—"} | \`${r.expected}\` | \`${r.read}\` | ${r.confidence.toFixed(2)} | ${r.verdict} | ${[r.note, detail].filter(Boolean).join(" · ")} |`;
+    }),
+    "",
+    `**${s.total} photos — exact ${s.exact} (${pct(s.exact, s.total)}) · holes ${s.holes} (${pct(s.holes, s.total)}) · wrong ${s.wrong} (${pct(s.wrong, s.total)})**`,
+    "",
+    `Nothing wrong entered a packet in ${s.safe} of ${s.total} reads (${pct(s.safe, s.total)}). A "holes" read is a resolvable session: the technician answers what the photograph did not settle.`,
+  ];
+  return lines.join("\n");
+}
+
+const MEDIA_BY_EXT: Record<string, string> = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
+
+export function imageFromFile(path: string): OcrImage {
+  const mediaType = OcrMediaType.safeParse(MEDIA_BY_EXT[extname(path).toLowerCase()] ?? "");
+  if (!mediaType.success) throw new Error(`${basename(path)}: only .jpg, .png and .webp are readable`);
+  return { mediaType: mediaType.data, data: readFileSync(path).toString("base64") };
+}
+
+async function main(argv: string[]): Promise<number> {
+  const dir = argv[0];
+  if (!dir || dir.startsWith("--")) {
+    console.error("usage: pnpm ocr:eval <dir> [--model <id>] [--out <file.md>] [--max-attempts N]");
+    return 2;
+  }
+  let model: string | undefined;
+  let out: string | undefined;
+  let maxAttempts = 2;
+  for (let i = 1; i < argv.length; i++) {
+    const arg = argv[i]!;
+    const next = (): string => {
+      const v = argv[++i];
+      if (!v) throw new Error(`${arg} needs a value`);
+      return v;
+    };
+    if (arg === "--model") model = next();
+    else if (arg === "--out") out = next();
+    else if (arg === "--max-attempts") maxAttempts = Number(next());
+    else throw new Error(`unknown argument ${arg}`);
+  }
+
+  const apiKey = process.env["ANTHROPIC_API_KEY"];
+  if (!apiKey) throw new Error("ANTHROPIC_API_KEY is not set");
+  const root = resolve(dir);
+  const set = EvalSet.parse(JSON.parse(readFileSync(join(root, "expected.json"), "utf8")));
+  const transport = anthropicOcr(model ? { apiKey, model } : { apiKey });
+  const logPath = join(root, "ocr-eval.jsonl");
+  const families = join(process.cwd(), "data", "families");
+
+  const rows: ScoredRead[] = [];
+  for (const photo of set.photos) {
+    const path = join(root, photo.file);
+    if (!existsSync(path)) throw new Error(`${photo.file}: not found in ${root}`);
+    const bundle = photo.familyId && existsSync(join(families, photo.familyId)) ? loadFamily(join(families, photo.familyId)) : null;
+    if (photo.familyId && !bundle) console.warn(`  ! ${photo.file}: family ${photo.familyId} is not in data/families — scoring as text`);
+
+    const result = await readNameplate(transport, imageFromFile(path), maxAttempts);
+    const score = scoreRead(result.read.text, photo.code, bundle);
+    const row: ScoredRead = {
+      file: photo.file,
+      expected: photo.code,
+      read: result.read.text,
+      confidence: result.read.confidence,
+      otherLines: result.read.otherLines,
+      note: photo.note,
+      familyId: photo.familyId,
+      attempts: result.attempts,
+      ...score,
+    };
+    rows.push(row);
+    appendFileSync(logPath, JSON.stringify({ at: new Date().toISOString(), transport: transport.name, ...row }) + "\n");
+    const mark = row.verdict === "exact" ? "✓" : row.verdict === "holes" ? "~" : "✗";
+    console.log(`${mark} ${photo.file}  read "${row.read}"  golden "${row.expected}"  (${row.verdict})`);
+  }
+
+  const report = markdownReport(rows, { model: transport.name.replace(/^api:/, ""), at: new Date().toISOString().slice(0, 10), dir: root });
+  console.log(`\n${report.split("\n").slice(-3).join("\n")}`);
+  if (out) {
+    writeFileSync(resolve(out), report + "\n");
+    console.log(`\nwrote ${out}`);
+  } else {
+    console.log(`\n(pass --out docs/ocr-accuracy.md to write the table)`);
+  }
+  return summarize(rows).wrong === 0 ? 0 : 1;
+}
+
+const argv1 = process.argv[1];
+if (argv1 && import.meta.url === pathToFileURL(argv1).href) {
+  main(process.argv.slice(2)).then(
+    (code) => process.exit(code),
+    (e: unknown) => {
+      console.error(e instanceof Error ? e.message : e);
+      process.exit(2);
+    },
+  );
+}

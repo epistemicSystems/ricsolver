@@ -64,7 +64,7 @@ describe("bench: resolved state (fixture-tiny)", () => {
     await startResolved(user);
     const { id } = onlySession();
     await user.click(screen.getByRole("button", { name: "New session" }));
-    expect(await screen.findByRole("button", { name: "Photograph the nameplate" })).toBeInTheDocument();
+    expect(await screen.findByLabelText("Model code — type or paste from the nameplate")).toBeInTheDocument();
     expect(pane("Entry")).not.toBeNull();
 
     cleanup();

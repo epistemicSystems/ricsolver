@@ -90,4 +90,5 @@ not are both informative, and neither was "fixed" by editing the data:
 | 01:39 | Run 3 valid on attempt 1; vs run 2: 16 blocking, 228 prose, no value/separator/availability disagreement; adjudicated (`docs/pipeline-acceptance.md`, third family); run 2 + C46/D46 attr promoted |
 | 04:42 | **Review pass confirmed by the owner:** 300 draft rows accepted through `pnpm review:apply` (reviewer `tlva.minato@gmail.com`); the three gated lines stay `placeholder` — `applyReview` refuses to validate a row with no real value. `pnpm validate`: 0 drafts, 12 placeholder facts |
 | 05:0x | Media-ID URL verified (byte-identical to the curated copy). Grammar checked against 13 on-domain catalogue codes: 11 clean → `grammar.examples`, 2 recorded as boundaries above. The grammar **document** row is back to `draft` (a structural edit drops it) and awaits one accept |
-| — | **Open:** the grammar row's re-accept; a bench nameplate as a golden; one real valve resolved on the bench (plan 5.1 exit) |
+| 06:0x | Grammar document row re-accepted by the owner after the goldens were added: the family is 300 validated / 3 placeholder / 0 draft again |
+| — | **Open:** a bench nameplate as a golden; one real valve resolved on the bench (plan 5.1 exit) |

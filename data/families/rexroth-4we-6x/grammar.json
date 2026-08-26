@@ -5,7 +5,9 @@
     "sourceId": "RE23178-2019-01",
     "locator": "pp. 2–4 Ordering code (boxes 01–21); pp. 5–8 Ordering code: electrical connections and available voltages; p. 9 Symbols; p. 10 Function, section; p. 11 Technical data; examples[] from the Bosch Rexroth online product catalogue (RX-CATALOG-2026-08-26), each code quoted verbatim from its own product page, material numbers in the notes",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T10:37:25.060Z"
   },
   "normalize": {
     "uppercase": true,

@@ -12,6 +12,7 @@
  * hole" are the distinction the whole safety story rests on.
  */
 import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { loadFamily } from "@resolver/core";
 import { createOcrHandler, base64Bytes } from "@resolver/proxy/handler";
@@ -163,6 +164,27 @@ describe("ocr proxy: only an OcrRead can come back", () => {
     const transport = fakeTransport("nope", "still nope", "nope again");
     await expect(readNameplate(transport, IMAGE, 3)).rejects.toThrow(/did not return a valid read in 3 attempts/);
     expect(transport.calls).toHaveLength(3);
+  });
+});
+
+describe("the deployed chain stays isolate-safe", () => {
+  // The proxy runs in a serverless isolate: no filesystem, no child processes. The rule is
+  // written in packages/proxy/CLAUDE.md; this is what keeps it true. `node.ts`, `eval.ts`,
+  // and `transport-cli.ts` are host-side tools and are deliberately not in this list.
+  const DEPLOYED = ["handler.ts", "worker.ts", "env.ts", "ocr.ts", "limit.ts"];
+
+  it("imports no node: builtin anywhere the worker can reach", () => {
+    for (const file of DEPLOYED) {
+      const src = readFileSync(join(process.cwd(), "packages", "proxy", "src", file), "utf8");
+      const offenders = [...src.matchAll(/from\s+"(node:[^"]+)"/g)].map((m) => m[1]);
+      expect(offenders, `${file} must not import a node: builtin`).toEqual([]);
+    }
+  });
+
+  it("loads the Anthropic SDK inside the call, never at module scope", () => {
+    const src = readFileSync(join(process.cwd(), "packages", "proxy", "src", "ocr.ts"), "utf8");
+    expect(src).not.toMatch(/^import .*@anthropic-ai\/sdk/m);
+    expect(src).toMatch(/await import\("@anthropic-ai\/sdk"\)/);
   });
 });
 

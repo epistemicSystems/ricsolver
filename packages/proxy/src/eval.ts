@@ -16,7 +16,12 @@
  * not what a diff means. Without a `familyId` the comparison falls back to normalized text.
  *
  * Usage:
- *   pnpm ocr:eval <dir> [--model <id>] [--out docs/ocr-accuracy.md] [--max-attempts N]
+ *   pnpm ocr:eval <dir> [--transport api|cli] [--model <id>] [--out docs/ocr-accuracy.md] [--max-attempts N]
+ *
+ * `--transport api` (default) needs ANTHROPIC_API_KEY and is the path the deployed bench
+ * uses; `--transport cli` drives `claude -p` for a machine that has Claude Code credentials
+ * and no raw key. The transport is recorded with every row — it is part of what the number
+ * means.
  *
  * `<dir>/expected.json`: { "photos": [{ "file": "01.jpg", "familyId": "…", "code": "…", "note": "…" }] }
  * Photographs are the curator's own and are never committed (data/families/CLAUDE.md rules
@@ -29,7 +34,8 @@ import { z } from "zod";
 import type { FamilyBundle } from "@resolver/schemas";
 import { OcrMediaType } from "@resolver/schemas/ocr";
 import { isDetermined, loadFamily, parse } from "@resolver/core";
-import { anthropicOcr, readNameplate, type OcrImage } from "./ocr.ts";
+import { anthropicOcr, readNameplate, type OcrImage, type OcrTransport } from "./ocr.ts";
+import { claudeCliOcr } from "./transport-cli.ts";
 
 export const EvalPhoto = z.object({
   /** File name inside the directory. */
@@ -182,12 +188,13 @@ export function imageFromFile(path: string): OcrImage {
 async function main(argv: string[]): Promise<number> {
   const dir = argv[0];
   if (!dir || dir.startsWith("--")) {
-    console.error("usage: pnpm ocr:eval <dir> [--model <id>] [--out <file.md>] [--max-attempts N]");
+    console.error("usage: pnpm ocr:eval <dir> [--transport api|cli] [--model <id>] [--out <file.md>] [--max-attempts N]");
     return 2;
   }
   let model: string | undefined;
   let out: string | undefined;
   let maxAttempts = 2;
+  let transportKind: "api" | "cli" = "api";
   for (let i = 1; i < argv.length; i++) {
     const arg = argv[i]!;
     const next = (): string => {
@@ -195,17 +202,26 @@ async function main(argv: string[]): Promise<number> {
       if (!v) throw new Error(`${arg} needs a value`);
       return v;
     };
-    if (arg === "--model") model = next();
+    if (arg === "--transport") {
+      const t = next();
+      if (t !== "api" && t !== "cli") throw new Error(`--transport expects api or cli, got "${t}"`);
+      transportKind = t;
+    } else if (arg === "--model") model = next();
     else if (arg === "--out") out = next();
     else if (arg === "--max-attempts") maxAttempts = Number(next());
     else throw new Error(`unknown argument ${arg}`);
   }
 
-  const apiKey = process.env["ANTHROPIC_API_KEY"];
-  if (!apiKey) throw new Error("ANTHROPIC_API_KEY is not set");
+  let transport: OcrTransport;
+  if (transportKind === "cli") {
+    transport = claudeCliOcr(model ? { model } : {});
+  } else {
+    const apiKey = process.env["ANTHROPIC_API_KEY"];
+    if (!apiKey) throw new Error("ANTHROPIC_API_KEY is not set (or pass --transport cli)");
+    transport = anthropicOcr(model ? { apiKey, model } : { apiKey });
+  }
   const root = resolve(dir);
   const set = EvalSet.parse(JSON.parse(readFileSync(join(root, "expected.json"), "utf8")));
-  const transport = anthropicOcr(model ? { apiKey, model } : { apiKey });
   const logPath = join(root, "ocr-eval.jsonl");
   const families = join(process.cwd(), "data", "families");
 
@@ -251,7 +267,7 @@ async function main(argv: string[]): Promise<number> {
     console.error(`\nNo photograph produced a read — nothing to score. ${failures.length} failed; see ${logPath}`);
     return 2;
   }
-  const report = markdownReport(rows, { model: transport.name.replace(/^api:/, ""), at: new Date().toISOString().slice(0, 10), dir: root }, failures);
+  const report = markdownReport(rows, { model: transport.name, at: new Date().toISOString().slice(0, 10), dir: root }, failures);
   console.log(`\n${report.split("\n").slice(-3).join("\n")}`);
   if (out) {
     writeFileSync(resolve(out), report + "\n");

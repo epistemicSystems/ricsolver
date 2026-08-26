@@ -21,6 +21,8 @@ the bench works: `VITE_OCR_URL` is unset, the camera card never renders, the cod
 | `src/worker.ts` | `wrangler deploy` entry (`/ocr`); also the shape Vercel/Netlify edge functions take |
 | `src/node.ts` | The same handler as connect middleware — how `pnpm dev` mounts it at `/__ocr` |
 | `src/eval.ts` | `pnpm ocr:eval <dir>` — the read-correct rate over a directory of photos, scored through the real grammar |
+| `src/transport-cli.ts` | **Eval only.** `claude -p` as a transport, for a machine with Claude Code credentials and no raw key. Each read is staged in a fresh directory holding one image, reads path-scoped to it |
+| `fixtures/make-plates.py` | The synthetic plate probe: ten rendered nameplates, one variable each, ground truth exact by construction. A regression fixture, never the Sprint 6.1 read rate |
 | `wrangler.toml` | Deploy config and every environment variable, commented |
 
 The wire contract is `packages/schemas/src/ocr.ts` (`OcrRequest`, `OcrRead`, `OcrFailure`) — the
@@ -31,7 +33,8 @@ bench, the proxy, and the eval all validate against those, so no side can drift.
 - **Relative imports carry `.ts` suffixes** (unlike every package but `core`, which uses `.js`).
   `apps/web/vite.config.ts` loads `src/node.ts` through plain Node's type stripping, which resolves
   no other extension. The root tsconfig sets `allowImportingTsExtensions` for this.
-- **No `node:` imports outside `node.ts` and `eval.ts`.** The handler chain has to run in an isolate.
+- **No `node:` imports outside `node.ts`, `eval.ts`, and `transport-cli.ts`.** The handler chain has to run in
+  an isolate; those three are host-side only and must never be reachable from `handler.ts` or `worker.ts`.
   That is also why `parseJsonLoose` is duplicated here instead of imported from `@resolver/pipeline`:
   the pipeline's copy lives in a module that writes JSONL through `node:fs`.
 - The Anthropic SDK is imported *inside* `complete()`, so nothing loads it until a photo arrives.
@@ -44,7 +47,9 @@ bench, the proxy, and the eval all validate against those, so no side can drift.
 ## Commands
 
 ```
-pnpm ocr:eval <dir> [--model <id>] [--out docs/ocr-accuracy.md]   # read-correct rate; needs ANTHROPIC_API_KEY
+pnpm ocr:eval <dir> [--out docs/ocr-accuracy.md]                  # read-correct rate; needs ANTHROPIC_API_KEY
+pnpm ocr:eval <dir> --transport cli                               # …or Claude Code credentials, no raw key
+python3 packages/proxy/fixtures/make-plates.py <dir>              # the synthetic probe set + its expected.json
 ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr pnpm dev                  # the bench with the camera card live
 pnpm dlx wrangler@latest secret put ANTHROPIC_API_KEY             # deploy: the key is a secret, never a var
 pnpm dlx wrangler@latest deploy --config packages/proxy/wrangler.toml

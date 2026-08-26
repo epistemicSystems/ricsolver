@@ -439,7 +439,10 @@ for (const design of DESIGNS) {
     familyId,
     version: "1",
     provenance: parts("p. 7 (product numbers) and p. 5 (design code = last 3 digits of the product number); nameplate layout p. 8"),
-    normalize: { uppercase: true, collapseWhitespace: true },
+    // The plate stamps the product number in spaced groups ("104 1044 005") where the parts
+    // list prints hyphens; on a nameplate that punctuation is the stamping machine's, not the
+    // catalogue's. See the whitespace finding in docs/ocr-accuracy.md.
+    normalize: { uppercase: true, collapseWhitespace: true, punctuationOptional: true },
     positions: [
       { id: "product", label: "Product number", separatorBefore: "", optional: false, safetyCritical: false, matching: "longest", tokens: PRODUCTS },
       {

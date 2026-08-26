@@ -125,7 +125,22 @@ export const Grammar = z
     version: z.string().min(1),
     provenance: Provenance,
     normalize: z
-      .object({ uppercase: z.boolean().default(true), collapseWhitespace: z.boolean().default(true) })
+      .object({
+        uppercase: z.boolean().default(true),
+        collapseWhitespace: z.boolean().default(true),
+        /**
+         * A nameplate's punctuation is typography, not information: the same code is stamped
+         * `104-1044-005`, `104 1044 005` or `1041044005` depending on the machine and the era.
+         * Set this where that is true of the family, and a token matches across whitespace the
+         * plate inserted, and across a separator of its own the plate left out. It is a matching
+         * rule, not a rewrite — `normalized` still holds what was read, and `print` still emits
+         * the catalogue's spelling.
+         *
+         * Leave it off where a space carries meaning. Nothing about the *content* a position
+         * accepts changes either way: the alphanumerics must match exactly and in order.
+         */
+        punctuationOptional: z.boolean().default(false),
+      })
       .default({}),
     positions: z.array(Position).min(1),
     constraints: z.array(Constraint).default([]),

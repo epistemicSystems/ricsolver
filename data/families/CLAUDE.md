@@ -59,3 +59,9 @@ conventions (position ids, attr spellings) — never values.
 - A data sheet that prints no complete code gets `examples: []` (`pipeline:extract-grammar … --allow-no-examples`) — never a code composed from the tables; the first golden is a bench unit's nameplate, recorded in `sources/README.md`.
 - `sources/extraction-hints.md` may also say how to read the document's *notation* (a `.A`/`.B` suffix rule, which symbol variants a footnote covers) — that is structure, not data, and the review adjudicates what it produced.
 - Token `attrs` hold physical values (`displacementCc: 71`) so `attr` predicates and the v2 transpile can read them.
+- `normalize.punctuationOptional` says the punctuation in this family's codes belongs to the stamping
+  machine, not the catalogue: a token then matches across whitespace a plate inserted (`N 00` for `N00`)
+  and across a separator of its own the plate left out (`104 1044` for `104-1044`). Set it where a real
+  plate has been seen to do that; it is a matching rule only — `print` still emits the catalogue's
+  spelling, and the alphanumerics still have to match exactly, so it never widens what a position accepts
+  as content. The four real families carry it; the fixtures deliberately do not, so both paths stay tested.

@@ -405,3 +405,49 @@ describe("code text the grammar cannot account for", () => {
     expect(valueOf(packet.ast.series)).toBe("31");
   });
 });
+
+// ---------------------------------------------------------------------------
+// The second Sprint 6.1 finding: a faithful transcription scored worse than a tidied one.
+//
+// `OCR_INSTRUCTIONS` tells the model to transcribe spacing as printed, and it does. Brueninghaus-era
+// A10VSO plates set the code in spaced groups, and Char-Lynn plates stamp the product number with
+// spaces where the parts list prints hyphens — so positions that were perfectly legible in the
+// photograph came back as holes, and the bench asked questions it already had answers to.
+// The fix is grammar data, not a tidier prompt: teaching the model to edit what it sees is exactly
+// what the transcription rules exist to prevent.
+// ---------------------------------------------------------------------------
+describe("punctuationOptional: a nameplate's spacing is the stamping machine's, not the catalogue's", () => {
+  const a10 = loadFamily("data/families/rexroth-a10vso-31");
+  const ch = loadFamily("data/families/danfoss-charlynn-2000-005");
+
+  it("reads the spaced groups a plate prints, as the same code as the catalogue's spelling", () => {
+    // 02-a10vso-18-worn.jpg and 06-charlynn-1044.jpg, transcribed character for character.
+    for (const [b, plate, catalogue] of [
+      [a10, "A10VSO 18 DFR1/31 R-PPA 12 N 00", "A10VSO 18 DFR1/31R-PPA12N00"],
+      [ch, "104 1044 005", "104-1044-005"],
+    ] as const) {
+      const asStamped = parse(b.grammar, plate);
+      expect(asStamped.diagnostics, plate).toEqual([]);
+      expect(asStamped.ast, plate).toEqual(parse(b.grammar, catalogue).ast);
+      expect(candidateCount(asStamped.ast), plate).toBe(1);
+    }
+  });
+
+  it("prints the catalogue's spelling back, whatever the plate stamped", () => {
+    expect(print(ch.grammar, parse(ch.grammar, "104 1044 005").ast)).toEqual({ code: "104-1044-005" });
+    expect(print(ch.grammar, parse(ch.grammar, "1041044005").ast)).toEqual({ code: "104-1044-005" });
+  });
+
+  it("tolerates the spelling, never the content: a misread character still opens its position", () => {
+    // The same plate's real defect — the leading zero of "005" read as C. Spacing is forgiven; C is not.
+    const r = parse(ch.grammar, "104 1044 C05");
+    expect(isDetermined(r.ast.product)).toBe(true);
+    expect(isDetermined(r.ast.design)).toBe(false);
+  });
+
+  it("is off by default, so a family that has not asked for it matches strictly", () => {
+    expect(fx.grammar.normalize.punctuationOptional).toBe(false);
+    const loose: Grammar = { ...ch.grammar, normalize: { ...ch.grammar.normalize, punctuationOptional: false } };
+    expect(parse(loose, "104 1044 005").diagnostics.length).toBeGreaterThan(0);
+  });
+});

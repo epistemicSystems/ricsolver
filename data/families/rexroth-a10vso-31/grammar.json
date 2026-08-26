@@ -11,7 +11,8 @@
   },
   "normalize": {
     "uppercase": true,
-    "collapseWhitespace": true
+    "collapseWhitespace": true,
+    "punctuationOptional": true
   },
   "positions": [
     {

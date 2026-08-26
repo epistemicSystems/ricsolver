@@ -43,18 +43,50 @@ export function normalize(grammar: Grammar, code: string): string {
   return s;
 }
 
+const isAlnum = (ch: string): boolean => ch >= "0" && ch <= "9" ? true : ch >= "A" && ch <= "Z" ? true : ch >= "a" && ch <= "z";
+
+/**
+ * How much of `s` at `i` the token value spans, or -1 for no match.
+ *
+ * Strictly, that is `startsWith`. Under `normalize.punctuationOptional` it is the same
+ * comparison with the plate's typography discounted: whitespace in the input may be skipped
+ * anywhere inside the token, and one of the token's own non-alphanumeric characters may go
+ * unstamped. `104-1044` then matches the `104 1044` a Char-Lynn plate stamps, and `N00` the
+ * `N 00` a Brueninghaus one does. The alphanumerics still have to match exactly and in order,
+ * so this widens how a code may be *written*, never what the grammar accepts as content.
+ */
+function spanOf(s: string, i: number, value: string, loose: boolean): number {
+  if (!loose) return s.startsWith(value, i) ? value.length : -1;
+  let k = i;
+  for (const ch of value) {
+    while (s[k] === " ") k++;
+    if (s[k] === ch) {
+      k++;
+      continue;
+    }
+    // A separator the catalogue prints and the plate did not stamp — usually because a space
+    // stood in for it, which the skip above has already consumed.
+    if (!isAlnum(ch)) continue;
+    return -1;
+  }
+  return k - i;
+}
+
 /**
  * Longest match by default. An optional position may carry one empty-valued token — the
  * "(without code)" row of a type-code table — which matches anywhere and therefore wins only
  * when no printed token does: absence is then a determined value, not a hole.
+ *
+ * Longest is by the token's own value, not by how much input it spanned: the spelling on the
+ * plate decides where the parser resumes, never which token it decided this position holds.
  */
-function matchToken(p: Position, s: string, i: number): Token | null {
-  const cands = p.tokens.filter((t) => s.startsWith(t.value, i));
+function matchToken(p: Position, s: string, i: number, loose: boolean): { token: Token; span: number } | null {
+  const cands = p.tokens.map((t) => ({ token: t, span: spanOf(s, i, t.value, loose) })).filter((c) => c.span >= 0);
   if (cands.length === 0) return null;
-  const printed = cands.filter((t) => t.value !== "");
+  const printed = cands.filter((c) => c.token.value !== "");
   if (printed.length === 0) return cands[0]!;
   if (p.matching === "exact") return printed[0]!;
-  return printed.reduce((a, b) => (b.value.length > a.value.length ? b : a));
+  return printed.reduce((a, b) => (b.token.value.length > a.token.value.length ? b : a));
 }
 
 /**
@@ -90,10 +122,10 @@ export function parse(grammar: Grammar, code: string, opts: ParseOptions = {}): 
 
     if (!complete && j >= s.length) truncated = true;
 
-    const tok = matchToken(p, s, j);
-    if (tok && !(tok.value === "" && truncated)) {
-      ast[p.id] = { token: tok };
-      i = j + tok.value.length;
+    const m = matchToken(p, s, j, grammar.normalize.punctuationOptional);
+    if (m && !(m.token.value === "" && truncated)) {
+      ast[p.id] = { token: m.token };
+      i = j + m.span;
       continue;
     }
     ast[p.id] = { hole: true, domain: [...p.tokens] };
@@ -125,8 +157,8 @@ export function parse(grammar: Grammar, code: string, opts: ParseOptions = {}): 
       i = idx >= 0 ? idx : s.length;
     } else {
       // No separator to sync on; skip one token-ish chunk.
-      const m = /^[A-Z0-9]+/.exec(s.slice(j));
-      i = j + (m ? m[0].length : 1);
+      const chunk = /^[A-Z0-9]+/.exec(s.slice(j));
+      i = j + (chunk ? chunk[0].length : 1);
     }
   }
   const unaccounted = i < s.length ? s.slice(i).trim() : "";

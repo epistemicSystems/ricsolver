@@ -123,13 +123,3 @@ export async function readNameplate(image: OcrImage, signal?: AbortSignal): Prom
   if (!parsed.success) throw new OcrError("The nameplate could not be read.");
   return parsed.data;
 }
-
-/** `navigator.onLine` as a store, so the camera card disappears when the network does. */
-export function subscribeOnline(onChange: () => void): () => void {
-  window.addEventListener("online", onChange);
-  window.addEventListener("offline", onChange);
-  return () => {
-    window.removeEventListener("online", onChange);
-    window.removeEventListener("offline", onChange);
-  };
-}

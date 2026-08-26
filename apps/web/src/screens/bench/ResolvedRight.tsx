@@ -1,8 +1,69 @@
+import * as React from "react";
 import type { FamilyBundle } from "@resolver/schemas";
+import type { ManualAnswer } from "@resolver/schemas/manual";
 import type { RepairPacket } from "@resolver/core/browser";
-import { BomTable, Button, KitList, PacketStatus, ProcedureList, ReplacementCode, SectionHeading, SpecList } from "@resolver/ui";
+import { AskTheManual, BomTable, Button, KitList, PacketStatus, ProcedureList, ReplacementCode, SectionHeading, SpecList, type AskManualPhase } from "@resolver/ui";
 import type { Session } from "../../store/types";
-import { kitLed, printHoles, requiredOpenLabels, spoolLed, toBomRows, toKitRows, toProcedureRows, toSafetySpec, toSpec, toUndeterminedBomRows, unitLed } from "../../lib/view";
+import { AssistError, askTheManual, manualConfigured } from "../../lib/assist";
+import { useOnline } from "../../lib/online";
+import { kitLed, printHoles, requiredOpenLabels, spoolLed, toBomRows, toCitationRows, toKitRows, toProcedureRows, toSafetySpec, toSpec, toUndeterminedBomRows, unitLed } from "../../lib/view";
+
+/**
+ * Ask-the-manual (plan Sprint 6.2, PRD §5.3): post-resolution only, which is where it already
+ * is — this pane exists only for a packet. It renders when a proxy is configured, the bench is
+ * online, and this family's data indexes sections to ask; otherwise the Procedures list above
+ * is the whole feature, as it was.
+ *
+ * The answer is display only. It is not evidence, it is not exported with the packet, and
+ * nothing it says can move a part number: the citations are re-titled from `procedures.json`
+ * here, so what the technician reads is the bundle's locator, not the model's memory of it.
+ */
+function ManualAsker({ bundle, packet }: { bundle: FamilyBundle; packet: RepairPacket }) {
+  const [phase, setPhase] = React.useState<AskManualPhase>("idle");
+  const [question, setQuestion] = React.useState("");
+  const [answer, setAnswer] = React.useState<ManualAnswer | null>(null);
+  const [error, setError] = React.useState<string | null>(null);
+  const abortRef = React.useRef<AbortController | null>(null);
+  React.useEffect(() => () => abortRef.current?.abort(), []);
+
+  const ask = async (asked: string) => {
+    const controller = new AbortController();
+    abortRef.current = controller;
+    setError(null);
+    setPhase("asking");
+    try {
+      const reply = await askTheManual(bundle, packet, asked, controller.signal);
+      if (controller.signal.aborted) return;
+      setAnswer(reply);
+      setPhase("answered");
+    } catch (e) {
+      if (e instanceof DOMException && e.name === "AbortError") return;
+      setError(e instanceof AssistError ? e.message : "The question could not be answered.");
+      setPhase("idle");
+    }
+  };
+
+  return (
+    <AskTheManual
+      phase={phase}
+      question={question}
+      onQuestionChange={setQuestion}
+      onAsk={(asked) => void ask(asked)}
+      onClear={() => {
+        abortRef.current?.abort();
+        abortRef.current = null;
+        setPhase("idle");
+        setQuestion("");
+        setAnswer(null);
+      }}
+      answer={answer?.answer ?? null}
+      covered={answer?.covered ?? true}
+      citations={toCitationRows(bundle, answer?.citations ?? [])}
+      sectionCount={bundle.procedures.length}
+      error={error}
+    />
+  );
+}
 
 export interface ResolvedRightProps {
   bundle: FamilyBundle;
@@ -35,6 +96,8 @@ export function ResolvedRight({ bundle, packet, session, selectedItem, onSelect,
   // below the code, rather than silently dropped.
   const hasParts = bundle.bom.length > 0 || bundle.kits.length > 0;
   const replacement = <ReplacementCode code={packet.replacementCode} holes={printHoles(bundle, packet)} />;
+  const online = useOnline();
+  const askable = manualConfigured() && online && bundle.procedures.length > 0;
   return (
     <>
       <PacketStatus
@@ -103,6 +166,7 @@ export function ResolvedRight({ bundle, packet, session, selectedItem, onSelect,
       )}
       <SectionHeading>Procedures</SectionHeading>
       <ProcedureList procedures={toProcedureRows(packet.selection.procedures)} />
+      {askable && <ManualAsker bundle={bundle} packet={packet} />}
       {unitLed(paradigm) ? null : (
         <>
           <SectionHeading>Replacement code</SectionHeading>

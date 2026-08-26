@@ -7,6 +7,7 @@ import { families, findFamily, type LoadedFamily } from "../data/families";
 import { benchFamilies, type BenchFamily } from "../data/library";
 import { timingCsv, timingCsvFileName } from "../lib/csv";
 import { downloadJson, downloadText } from "../lib/export";
+import { suggestionEvidence } from "../lib/assist";
 import { newId } from "../lib/ids";
 import { currentFamilies, familyForCode } from "../lib/route";
 import { useSession } from "../lib/useSession";
@@ -181,6 +182,7 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
           accept(session.id);
           navigate(`/session/${session.id}/packet`);
         }}
+        onSuggestion={(s) => append(session.id, suggestionEvidence(newId(), s))}
       />
     );
   } else {

@@ -1,4 +1,6 @@
 import type { BomLine, Diagram, Evidence, FamilyBundle, Kit, Procedure, Provenance, RepairParadigm } from "@resolver/schemas";
+import type { FreeformSuggestion } from "@resolver/schemas/freeform";
+import type { ManualCitation } from "@resolver/schemas/manual";
 import {
   codeEvidence,
   holes,
@@ -10,7 +12,19 @@ import {
   type Diagnostic,
   type RepairPacket,
 } from "@resolver/core/browser";
-import type { BomRow, DecodeSegment, EvidenceItem, KitRow, ProcedureRow, ProvenanceInfo, SessionMethod, SessionRow, SpecRow } from "@resolver/ui";
+import type {
+  BomRow,
+  DecodeSegment,
+  EvidenceItem,
+  FreeformSuggestionRow,
+  KitRow,
+  ManualCitationRow,
+  ProcedureRow,
+  ProvenanceInfo,
+  SessionMethod,
+  SessionRow,
+  SpecRow,
+} from "@resolver/ui";
 import type { Session } from "../store/types";
 
 /** Everything a screen shows, derived from the evidence log by calling the pure resolver. */
@@ -156,6 +170,38 @@ export const toKitRows = (kits: Kit[]): KitRow[] =>
 
 export const toProcedureRows = (ps: Procedure[]): ProcedureRow[] =>
   ps.map((p) => ({ id: p.id, title: p.title, sourceId: p.sourceId, locator: p.locator, provenance: toProvenance(p.provenance) }));
+
+// ---------------------------------------------------------------------------
+// The model-assisted cards (plan Sprint 6.2). Both map a wire shape onto component
+// props against the family's own data — a suggestion's meaning and a citation's
+// locator come from the bundle, never from what the model said they were.
+// ---------------------------------------------------------------------------
+
+/** Suggestions → chips. `applied` marks the ones already tapped; dismissed ones are filtered out. */
+export function toSuggestionRows(bundle: FamilyBundle, suggestions: FreeformSuggestion[], applied: string[] = []): FreeformSuggestionRow[] {
+  return suggestions.map((s) => {
+    const token = bundle.grammar.positions.find((p) => p.id === s.positionId)?.tokens.find((t) => t.value === s.value);
+    return {
+      id: s.positionId,
+      positionLabel: positionLabel(bundle, s.positionId),
+      value: s.value,
+      meaning: token?.meaning ?? s.value,
+      quote: s.quote,
+      why: s.why,
+      confidence: s.confidence,
+      applied: applied.includes(s.positionId),
+    };
+  });
+}
+
+/** Citations → rows, titled and located from `procedures.json` rather than from the answer. */
+export function toCitationRows(bundle: FamilyBundle, citations: ManualCitation[]): ManualCitationRow[] {
+  return citations.flatMap((c) => {
+    const p = bundle.procedures.find((x) => x.id === c.sectionId);
+    if (!p) return [];
+    return [{ sectionId: p.id, title: p.title, sourceId: p.sourceId, locator: p.locator, ...(c.note ? { note: c.note } : {}) }];
+  });
+}
 
 function summarize(bundle: FamilyBundle, e: Evidence): string {
   if (e.kind === "codeText" && typeof e.raw === "string") return `Code "${e.raw}" (${e.source === "ocr" ? "nameplate photo" : "typed"})`;

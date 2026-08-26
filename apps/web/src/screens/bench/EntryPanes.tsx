@@ -3,7 +3,8 @@ import { Button, CodeInput, DecodeStrip, FamilyChip, NameplateCapture, SectionHe
 import type { OcrRead } from "@resolver/schemas/ocr";
 import type { LoadedFamily } from "../../data/families";
 import type { BenchFamily } from "../../data/library";
-import { OcrError, ocrConfigured, prepareImage, readNameplate, subscribeOnline } from "../../lib/ocr";
+import { OcrError, ocrConfigured, prepareImage, readNameplate } from "../../lib/ocr";
+import { useOnline } from "../../lib/online";
 import { familyForCode } from "../../lib/route";
 import { countLabel, liveDecode, sessionCountLabel, toSegments } from "../../lib/view";
 
@@ -120,11 +121,7 @@ function NameplateReader({ onUseCode }: { onUseCode: EntryLeftProps["onUseCode"]
 
 /** Entry, left pane: photograph the nameplate, or start from the family when there is no readable code. */
 export function EntryLeft({ families, note, onUseCode, onPickFamily }: EntryLeftProps) {
-  const online = React.useSyncExternalStore(
-    subscribeOnline,
-    () => navigator.onLine,
-    () => true,
-  );
+  const online = useOnline();
   return (
     <>
       {ocrConfigured() && online && <NameplateReader onUseCode={onUseCode} />}

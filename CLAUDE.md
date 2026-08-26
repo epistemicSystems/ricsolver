@@ -24,6 +24,7 @@ pnpm pipeline:diff <familyId>      # acceptance: drafts vs committed — blockin
 pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev
 pnpm ocr:eval <photoDir> --out docs/ocr-accuracy.md   # nameplate read-correct rate (needs ANTHROPIC_API_KEY); see packages/proxy/CLAUDE.md
 pnpm dev                           # the bench at :5173 (builds @resolver/ui first); no service worker in dev
+ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr VITE_FREEFORM_URL=/__ocr/freeform VITE_MANUAL_URL=/__ocr/manual pnpm dev   # …with the three model-assisted cards live
 pnpm build && pnpm --filter @resolver/web exec vite preview --port 4174   # the bench as installed: PWA + airplane mode (see apps/web/CLAUDE.md)
 pnpm storybook                     # component catalog at :6006
 pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # one file
@@ -36,7 +37,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 | `packages/schemas` | Zod schemas — the single definition of every concept — plus `checkBundle` / `checkDiagram` cross-file checks |
 | `packages/core` | Pure resolver: `parse`, `print`, `narrow`, `select`, `resolve`, facts. `browser.ts` is the barrel without Node loaders |
 | `packages/ui` | Design system `@resolver/ui`; synced to claude.ai/design. See `packages/ui/CLAUDE.md` |
-| `packages/proxy` | The runtime model proxy: nameplate photo → validated transcription, rate-limited, key in the environment. Deployed separately; the bench works without it. See `packages/proxy/CLAUDE.md` |
+| `packages/proxy` | The runtime model proxy, three routes: nameplate photo → transcription, description → suggestions from the family's own vocabulary, question → an answer citing an indexed section. Rate-limited, key in the environment. Deployed separately; the bench works without it. See `packages/proxy/CLAUDE.md` |
 | `packages/pipeline` | Curation pipeline: document → draft family data with provenance. Deterministic transcription generators, model-assisted `extract-grammar` / `extract-bom` (Anthropic SDK or `claude -p` transport, validated-retry loop, JSONL audit logs), `diff` acceptance tool, review write side |
 | `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
 | `apps/decoder` | The public decoder page (Sprint 3.1): entry + decode strip, grammars only, static Pages deploy. See `apps/decoder/CLAUDE.md` |
@@ -59,6 +60,10 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
   predicate decidable, `replaceUnit` needs every box the replacement code prints.
 - `validated` provenance requires `validatedBy` and `validatedAt`; `placeholder` renders visibly, never silently.
 - The evidence log is append-only; removal is a retraction entry (`{retracts: id}`), never a filter.
+- A model proposes and a human disposes. A freeform suggestion can only name a token the resolver still
+  allows, must quote the technician's own words, is never made about a `safetyCritical` position, and is
+  evidence only once it is applied. An answer from the manual is display only and must cite a section the
+  bundle indexes; an identifier that appears nowhere in what the model was given is refused outright.
 
 ## Conventions
 
@@ -66,9 +71,10 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
   ESM, double quotes, semicolons, 2-space indent. `packages/core` imports with `.js` suffixes and `packages/proxy` with `.ts`
   (plain Node loads it from the dev server); the others don't. Keep each package's style.
 - Family-specific behavior is data. If a family needs application code, the schema is wrong — fix the schema.
-- Runtime model features sit on top of the deterministic path, never inside it: a model reads characters, a
-  human confirms them, and only then is there evidence. Unconfigured or offline, the feature hides and the bench
-  is unchanged.
+- Runtime model features sit on top of the deterministic path, never inside it: a model reads characters or
+  translates words, a human confirms them, and only then is there evidence. Each feature has its own `VITE_*`
+  switch; unconfigured or offline it hides, and the bench is unchanged. `apps/web/src/model-boundary.test.tsx`
+  names every file allowed to import a model client.
 - The resolver is pure: no I/O, no model calls, no UI. Everything a screen shows is `resolve(bundle, evidence)` mapped to view-models in `apps/web/src/lib/view.ts`.
 - UI components take plain view-model props, never core or schema types.
 - Provenance is a required field. Gated part numbers are entered as `placeholder` with a locator, never invented.

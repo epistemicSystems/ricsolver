@@ -50,15 +50,18 @@ function reviewWriter(): Plugin {
 }
 
 /**
- * Dev-only mount of the runtime model proxy (TDD §7.1, plan Sprint 6.1), so the whole
- * camera → read → confirm → evidence path can be walked before anything is deployed:
- * set ANTHROPIC_API_KEY and VITE_OCR_URL=/__ocr. In production `VITE_OCR_URL` points at
- * the deployed worker (`packages/proxy`) and nothing of it is bundled here. With no key
- * the mount answers 503 and the bench simply never shows the camera card.
+ * Dev-only mount of the runtime model proxy (TDD §7.1, plan Sprints 6.1 and 6.2), so the whole
+ * camera → read → confirm → evidence path — and the two text routes beside it — can be walked
+ * before anything is deployed:
+ *
+ *   ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr VITE_FREEFORM_URL=/__ocr/freeform VITE_MANUAL_URL=/__ocr/manual pnpm dev
+ *
+ * In production those three point at the deployed worker (`packages/proxy`) and nothing of it
+ * is bundled here. With no key the mount answers 503 and the bench simply never shows the cards.
  */
-function ocrProxy(): Plugin {
+function modelProxy(): Plugin {
   return {
-    name: "resolver:ocr-proxy",
+    name: "resolver:model-proxy",
     apply: "serve",
     configureServer(server: ViteDevServer) {
       // Registered synchronously so it sits ahead of Vite's SPA fallback; the proxy itself
@@ -67,7 +70,7 @@ function ocrProxy(): Plugin {
       let mounted: NodeMiddleware | null = null;
       server.middlewares.use("/__ocr", (req, res, next) => {
         void (async () => {
-          mounted ??= (await import("@resolver/proxy/node")).ocrMiddleware();
+          mounted ??= (await import("@resolver/proxy/node")).proxyMiddleware();
           mounted(req, res, next);
         })();
       });
@@ -109,6 +112,6 @@ const pwa = VitePWA({
 });
 
 export default defineConfig({
-  plugins: [react(), reviewWriter(), ocrProxy(), pwa],
+  plugins: [react(), reviewWriter(), modelProxy(), pwa],
   resolve: { dedupe: ["react", "react-dom"] },
 });

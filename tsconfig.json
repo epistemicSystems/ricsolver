@@ -21,6 +21,15 @@
       "@resolver/schemas/ocr": [
         "./packages/schemas/src/ocr.ts"
       ],
+      "@resolver/schemas/proxy": [
+        "./packages/schemas/src/proxy.ts"
+      ],
+      "@resolver/schemas/freeform": [
+        "./packages/schemas/src/freeform.ts"
+      ],
+      "@resolver/schemas/manual": [
+        "./packages/schemas/src/manual.ts"
+      ],
       "@resolver/pipeline/*": [
         "./packages/pipeline/src/*"
       ],

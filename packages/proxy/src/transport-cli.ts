@@ -20,7 +20,8 @@ import { spawn } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { OCR_INSTRUCTIONS, type Attempt, type OcrImage, type OcrTransport } from "./ocr.ts";
+import { type Attempt } from "./model.ts";
+import { OCR_INSTRUCTIONS, type OcrImage, type OcrTransport } from "./ocr.ts";
 
 const EXT: Record<string, string> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
 

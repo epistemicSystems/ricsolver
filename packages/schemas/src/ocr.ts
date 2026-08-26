@@ -58,9 +58,4 @@ export const OcrRead = z.object({
 });
 export type OcrRead = z.infer<typeof OcrRead>;
 
-/** Every non-200 from the proxy. `retryAfterSeconds` is set when a limiter refused. */
-export const OcrFailure = z.object({
-  error: z.string().min(1),
-  retryAfterSeconds: z.number().int().nonnegative().optional(),
-});
-export type OcrFailure = z.infer<typeof OcrFailure>;
+/** Every non-200 from this route is a `ProxyFailure` (`./proxy.ts`), like every other route's. */

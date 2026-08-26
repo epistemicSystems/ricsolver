@@ -17,7 +17,8 @@ import { join } from "node:path";
 import { loadFamily } from "@resolver/core";
 import { createOcrHandler, base64Bytes } from "@resolver/proxy/handler";
 import { Buckets } from "@resolver/proxy/limit";
-import { readNameplate, parseJsonLoose, type Attempt, type OcrTransport } from "@resolver/proxy/ocr";
+import { parseJsonLoose, type Attempt } from "@resolver/proxy/model";
+import { readNameplate, type OcrTransport } from "@resolver/proxy/ocr";
 import { markdownReport, scoreRead, summarize, type ScoredRead } from "@resolver/proxy/eval";
 
 const IMAGE = { mediaType: "image/jpeg" as const, data: "/9j/4AAQSkZJRg==" };

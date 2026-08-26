@@ -1,32 +1,45 @@
 # packages/proxy — the runtime model proxy
 
-Execution plan Sprint 6.1, TDD §7.1 and §9. One serverless function, rate-limited, so no API key
-ships to the browser. A nameplate photo goes in and a validated `OcrRead` comes back; that is the
-whole surface. It is the only place in the system where a model is reached at runtime.
+Execution plan Sprints 6.1 and 6.2, TDD §7.1 and §9. One serverless function, rate-limited, so no API
+key ships to the browser. It is the only place in the system where a model is reached at runtime, and
+it has exactly three routes:
 
-**The model reads characters. It never resolves anything.** The prompt is transcription-only, an
-unreadable character comes back as `?` — which the grammar already treats as a hole — and the read
-becomes `Evidence{kind:"codeText", source:"ocr"}` only after a technician confirms it on the bench.
-Nothing here can write a fact, choose a part, or bypass `resolve`. If this whole package is gone,
-the bench works: `VITE_OCR_URL` is unset, the camera card never renders, the code is typed.
+| Route | In | Out |
+|---|---|---|
+| `POST /ocr` | a nameplate photograph | `OcrRead` — the characters as printed, `?` for what the photo does not settle |
+| `POST /freeform` | a description, plus the *boxes still open and the values still in their domains* | `FreeformSuggestions` — at most one value per box, each quoting the technician's own words |
+| `POST /manual` | a question, plus the sections a bundle indexes, this unit's spec and its parts | `ManualAnswer` — plain language, `covered`, and citations naming the sections it was given |
+
+**A model here reads, translates, or points. It never resolves anything.** The reader transcribes
+characters and marks what it cannot see with `?` — which the grammar already treats as a hole.
+Freeform evidence *chooses among tokens the bench sent it*, and a suggestion becomes
+`Evidence{kind:"codeFragment", source:"model"}` only when a technician taps it. An answer from the
+manual is display only and never enters the evidence log at all. Nothing here can write a fact,
+choose a part, or bypass `resolve`. If this whole package is gone, the bench works: the three
+`VITE_*` switches are unset, no card renders, the code is typed and the manual is read on paper.
 
 ## Where things are
 
 | File | Role |
 |---|---|
-| `src/handler.ts` | `createOcrHandler(opts)` → `(Request) => Response`. Fetch API only — no Node, no platform globals — so one handler runs on Cloudflare, on the Vite dev server, and in Vitest. Order matters: method, content type, schema, size, origin, rate limit, *then* the model |
-| `src/ocr.ts` | The prompt (`OCR_INSTRUCTIONS`), the Anthropic transport, and `readNameplate` — validate against `OcrRead`, retry once with the errors appended, refuse rather than pass something through |
+| `src/handler.ts` | `createProxyHandler(opts)` → `(Request) => Response`, routing the three paths (`createOcrHandler` is the same function under Sprint 6.1's name). Fetch API only — no Node, no platform globals — so one handler runs on Cloudflare, on the Vite dev server, and in Vitest. Order matters: method, content type, size, schema, origin, rate limit, *then* the model |
+| `src/model.ts` | The discipline every route shares: `runValidated` (ask, validate, retry once with the errors appended, refuse), `parseJsonLoose`, `repairMessage`, and the `TextTransport` the two text routes use |
+| `src/ocr.ts` | The prompt (`OCR_INSTRUCTIONS`), the Anthropic image transport, and `readNameplate` |
+| `src/freeform.ts` | `FREEFORM_INSTRUCTIONS` and `suggestFromDescription` — the vocabulary is rendered into the prompt, and `checkSuggestions` refuses anything outside it |
+| `src/manual.ts` | `MANUAL_INSTRUCTIONS` and `answerFromManual` — `checkAnswer` refuses an uncited claim, a citation nobody supplied, and any identifier that appears in none of the context |
 | `src/limit.ts` | Token buckets: one per caller, one for the function. In-memory, therefore per isolate; `take()` is the seam a KV-backed limiter would replace |
 | `src/env.ts` | Environment → handler. The only place deployment config is read |
-| `src/worker.ts` | `wrangler deploy` entry (`/ocr`); also the shape Vercel/Netlify edge functions take |
-| `src/node.ts` | The same handler as connect middleware — how `pnpm dev` mounts it at `/__ocr` |
+| `src/worker.ts` | `wrangler deploy` entry; routing is the handler's, so every host routes alike. Also the shape Vercel/Netlify edge functions take |
+| `src/node.ts` | The same handler as connect middleware — how `pnpm dev` mounts it at `/__ocr`. Connect strips the prefix, which is why `/` is the reader's path too |
 | `src/eval.ts` | `pnpm ocr:eval <dir>` — the read-correct rate over a directory of photos, scored through the real grammar |
 | `src/transport-cli.ts` | **Eval only.** `claude -p` as a transport, for a machine with Claude Code credentials and no raw key. Each read is staged in a fresh directory holding one image, reads path-scoped to it |
 | `fixtures/make-plates.py` | The synthetic plate probe: ten rendered nameplates, one variable each, ground truth exact by construction. A regression fixture, never the Sprint 6.1 read rate |
 | `wrangler.toml` | Deploy config and every environment variable, commented |
 
-The wire contract is `packages/schemas/src/ocr.ts` (`OcrRequest`, `OcrRead`, `OcrFailure`) — the
-bench, the proxy, and the eval all validate against those, so no side can drift.
+The wire contracts are `packages/schemas/src/{ocr,freeform,manual}.ts`, with `proxy.ts` carrying the
+one failure shape all three routes answer with. The bench, the proxy and the eval validate against
+those, so no side can drift — and `checkSuggestions` / `checkAnswer` live there too, beside the
+schemas, because they are the half of the contract a schema cannot state and *both* sides run them.
 
 An `OcrRead` carries two observations about the photograph beside the text: `confidence`, and
 `complete` — could the end of the code be seen? Both are the model reporting what it saw, never
@@ -41,14 +54,23 @@ optional box on "(without code)" when the box was merely never read (see the tru
   no other extension. The root tsconfig sets `allowImportingTsExtensions` for this.
 - **No `node:` imports outside `node.ts`, `eval.ts`, and `transport-cli.ts`.** The handler chain has to run in
   an isolate; those three are host-side only and must never be reachable from `handler.ts` or `worker.ts`.
-  That is also why `parseJsonLoose` is duplicated here instead of imported from `@resolver/pipeline`:
+  That is also why `model.ts` carries its own `parseJsonLoose` instead of importing `@resolver/pipeline`'s:
   the pipeline's copy lives in a module that writes JSONL through `node:fs`.
-- The Anthropic SDK is imported *inside* `complete()`, so nothing loads it until a photo arrives.
-- Errors on the wire are short and constant (`the nameplate could not be read`). Upstream detail —
-  keys, model ids, response bodies — goes to `onError`, which is the operator's log. `tests/proxy.test.ts`
-  asserts both halves of that.
-- Rate limits are the only thing standing between a public URL and a bill. Never widen a default
+- The Anthropic SDK is imported *inside* `complete()`, so nothing loads it until a call is made.
+- Errors on the wire are short and constant (`the nameplate could not be read`, one per route).
+  Upstream detail — keys, model ids, response bodies — goes to `onError`, which is the operator's log.
+  `tests/proxy.test.ts` and `tests/assist.test.ts` assert both halves of that.
+- Rate limits are the only thing standing between a public URL and a bill. They are the *function's*,
+  not the route's: a photograph and a question spend from the same buckets. Never widen a default
   without a number to justify it, and never move the limit check after the model call.
+- **The request carries the option set.** The proxy knows nothing about families, so freeform
+  evidence can only choose among the tokens the bench sent, and an answer can only cite the sections
+  the bench sent. Both are checked here *and* again on the bench, because what arrives there is one
+  tap away from the evidence log.
+- **Safety-critical positions are not in a freeform vocabulary** (the bench excludes them, see
+  `apps/web/src/lib/assist.ts`). A transcription may settle those — a technician confirms characters
+  they can see stamped on the plate. An interpretation of prose may not; those are asked, with the
+  discriminator's `howTo`.
 
 ## Commands
 
@@ -56,10 +78,16 @@ optional box on "(without code)" when the box was merely never read (see the tru
 pnpm ocr:eval <dir> [--out docs/ocr-accuracy.md]                  # read-correct rate; needs ANTHROPIC_API_KEY
 pnpm ocr:eval <dir> --transport cli                               # …or Claude Code credentials, no raw key
 python3 packages/proxy/fixtures/make-plates.py <dir>              # the synthetic probe set + its expected.json
-ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr pnpm dev                  # the bench with the camera card live
 pnpm dlx wrangler@latest secret put ANTHROPIC_API_KEY             # deploy: the key is a secret, never a var
 pnpm dlx wrangler@latest deploy --config packages/proxy/wrangler.toml
+
+# the bench with all three cards live (each VITE_* switch is that card's only switch)
+ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr VITE_FREEFORM_URL=/__ocr/freeform VITE_MANUAL_URL=/__ocr/manual pnpm dev
 ```
+
+Environment on the deployment: `ANTHROPIC_API_KEY` (secret), `OCR_MODEL` / `ASSIST_MODEL`,
+`PROXY_ALLOWED_ORIGINS`, `PROXY_RATE_*` / `PROXY_GLOBAL_*`, `OCR_MAX_IMAGE_BYTES`,
+`ASSIST_MAX_TEXT_BYTES` — all commented in `wrangler.toml`.
 
 `docs/ocr-accuracy.md` holds the protocol and the recorded numbers.
 

@@ -1,18 +1,20 @@
 /**
  * Node adapter: the same Fetch handler, mounted as connect middleware. This is how the
  * bench reaches the proxy in `pnpm dev` (apps/web `vite.config.ts`), so the whole camera →
- * read → confirm → evidence path can be walked locally before anything is deployed.
+ * read → confirm → evidence path — and the two text routes with it — can be walked locally
+ * before anything is deployed. Connect strips the mount prefix, which is why `/` is the
+ * reader's path too (`routeOf`): `/__ocr` arrives here as `/`, `/__ocr/manual` as `/manual`.
  *
- * Without `ANTHROPIC_API_KEY` the mount is not an error: it answers 503, the bench's OCR
- * card stays hidden, and the technician types the code. The deterministic path never
- * depends on this file existing.
+ * Without `ANTHROPIC_API_KEY` the mount is not an error: it answers 503, every model-assisted
+ * card on the bench stays hidden, and the technician types the code. The deterministic path
+ * never depends on this file existing.
  */
 import type { IncomingMessage, ServerResponse } from "node:http";
 import { handlerFromEnv, type ProxyEnv } from "./env.ts";
 
 export type NodeMiddleware = (req: IncomingMessage, res: ServerResponse, next: (err?: unknown) => void) => void;
 
-export function ocrMiddleware(env: ProxyEnv = process.env as ProxyEnv): NodeMiddleware {
+export function proxyMiddleware(env: ProxyEnv = process.env as ProxyEnv): NodeMiddleware {
   let handler: ((req: Request) => Promise<Response>) | null = null;
   let configError: string | null = null;
   try {

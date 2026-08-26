@@ -1,11 +1,9 @@
 /**
- * The model boundary of the runtime proxy (TDD §7.1, execution plan Sprint 6.1).
+ * The nameplate read (TDD §7.1, execution plan Sprint 6.1).
  *
- * A photo goes up, a transcription comes back, and it is validated against `OcrRead`
- * before anyone sees it — invalid output is retried with the errors appended, the same
- * discipline the curation pipeline uses (`packages/pipeline/src/model.ts`). The two loops
- * are deliberately separate implementations: the pipeline's writes JSONL through `node:fs`
- * and this one has to run in a serverless isolate with no filesystem.
+ * A photo goes up, a transcription comes back, and it is validated against `OcrRead` before
+ * anyone sees it — invalid output retried with the errors appended, then refused. That loop
+ * is `model.ts`, which every route of the proxy shares.
  *
  * The prompt is transcription-only, and that is the whole safety argument for putting a
  * model in front of the bench: it reads characters, it never reasons about what part they
@@ -14,14 +12,9 @@
  */
 import type { OcrRead as OcrReadType, OcrRequest } from "@resolver/schemas/ocr";
 import { OcrRead } from "@resolver/schemas/ocr";
+import { issueLines, repairMessage, runValidated, type Attempt } from "./model.ts";
 
 export type OcrImage = OcrRequest["image"];
-
-/** One rejected round: what came back and why it was refused. */
-export interface Attempt {
-  response: string;
-  errors: string[];
-}
 
 export interface OcrTransport {
   readonly name: string;
@@ -47,28 +40,8 @@ confidence is your own probability, 0 to 1, that text is character-for-character
 Reply with one JSON object and nothing else:
 {"text": "<the code as printed>", "confidence": <0-1>, "complete": <true if you can see the code end, false otherwise>, "otherLines": ["<other legible lines>"]}`;
 
-const repairMessage = (errors: string[]): string =>
-  [
-    "That response was rejected:",
-    ...errors.map((e) => `- ${e}`),
-    "",
-    "Reply with the corrected JSON object and nothing else. Do not invent characters to satisfy the schema — \"?\" is a legal character in text.",
-  ].join("\n");
-
-/** Strip fences and any stray prose around the outermost JSON object. */
-export function parseJsonLoose(text: string): { value: unknown } | { parseError: string } {
-  let t = text.trim();
-  const fence = /^```[a-zA-Z]*\s*([\s\S]*?)\s*```$/.exec(t);
-  if (fence) t = fence[1]!.trim();
-  const first = t.indexOf("{");
-  const last = t.lastIndexOf("}");
-  if (first < 0 || last < first) return { parseError: "no JSON object found in the response" };
-  try {
-    return { value: JSON.parse(t.slice(first, last + 1)) as unknown };
-  } catch (e) {
-    return { parseError: `JSON.parse failed: ${e instanceof Error ? e.message : String(e)}` };
-  }
-}
+/** What every rejection on this route repeats: the schema is not a reason to invent a character. */
+export const OCR_REPAIR_HINT = 'Do not invent characters to satisfy the schema — "?" is a legal character in text.';
 
 export interface OcrResult {
   read: OcrReadType;
@@ -79,20 +52,17 @@ export interface OcrResult {
 
 /** Read one nameplate to a validated `OcrRead`, retrying invalid output with its errors. */
 export async function readNameplate(transport: OcrTransport, image: OcrImage, maxAttempts = 2): Promise<OcrResult> {
-  const attempts: Attempt[] = [];
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    const response = await transport.complete(image, attempts);
-    const parsed = parseJsonLoose(response);
-    if ("parseError" in parsed) {
-      attempts.push({ response, errors: [parsed.parseError] });
-      continue;
-    }
-    const checked = OcrRead.safeParse(parsed.value);
-    if (checked.success) return { read: checked.data, attempts: attempt, transport: transport.name };
-    attempts.push({ response, errors: checked.error.issues.map((i) => `${i.path.join(".") || "(root)"}: ${i.message}`) });
-  }
-  const last = attempts[attempts.length - 1];
-  throw new Error(`the model did not return a valid read in ${maxAttempts} attempts: ${last?.errors.join("; ") ?? "no attempts"}`);
+  const run = await runValidated<OcrReadType>({
+    name: transport.name,
+    what: "a valid read",
+    maxAttempts,
+    complete: (attempts) => transport.complete(image, attempts),
+    validate: (raw) => {
+      const checked = OcrRead.safeParse(raw);
+      return checked.success ? { ok: true, value: checked.data } : { ok: false, errors: issueLines(checked.error.issues) };
+    },
+  });
+  return { read: run.value, attempts: run.attempts, transport: run.transport };
 }
 
 export interface AnthropicOcrOptions {
@@ -124,7 +94,7 @@ export function anthropicOcr(opts: AnthropicOcrOptions): OcrTransport {
       ];
       for (const a of attempts) {
         messages.push({ role: "assistant", content: a.response });
-        messages.push({ role: "user", content: repairMessage(a.errors) });
+        messages.push({ role: "user", content: repairMessage(a.errors, OCR_REPAIR_HINT) });
       }
 
       const message = await client.messages.create({ model, max_tokens: 8000, system: OCR_INSTRUCTIONS, messages });

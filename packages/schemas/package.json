@@ -7,7 +7,12 @@
   "exports": {
     ".": "./src/index.ts",
     "./review": "./src/review.ts",
-    "./ocr": "./src/ocr.ts"
+    "./ocr": "./src/ocr.ts",
+    "./proxy": "./src/proxy.ts",
+    "./freeform": "./src/freeform.ts",
+    "./manual": "./src/manual.ts"
   },
-  "dependencies": { "zod": "^3.24.0" }
+  "dependencies": {
+    "zod": "^3.24.0"
+  }
 }

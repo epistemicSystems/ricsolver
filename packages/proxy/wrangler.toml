@@ -1,30 +1,37 @@
-# Deployment of the runtime model proxy (TDD §9, execution plan Sprint 6.1).
+# Deployment of the runtime model proxy (TDD §9, execution plan Sprints 6.1 and 6.2).
 #
 #   pnpm dlx wrangler@latest secret put ANTHROPIC_API_KEY   # never a var, never in the tree
 #   pnpm dlx wrangler@latest deploy --config packages/proxy/wrangler.toml
 #
-# Then build the bench with VITE_OCR_URL=https://<worker>/ocr, and set OCR_ALLOWED_ORIGINS
-# to the bench's exact origin — an unlisted Origin is refused before the model is reached.
-# `pnpm dev` needs none of this: apps/web mounts the same handler at /__ocr.
+# One deployment, three routes: /ocr reads a nameplate photograph, /freeform maps a spoken
+# description onto a family's vocabulary, /manual answers a question from the sections a
+# bundle indexes. Build the bench with VITE_OCR_URL / VITE_FREEFORM_URL / VITE_MANUAL_URL
+# pointing at the ones you want it to use — each is that feature's only switch — and set
+# PROXY_ALLOWED_ORIGINS to the bench's exact origin, since an unlisted Origin is refused
+# before the model is reached. `pnpm dev` needs none of this: apps/web mounts the same
+# handler at /__ocr.
 
-name = "resolver-ocr"
+name = "resolver-proxy"
 main = "src/worker.ts"
 compatibility_date = "2026-08-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
-# claude-opus-5 is the default in code; set it here to pin or to try another model, and
-# record whichever ran with the accuracy table (docs/ocr-accuracy.md).
+# claude-opus-5 is the default in code; set these to pin or to try another model, and record
+# whichever ran with the accuracy table (docs/ocr-accuracy.md).
 # OCR_MODEL = "claude-opus-5"
+# ASSIST_MODEL = "claude-opus-5"
 
-# Exact origins, comma-separated. Unset means same-origin only, which no deployed bench is.
-# OCR_ALLOWED_ORIGINS = "https://bench.example"
+# Exact origins, comma-separated, for every route. Unset means same-origin only, which no
+# deployed bench is.
+# PROXY_ALLOWED_ORIGINS = "https://bench.example"
 
-# Limits. Defaults (6 burst / 6 per minute per bench, 30 / 30 for the function, 5 MB an
-# image) live in handler.ts; the global bucket is the spend ceiling, because the proxy has
-# no authentication in v1 and a vision call costs money.
-# OCR_RATE_BURST = "6"
-# OCR_RATE_PER_MINUTE = "6"
-# OCR_GLOBAL_BURST = "30"
-# OCR_GLOBAL_PER_MINUTE = "30"
+# Limits, shared by the three routes. Defaults (6 burst / 6 per minute per bench, 30 / 30 for
+# the function, 5 MB an image, 64 KB of text) live in handler.ts; the global bucket is the
+# spend ceiling, because the proxy has no authentication in v1 and every call costs money.
+# PROXY_RATE_BURST = "6"
+# PROXY_RATE_PER_MINUTE = "6"
+# PROXY_GLOBAL_BURST = "30"
+# PROXY_GLOBAL_PER_MINUTE = "30"
 # OCR_MAX_IMAGE_BYTES = "5242880"
+# ASSIST_MAX_TEXT_BYTES = "65536"

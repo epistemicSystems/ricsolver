@@ -91,10 +91,16 @@ export function select(b: FamilyBundle, ast: Ast): Selection {
  * The positions that must be determined for this family to be repair-resolved:
  * every safetyCritical position, plus every position referenced by a predicate
  * whose value is still unknown. (TDD §4.3)
+ *
+ * `replaceUnit` adds a third clause: the packet's whole deliverable is the replacement
+ * code, so every position the printer needs must be determined. Without it a family with
+ * no parts list — nothing is rebuilt, so there are no predicates to be unknown — would
+ * report `resolved` over hundreds of candidates with `replacementCode: null`.
  */
 export function requiredSet(b: FamilyBundle, ast: Ast, sel: Selection): Set<string> {
   const req = new Set<string>();
   for (const p of b.grammar.positions) if (p.safetyCritical) req.add(p.id);
+  if (b.family.repairParadigm === "replaceUnit") for (const p of b.grammar.positions) if (!p.optional) req.add(p.id);
   const paradigmUnknowns: { appliesWhen: Expr }[] =
     b.family.repairParadigm === "cartridgeKit" ? sel.undetermined.kits
     : [...sel.undetermined.bom, ...sel.undetermined.kits, ...sel.undetermined.procedures];

@@ -212,7 +212,7 @@ Start from the fully-holed AST (every position's domain = all its tokens). Apply
 
 ### 4.3 Repair-resolved vs. fully resolved
 
-Key design point: **resolution only needs to go as far as the repair cares.** The set of positions that must be determined is the union of: every position marked `safetyCritical`; every position referenced by a predicate on a BOM line, kit, or procedure that the family's `repairParadigm` requires. Positions outside that set may remain holes in a `resolved` packet.
+Key design point: **resolution only needs to go as far as the repair cares.** The set of positions that must be determined is the union of: every position marked `safetyCritical`; every position referenced by a predicate on a BOM line, kit, or procedure that the family's `repairParadigm` requires; and, for `replaceUnit`, every position the printer needs, because the replacement code *is* the packet. Positions outside that set may remain holes in a `resolved` packet.
 
 `nextDiscriminator` ranks discriminators in two tiers: first, any discriminator that targets an undetermined `safetyCritical` position; then, by how much the discriminator reduces the candidate count restricted to the required set. `resolve` reports `status: "resolved"` only when the required set is fully determined. This cuts no-nameplate sessions dramatically, is a direct expression of the north-star metric, and guarantees the system never issues a packet with an undetermined spool symbol or rotation.
 
@@ -268,8 +268,8 @@ Prompts request JSON only, validated against the Zod schema on return; invalid o
 - **Narrowing tests:** scripted evidence sequences with expected candidate counts at each step and expected discriminator choice.
 - **Schema tests:** the full `/data` tree validates; any `validated` row has `validatedBy`.
 - **Safety tests:** for every `safetyCritical` position, a test that `resolve` refuses `status: "resolved"` while it is a hole, regardless of BOM coverage.
-- **Paradigm tests:** one fixture family per `repairParadigm`, asserting what `resolve` requires and what the resolved screen leads with.
-- **Revision tests:** a code from a superseded revision resolves against the old grammar and the packet reports the revision used.
+- **Paradigm tests:** a family per `repairParadigm`, asserting what `resolve` requires (`tests/paradigm.test.ts`) and what the resolved screen leads with (`apps/web/.../bench.paradigm.test.tsx`). Fixtures where no real family exists yet — `fixture-vx-1` for `cartridgeKit`, `fixture-gx-2` for `replaceUnit` — so the assertions cannot drift with a data sheet; the real valve carries `valveService`, which is stricter evidence than a fixture.
+- **Revision tests:** a code from a superseded revision resolves against the old grammar and the packet reports the revision used. The engine rules run on a fake lineage with a controlled diff (`fixture-gx-1` ← `fixture-gx-2`, `tests/revision.test.ts`), including the revision diff as a fact-set difference; the real proof is Char-Lynn 003/004/005 on the bench.
 - **UI tests:** the three screens against fixture families with tiny grammars, so UI tests never depend on real curation state.
 
 ## 9. Deployment and ops

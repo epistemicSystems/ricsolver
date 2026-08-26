@@ -1,0 +1,6 @@
+[
+  { "kitId": "cartridge-06", "partNo": "VX-CK-06", "name": "Cartridge kit, 6 gpm", "includes": ["10", "11", "12"], "appliesWhen": { "eq": ["ring", "06"] }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "kitId": "cartridge-12", "partNo": "VX-CK-12", "name": "Cartridge kit, 12 gpm", "includes": ["10", "11", "12"], "appliesWhen": { "eq": ["ring", "12"] }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "kitId": "cartridge-17", "partNo": "VX-CK-17", "name": "Cartridge kit, 17 gpm", "includes": ["10", "11", "12"], "appliesWhen": { "eq": ["ring", "17"] }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "kitId": "seal", "partNo": "VX-SK", "name": "Shaft seal kit", "includes": ["20"], "appliesWhen": { "always": true }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+]

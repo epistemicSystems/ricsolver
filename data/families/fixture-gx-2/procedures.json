@@ -1,0 +1,3 @@
+[
+  { "id": "gx-install", "title": "Installation and start-up of a replacement pump", "sourceId": "fixture", "locator": "§2", "appliesWhen": { "always": true }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+]

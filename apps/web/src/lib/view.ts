@@ -64,6 +64,9 @@ export const kitLed = (paradigm: RepairParadigm): boolean => paradigm === "cartr
 /** The paradigm whose packet leads with the spool — the safety-critical positions — then coil, seals, and kits (PRD §5.3). */
 export const spoolLed = (paradigm: RepairParadigm): boolean => paradigm === "valveService";
 
+/** The paradigm that is not rebuilt at all: the packet leads with the replacement code and where to get it (PRD §5.3). */
+export const unitLed = (paradigm: RepairParadigm): boolean => paradigm === "replaceUnit";
+
 /** The safety-critical rows of the spec: what a valve packet leads with. */
 export const toSafetySpec = (bundle: FamilyBundle, packet: RepairPacket): SpecRow[] => toSpec(bundle, packet).filter((r) => r.safetyCritical);
 

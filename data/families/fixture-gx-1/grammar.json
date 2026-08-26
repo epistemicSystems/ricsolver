@@ -1,0 +1,24 @@
+{
+  "familyId": "fixture-gx-1", "version": "1", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"},
+  "positions": [
+    { "id": "type", "label": "Type", "tokens": [ { "value": "GX", "meaning": "Fixture external gear pump", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "size", "label": "Displacement", "separatorBefore": " ", "tokens": [ { "value": "04", "meaning": "4 cc/rev", "attrs": { "displacementCc": 4 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "08", "meaning": "8 cc/rev", "attrs": { "displacementCc": 8 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "12", "meaning": "12 cc/rev", "attrs": { "displacementCc": 12 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "rot", "label": "Rotation", "separatorBefore": "-", "safetyCritical": true, "tokens": [
+      { "value": "R", "meaning": "Clockwise", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "L", "meaning": "Counter-clockwise", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "shaft", "label": "Shaft", "tokens": [ { "value": "K", "meaning": "Keyed shaft", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "S", "meaning": "Splined shaft", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "ports", "label": "Ports", "tokens": [
+      { "value": "M", "meaning": "Metric flange ports", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "S", "meaning": "SAE flange ports", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "rev", "label": "Design", "separatorBefore": "/", "tokens": [ { "value": "1", "meaning": "Design 1", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "variant", "label": "Seal variant", "optional": true, "tokens": [
+      { "value": "V", "meaning": "FKM seals", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "H", "meaning": "High-temperature build", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] }
+  ],
+  "constraints": [],
+  "examples": [ { "code": "GX 04-RKM/1" }, { "code": "GX 08-LSS/1" }, { "code": "GX 12-RKS/1" }, { "code": "GX 12-RKS/1V", "note": "FKM seals" } ],
+  "canonical": { "size": "displacementCc", "rot": "rotation" }
+}

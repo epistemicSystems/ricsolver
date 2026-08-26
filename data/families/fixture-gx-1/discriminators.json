@@ -1,0 +1,18 @@
+[
+  { "id": "gx-rotation", "targets": ["rot"], "question": "Which way does the shaft turn viewed from the shaft end?",
+    "howTo": "Read the arrow cast into the rear cover; a gear pump run backwards blows its shaft seal.",
+    "answers": [ { "label": "Clockwise", "implies": { "eq": ["rot", "R"] } }, { "label": "Counter-clockwise", "implies": { "eq": ["rot", "L"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "gx-size-stamp", "targets": ["size"], "question": "What displacement is stamped on the body?",
+    "howTo": "Read the two digits after the dash on the body casting, above the nameplate.",
+    "answers": [ { "label": "04", "implies": { "eq": ["size", "04"] } }, { "label": "08", "implies": { "eq": ["size", "08"] } }, { "label": "12", "implies": { "eq": ["size", "12"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "gx-shaft-end", "targets": ["shaft"], "question": "What shape is the drive end of the shaft?",
+    "howTo": "Look at the drive end: a keyway cut along a straight shaft, straight-sided splines, or a taper with a nut.",
+    "answers": [ { "label": "Keyed", "implies": { "eq": ["shaft", "K"] } }, { "label": "Splined", "implies": { "eq": ["shaft", "S"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "gx-port-flange", "targets": ["ports"], "question": "Are the port flange bolts metric or SAE?",
+    "howTo": "Gauge one flange bolt at the inlet port.",
+    "answers": [ { "label": "Metric", "implies": { "eq": ["ports", "M"] } }, { "label": "SAE", "implies": { "eq": ["ports", "S"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+]

@@ -39,7 +39,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 | `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
 | `apps/decoder` | The public decoder page (Sprint 3.1): entry + decode strip, grammars only, static Pages deploy. See `apps/decoder/CLAUDE.md` |
 | `data/families/<id>/` | One directory per (family, revision). See `data/families/CLAUDE.md` before authoring |
-| `tests/` | Engine tests: goldens (from `grammar.examples`), round-trip, constraints, narrowing, safety, facts |
+| `tests/` | Engine tests: goldens (from `grammar.examples`), round-trip, constraints, narrowing, safety, facts, paradigms, revisions |
 | `docs/` | Product and engineering docs, source audit, `diagrams.md`, `design/` (Claude Design handoff specs) |
 | `.design-sync/` | claude.ai/design sync inputs: `config.json`, `NOTES.md`, `conventions.md` are committed; the rest is transient |
 
@@ -50,6 +50,8 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 - A constraint is never silently accepted; violations block `status: "resolved"`.
 - A packet is never `resolved` while a `safetyCritical` position is a hole.
 - A BOM line whose predicate is `unknown` is never emitted; it goes to `undetermined`.
+- What `resolved` requires is the family's `repairParadigm`, never application code: `cartridgeKit` needs the kit
+  predicate decidable, `replaceUnit` needs every box the replacement code prints.
 - `validated` provenance requires `validatedBy` and `validatedAt`; `placeholder` renders visibly, never silently.
 - The evidence log is append-only; removal is a retraction entry (`{retracts: id}`), never a filter.
 

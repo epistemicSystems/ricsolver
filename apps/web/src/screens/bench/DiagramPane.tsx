@@ -3,7 +3,7 @@ import type { RepairPacket } from "@resolver/core/browser";
 import { Button, Diagram, DiagramThreeView, buildDiagramSvg } from "@resolver/ui";
 import type { LoadedFamily } from "../../data/families";
 import { features } from "../../lib/features";
-import { diagramItems, itemsForPositions, kitLed, optionalDiscriminator, partLabel, positionLabel, type BenchState } from "../../lib/view";
+import { diagramItems, itemsForPositions, kitLed, optionalDiscriminator, partLabel, positionLabel, unitLed, type BenchState } from "../../lib/view";
 
 export interface DiagramPaneProps {
   family: LoadedFamily;
@@ -36,7 +36,9 @@ export function DiagramPane({ family, packet, state, failedItems, selectedItem, 
   const showThree = threeAvailable && viewMode === "3d";
 
   const items = diagramItems(packet);
-  const markBar = state === "resolved" && !kitLed(bundle.family.repairParadigm);
+  // Marking failed parts needs a parts list: a kit-led packet orders the whole cartridge, and a
+  // replace-unit packet orders the whole unit.
+  const markBar = state === "resolved" && !kitLed(bundle.family.repairParadigm) && !unitLed(bundle.family.repairParadigm);
   const question = state === "resolving" ? (packet.next ?? optionalDiscriminator(bundle, packet)) : null;
 
   // 3D: the question's parts first, then the selected callout — as the prototype does.

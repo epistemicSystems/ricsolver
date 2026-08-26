@@ -1,0 +1,3 @@
+{ "familyId": "fixture-gx-1", "manufacturer": "Fixture", "series": "GX", "revision": "1",
+  "displayName": "Fixture GX /1 (synthetic test family)", "repairParadigm": "replaceUnit",
+  "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }

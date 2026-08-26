@@ -1,0 +1,18 @@
+[
+  { "id": "vx-rotation", "targets": ["rot"], "question": "Which way does the shaft turn viewed from the shaft end?",
+    "howTo": "Read the rotation arrow cast into the body, or turn the shaft by hand and watch which port pressurizes.",
+    "answers": [ { "label": "Clockwise", "implies": { "eq": ["rot", "R"] } }, { "label": "Counter-clockwise", "implies": { "eq": ["rot", "L"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "vx-ring-stamp", "targets": ["ring"], "question": "What number is stamped on the cam ring?",
+    "howTo": "Split the body and read the two digits stamped on the outer face of the cam ring.",
+    "answers": [ { "label": "06", "implies": { "eq": ["ring", "06"] } }, { "label": "12", "implies": { "eq": ["ring", "12"] } }, { "label": "17", "implies": { "eq": ["ring", "17"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "vx-shaft-end", "targets": ["shaft"], "question": "Is the shaft end keyed or splined?",
+    "howTo": "Look at the drive end: a keyway cut along the shaft, or straight-sided teeth around it.",
+    "answers": [ { "label": "Keyed", "implies": { "eq": ["shaft", "1"] } }, { "label": "Splined", "implies": { "eq": ["shaft", "2"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+  { "id": "vx-port-pattern", "targets": ["ports"], "question": "Are the port threads SAE or metric?",
+    "howTo": "Gauge the inlet port thread; SAE straight thread has a chamfered O-ring seat.",
+    "answers": [ { "label": "SAE", "implies": { "eq": ["ports", "S"] } }, { "label": "Metric", "implies": { "eq": ["ports", "M"] } } ],
+    "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }
+]

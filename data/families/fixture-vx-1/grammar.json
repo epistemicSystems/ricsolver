@@ -1,0 +1,26 @@
+{
+  "familyId": "fixture-vx-1", "version": "1", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"},
+  "positions": [
+    { "id": "type", "label": "Type", "tokens": [ { "value": "VX", "meaning": "Fixture vane pump", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "ring", "label": "Cartridge (ring size)", "separatorBefore": " ", "tokens": [
+      { "value": "06", "meaning": "6 gpm ring", "attrs": { "displacementCc": 22 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "12", "meaning": "12 gpm ring", "attrs": { "displacementCc": 44 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "17", "meaning": "17 gpm ring", "attrs": { "displacementCc": 62 }, "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "shaft", "label": "Shaft", "separatorBefore": "-", "tokens": [
+      { "value": "1", "meaning": "Keyed shaft", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "2", "meaning": "Splined shaft", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "ports", "label": "Ports", "tokens": [
+      { "value": "S", "meaning": "SAE ports", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "M", "meaning": "Metric ports", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "rev", "label": "Series revision", "separatorBefore": "/", "tokens": [
+      { "value": "1", "meaning": "Series 1", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] },
+    { "id": "rot", "label": "Rotation", "safetyCritical": true, "tokens": [
+      { "value": "R", "meaning": "Clockwise", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} },
+      { "value": "L", "meaning": "Counter-clockwise", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} } ] }
+  ],
+  "constraints": [],
+  "examples": [
+    { "code": "VX 06-1S/1R" }, { "code": "VX 12-2M/1L" }, { "code": "VX 17-1M/1R" }
+  ],
+  "canonical": { "ring": "displacementCc", "rot": "rotation" }
+}

@@ -2,8 +2,17 @@
 
 One directory per (family, revision): `familyId = manufacturer-series-revision`, e.g. `rexroth-a10vso-31`.
 A new revision is a new directory whose `family.json` declares `supersedes`; grammars are never edited to
-cover a new revision. `fixture-tiny` is the synthetic family every UI and engine test runs against — keep it
-tiny and never make it resemble a real part number.
+cover a new revision. `fixture-*` directories are synthetic families the tests run against — keep them tiny
+and never make them resemble a real part number. They are excluded from the public decoder bundle by the
+glob in `apps/decoder/src/data/families.ts`; the bench loads them like any other family.
+
+| Fixture | Paradigm | What it exists to test |
+|---|---|---|
+| `fixture-tiny` | `piecePart` | Every UI test, the round-trip property, constraints, the diagram model |
+| `fixture-vx-1` | `cartridgeKit` | Resolution stops when the *kit* predicate is decidable, with piece parts still holes |
+| `fixture-gx-1` → `fixture-gx-2` | `replaceUnit` | The replacement code is the packet; and a fake lineage with a controlled revision diff |
+
+`valveService` is carried by the real `rexroth-4we-6x`, so it has no fixture.
 
 ## Files
 

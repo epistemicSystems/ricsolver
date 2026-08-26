@@ -9,14 +9,21 @@ export interface BenchFamily {
   displayName: string;
   manufacturer: string;
   series: string;
-  revision: string;
+  /** Absent on a library family: it has no revision until a directory is curated for one. */
+  revision?: string;
   paradigm: RepairParadigm;
 }
 
-/** Library families not yet loaded on the bench, one per repair paradigm still missing (valveService arrived with rexroth-4we-6x); they sync from the library later. */
+/**
+ * Library families: audited in `docs/sources.md` with a public grammar, not yet curated into
+ * `data/families`. Every paradigm now has a family on the bench — `replaceUnit` and `cartridgeKit`
+ * arrived as fixtures with the paradigm suite — so what waits in the library is real work, in the
+ * order the plan takes it.
+ */
 const library: BenchFamily[] = [
-  { key: "lib-vx", familyId: null, displayName: "Fixture VX /1", manufacturer: "Fixture", series: "VX", revision: "1", paradigm: "cartridgeKit" },
-  { key: "lib-gx", familyId: null, displayName: "Fixture GX /2", manufacturer: "Fixture", series: "GX", revision: "2", paradigm: "replaceUnit" },
+  { key: "lib-vq", familyId: null, displayName: "Vickers VQ", manufacturer: "Vickers", series: "VQ", paradigm: "cartridgeKit" },
+  { key: "lib-d3w", familyId: null, displayName: "Parker D3W", manufacturer: "Parker", series: "D3W", paradigm: "valveService" },
+  { key: "lib-s90", familyId: null, displayName: "Danfoss Series 90", manufacturer: "Danfoss", series: "Series 90", paradigm: "piecePart" },
 ];
 
 export const benchFamilies: BenchFamily[] = [

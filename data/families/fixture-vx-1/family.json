@@ -1,0 +1,2 @@
+{ "familyId": "fixture-vx-1", "manufacturer": "Fixture", "series": "VX", "revision": "1",
+  "displayName": "Fixture VX /1 (synthetic test family)", "repairParadigm": "cartridgeKit", "provenance": {"sourceId":"fixture","locator":"synthetic","extractedBy":"human","validatedBy":"fixture","validatedAt":"2026-01-01T00:00:00Z","status":"validated"} }

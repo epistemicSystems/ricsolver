@@ -82,16 +82,28 @@ const genericNormalize = (s: string): string =>
 export function scoreRead(read: string, expected: string, bundle: FamilyBundle | null): Score {
   if (bundle) {
     const grammar = bundle.grammar;
-    const got = parse(grammar, read).ast;
-    const want = parse(grammar, expected).ast;
+    // Both sides parse as whole codes, so the comparison stays a comparison: what is being
+    // scored is the transcription, not how much of the plate the camera could see. A read that
+    // could not see the end of the code is recorded on its own row (`complete`) instead.
+    const got = parse(grammar, read);
+    const want = parse(grammar, expected);
     const wrongPositions: string[] = [];
     const holePositions: string[] = [];
     for (const p of grammar.positions) {
-      const g = got[p.id];
-      const w = want[p.id];
+      const g = got.ast[p.id];
+      const w = want.ast[p.id];
       if (!isDetermined(w)) continue; // the golden itself does not settle it; nothing to score
       if (!isDetermined(g)) holePositions.push(p.id);
       else if (g.token.value !== w.token.value) wrongPositions.push(p.id);
+    }
+    // Part of a code the grammar has no box for is invisible to a position-by-position
+    // comparison: `01-a10vso-45-so405` once scored exact on a read that dropped the `-SO405`
+    // its plate prints plainly. An SO number is the factory's record that the unit departs from
+    // the catalogue build, so losing it is a miss like any other.
+    if (got.unaccounted !== want.unaccounted) {
+      const sameShape = got.unaccounted.length === want.unaccounted.length;
+      const onlyQuestionMarks = sameShape && [...got.unaccounted].every((c, i) => c === "?" || c === want.unaccounted[i]);
+      (got.unaccounted === "" || onlyQuestionMarks ? holePositions : wrongPositions).push("$end");
     }
     return { verdict: wrongPositions.length > 0 ? "wrong" : holePositions.length > 0 ? "holes" : "exact", wrongPositions, holePositions };
   }
@@ -115,6 +127,8 @@ export interface ScoredRead extends Score {
   expected: string;
   read: string;
   confidence: number;
+  /** Whether the model could see the end of the code. Recorded, not scored — see `scoreRead`. */
+  complete: boolean;
   otherLines: string[];
   note: string | undefined;
   familyId: string | undefined;
@@ -165,8 +179,8 @@ export function markdownReport(rows: ScoredRead[], meta: { model: string; at: st
   const lines = [
     `Run ${meta.at} · model \`${meta.model}\` · ${meta.dir}`,
     "",
-    `| Photo | Family | Golden | Read | Conf. | Verdict | Notes |`,
-    `|---|---|---|---|---|---|---|`,
+    `| Photo | Family | Golden | Read | Conf. | End seen | Verdict | Notes |`,
+    `|---|---|---|---|---|---|---|---|`,
     ...rows.map((r) => {
       const detail =
         r.verdict === "wrong"
@@ -174,7 +188,7 @@ export function markdownReport(rows: ScoredRead[], meta: { model: string; at: st
           : r.verdict === "holes"
             ? `holes at ${r.holePositions.join(", ")}`
             : "";
-      return `| ${cell(r.file)} | ${r.familyId ?? "—"} | \`${cell(r.expected)}\` | \`${cell(r.read)}\` | ${r.confidence.toFixed(2)} | ${r.verdict} | ${cell([r.note, detail].filter(Boolean).join(" · "))} |`;
+      return `| ${cell(r.file)} | ${r.familyId ?? "—"} | \`${cell(r.expected)}\` | \`${cell(r.read)}\` | ${r.confidence.toFixed(2)} | ${r.complete ? "yes" : "**no**"} | ${r.verdict} | ${cell([r.note, detail].filter(Boolean).join(" · "))} |`;
     }),
     "",
     `**${s.total} photos — exact ${s.exact} (${pct(s.exact, s.total)}) · holes ${s.holes} (${pct(s.holes, s.total)}) · wrong ${s.wrong} (${pct(s.wrong, s.total)})**`,
@@ -266,6 +280,7 @@ async function main(argv: string[]): Promise<number> {
       expected: photo.code,
       read: result.read.text,
       confidence: result.read.confidence,
+      complete: result.read.complete,
       otherLines: result.read.otherLines,
       note: photo.note,
       familyId: photo.familyId,

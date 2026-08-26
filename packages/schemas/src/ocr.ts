@@ -39,6 +39,18 @@ export const OcrRead = z.object({
   /** The model's own confidence in the read, 0–1. Shown to the technician, never acted on. */
   confidence: z.number().min(0).max(1),
   /**
+   * Could the end of the code be seen? False when the plate runs off the frame, its tail is
+   * under paint, or the code wraps somewhere the photograph does not follow.
+   *
+   * This is an observation about the photograph, like `?` — not a judgement about the code. It
+   * matters because a grammar's optional boxes carry a "(without code)" token: on a whole code
+   * a box with nothing printed at it is *absent*, but on a clipped one it is merely unread, and
+   * settling it would claim a unit the photograph never showed. `Evidence.complete` carries the
+   * answer into `parse`, which leaves everything past the reading open for the resolver to ask
+   * about. The technician confirms it on the bench alongside the characters themselves.
+   */
+  complete: z.boolean(),
+  /**
    * Other legible lines on the plate — serial, date, patent, distributor stickers. Shown
    * as context so a serial number is never silently folded into the code.
    */

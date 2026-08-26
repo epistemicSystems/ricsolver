@@ -11,8 +11,8 @@ export interface EntryLeftProps {
   families: BenchFamily[];
   /** Shown under the family grid, e.g. when an unloaded family was picked. */
   note: string | null;
-  /** The confirmed read; `confidence` is the model's, or 1 where the technician corrected it. */
-  onUseCode: (text: string, confidence: number) => void;
+  /** The confirmed read; `confidence` is the model's, or 1 where the technician corrected it. `complete` is whether the end of the code was visible. */
+  onUseCode: (text: string, confidence: number, complete: boolean) => void;
   onPickFamily: (family: BenchFamily) => void;
 }
 
@@ -37,6 +37,9 @@ function NameplateReader({ onUseCode }: { onUseCode: EntryLeftProps["onUseCode"]
   const [phase, setPhase] = React.useState<NameplateCapturePhase>("idle");
   const [read, setRead] = React.useState<OcrRead | null>(null);
   const [text, setText] = React.useState("");
+  // Starts as what the read reported and is the technician's to correct — they can tilt the
+  // plate to the light and the photograph cannot.
+  const [complete, setComplete] = React.useState(true);
   const [error, setError] = React.useState<string | null>(null);
   const [preview, setPreview] = React.useState<string | null>(null);
   const fileRef = React.useRef<HTMLInputElement>(null);
@@ -51,6 +54,7 @@ function NameplateReader({ onUseCode }: { onUseCode: EntryLeftProps["onUseCode"]
     });
     setRead(null);
     setText("");
+    setComplete(true);
     setPhase("idle");
   }, []);
   React.useEffect(() => () => abortRef.current?.abort(), []);
@@ -67,6 +71,7 @@ function NameplateReader({ onUseCode }: { onUseCode: EntryLeftProps["onUseCode"]
       if (controller.signal.aborted) return;
       setRead(result);
       setText(result.text);
+      setComplete(result.complete);
       setPhase("confirm");
     } catch (e) {
       if (e instanceof DOMException && e.name === "AbortError") return;
@@ -94,16 +99,18 @@ function NameplateReader({ onUseCode }: { onUseCode: EntryLeftProps["onUseCode"]
         phase={phase}
         text={text}
         confidence={read?.confidence ?? null}
+        complete={complete}
+        onCompleteChange={setComplete}
         otherLines={read?.otherLines ?? []}
         error={error}
         viewfinder={preview ? <img src={preview} alt="The photographed nameplate" className="w-full" /> : undefined}
         onCapture={() => fileRef.current?.click()}
         onRetake={reset}
         onTextChange={setText}
-        onUse={(confirmed) => {
+        onUse={(confirmed, confirmedComplete) => {
           // A corrected read is the technician's own reading of the plate, so it carries
           // their certainty, not the model's.
-          onUseCode(confirmed, read && confirmed === read.text.trim() ? read.confidence : 1);
+          onUseCode(confirmed, read && confirmed === read.text.trim() ? read.confidence : 1, confirmedComplete);
           reset();
         }}
       />

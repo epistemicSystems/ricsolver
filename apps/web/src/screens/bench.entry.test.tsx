@@ -83,7 +83,7 @@ describe("bench: entry state (fixture-tiny)", () => {
 
     it("a confirmed nameplate read becomes OCR evidence with its confidence and starts resolving", async () => {
       const user = userEvent.setup();
-      const fetchMock = stubProxy({ text: "FX 45 ?/10-N", confidence: 0.82, otherLines: ["S/N 4471-2"] });
+      const fetchMock = stubProxy({ text: "FX 45 ?/10-N", confidence: 0.82, complete: true, otherLines: ["S/N 4471-2"] });
       renderAt("/");
 
       fireEvent.change(screen.getByLabelText("Nameplate photograph"), { target: { files: [jpeg()] } });
@@ -100,12 +100,12 @@ describe("bench: entry state (fixture-tiny)", () => {
       expect(await screen.findByText('Code "FX 45 ?/10-N" (nameplate photo)')).toBeInTheDocument();
       expect(screen.getByText("82%")).toBeInTheDocument();
       expect(pane("Resolving")).not.toBeNull();
-      expect(onlySession().evidence).toMatchObject([{ kind: "codeText", source: "ocr", confidence: 0.82, raw: "FX 45 ?/10-N" }]);
+      expect(onlySession().evidence).toMatchObject([{ kind: "codeText", source: "ocr", confidence: 0.82, raw: "FX 45 ?/10-N", complete: true }]);
     });
 
     it("a corrected read is the technician's own reading, at their certainty", async () => {
       const user = userEvent.setup();
-      stubProxy({ text: "FX 45 ?/10-N", confidence: 0.4, otherLines: [] });
+      stubProxy({ text: "FX 45 ?/10-N", confidence: 0.4, complete: true, otherLines: [] });
       renderAt("/");
       fireEvent.change(screen.getByLabelText("Nameplate photograph"), { target: { files: [jpeg()] } });
 
@@ -115,6 +115,33 @@ describe("bench: entry state (fixture-tiny)", () => {
       await user.click(screen.getByRole("button", { name: "Use this code" }));
 
       expect(onlySession().evidence).toMatchObject([{ kind: "codeText", source: "ocr", confidence: 1, raw: "FX 45 C1/10-N" }]);
+    });
+
+    it("a photograph that clipped the code carries that into the evidence, not a claim of absence", async () => {
+      const user = userEvent.setup();
+      // The model could not see the end of the code — the plate ran off the frame.
+      stubProxy({ text: "FX 45 C1/10-N", confidence: 0.7, complete: false, otherLines: [] });
+      renderAt("/");
+      fireEvent.change(screen.getByLabelText("Nameplate photograph"), { target: { files: [jpeg()] } });
+
+      await screen.findByRole("textbox", { name: /confirm or correct/ });
+      expect(screen.getByRole("checkbox")).not.toBeChecked();
+      await user.click(screen.getByRole("button", { name: "Use this code" }));
+
+      expect(onlySession().evidence).toMatchObject([{ kind: "codeText", source: "ocr", raw: "FX 45 C1/10-N", complete: false }]);
+    });
+
+    it("the technician can overrule the read and say the code does end there", async () => {
+      const user = userEvent.setup();
+      stubProxy({ text: "FX 45 C1/10-N", confidence: 0.7, complete: false, otherLines: [] });
+      renderAt("/");
+      fireEvent.change(screen.getByLabelText("Nameplate photograph"), { target: { files: [jpeg()] } });
+
+      await screen.findByRole("textbox", { name: /confirm or correct/ });
+      await user.click(screen.getByRole("checkbox"));
+      await user.click(screen.getByRole("button", { name: "Use this code" }));
+
+      expect(onlySession().evidence).toMatchObject([{ kind: "codeText", source: "ocr", raw: "FX 45 C1/10-N", complete: true }]);
     });
 
     it("an unreachable proxy leaves the bench working and says to type the code", async () => {

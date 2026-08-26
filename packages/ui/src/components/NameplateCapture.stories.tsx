@@ -35,3 +35,12 @@ export const LiveViewfinder: Story = {
     viewfinder: <div className="flex h-[300px] w-full items-center justify-center bg-muted font-mono text-xs text-muted-foreground">camera stream mounts here</div>,
   },
 };
+
+/**
+ * The photograph clipped the code — the plate ran off the frame, or paint covers the tail. The box
+ * comes up unchecked, and everything after the last character read stays a hole for the resolver
+ * to ask about rather than settling on "(without code)".
+ */
+export const ClippedCode: Story = {
+  args: { phase: "confirm", text: "4WE 6 E6X/EG24N9K4", confidence: 0.64, complete: false, onCompleteChange: fn() },
+};

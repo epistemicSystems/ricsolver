@@ -38,7 +38,7 @@ function fakeTransport(...responses: string[]): OcrTransport & { calls: Attempt[
   };
 }
 
-const goodRead = JSON.stringify({ text: "FX 45 ?/10-N", confidence: 0.82, otherLines: ["S/N 4471-2"] });
+const goodRead = JSON.stringify({ text: "FX 45 ?/10-N", confidence: 0.82, complete: true, otherLines: ["S/N 4471-2"] });
 
 describe("ocr proxy: the gate", () => {
   it("reads a nameplate and returns the validated read", async () => {
@@ -46,7 +46,7 @@ describe("ocr proxy: the gate", () => {
     const handler = createOcrHandler({ transport });
     const res = await handler(post({ image: IMAGE }));
     expect(res.status).toBe(200);
-    expect(await res.json()).toEqual({ text: "FX 45 ?/10-N", confidence: 0.82, otherLines: ["S/N 4471-2"] });
+    expect(await res.json()).toEqual({ text: "FX 45 ?/10-N", confidence: 0.82, complete: true, otherLines: ["S/N 4471-2"] });
   });
 
   it("refuses anything that is not a POSTed OcrRequest, without calling the model", async () => {
@@ -235,9 +235,9 @@ describe("read scoring: wrong is not the same as not done", () => {
 
   it("the report separates the three verdicts and counts what never put a wrong value in a packet", () => {
     const rows: ScoredRead[] = [
-      { file: "1.jpg", expected: "AA", read: "AA", confidence: 0.9, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "exact", wrongPositions: [], holePositions: [] },
-      { file: "2.jpg", expected: "AA", read: "A?", confidence: 0.5, otherLines: [], note: "glare", familyId: undefined, attempts: 1, verdict: "holes", wrongPositions: [], holePositions: ["char 2"] },
-      { file: "3.jpg", expected: "AA", read: "AB", confidence: 0.7, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "wrong", wrongPositions: ["char 2"], holePositions: [] },
+      { file: "1.jpg", expected: "AA", read: "AA", confidence: 0.9, complete: true, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "exact", wrongPositions: [], holePositions: [] },
+      { file: "2.jpg", expected: "AA", read: "A?", confidence: 0.5, complete: true, otherLines: [], note: "glare", familyId: undefined, attempts: 1, verdict: "holes", wrongPositions: [], holePositions: ["char 2"] },
+      { file: "3.jpg", expected: "AA", read: "AB", confidence: 0.7, complete: true, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "wrong", wrongPositions: ["char 2"], holePositions: [] },
     ];
     expect(summarize(rows)).toEqual({ total: 3, exact: 1, holes: 1, wrong: 1, safe: 2 });
     const md = markdownReport(rows, { model: "claude-opus-5", at: "2026-08-26", dir: "/photos" });
@@ -250,7 +250,7 @@ describe("read scoring: wrong is not the same as not done", () => {
     // A plate whose code wraps is transcribed as it appears, newline and all. Left raw, that
     // newline ends the row early and splits the table in two.
     const rows: ScoredRead[] = [
-      { file: "1.jpg", expected: "A10VSO100 DFR1/31R-PPA12N00", read: "A10VS?100 DFR1/31R-\nPPA12N00", confidence: 0.5, otherLines: [], note: "code wraps | two lines", familyId: "rexroth-a10vso-31", attempts: 1, verdict: "holes", wrongPositions: [], holePositions: ["mode"] },
+      { file: "1.jpg", expected: "A10VSO100 DFR1/31R-PPA12N00", read: "A10VS?100 DFR1/31R-\nPPA12N00", confidence: 0.5, complete: true, otherLines: [], note: "code wraps | two lines", familyId: "rexroth-a10vso-31", attempts: 1, verdict: "holes", wrongPositions: [], holePositions: ["mode"] },
     ];
     const md = markdownReport(rows, { model: "claude-opus-5", at: "2026-08-26", dir: "/photos" });
     const body = md.split("\n").filter((l) => l.startsWith("| 1.jpg"));
@@ -262,7 +262,7 @@ describe("read scoring: wrong is not the same as not done", () => {
 
   it("a photograph that produced no read is reported apart from the three verdicts", () => {
     const rows: ScoredRead[] = [
-      { file: "1.jpg", expected: "AA", read: "AA", confidence: 0.9, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "exact", wrongPositions: [], holePositions: [] },
+      { file: "1.jpg", expected: "AA", read: "AA", confidence: 0.9, complete: true, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "exact", wrongPositions: [], holePositions: [] },
     ];
     const md = markdownReport(rows, { model: "claude-opus-5", at: "2026-08-26", dir: "/photos" }, [
       { file: "9.jpg", note: "thumb over the plate", error: "the model did not return a valid read in 2 attempts" },

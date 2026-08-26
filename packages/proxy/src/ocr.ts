@@ -40,11 +40,12 @@ Rules, in order of importance:
 4. Distinguish characters that the plate itself distinguishes only by shape (0/O, 1/I, 5/S, 8/B, 2/Z) only when the photograph settles it; otherwise "?".
 5. Put every other legible line — serial number, date code, displacement, pressure rating, patent, distributor sticker — in otherLines, one entry per line, transcribed the same way. Never fold a serial number into the code.
 6. If no code-like line is legible at all, return "?" as the text with confidence 0 and put whatever you could read in otherLines.
+7. complete answers one question about the photograph: can you see where the code ends? Set it false if the code runs off the edge of the frame or the plate, if its tail is under paint, dirt, or a sticker, or if it wraps to a line the photograph does not show — even when what you did read looks like a whole code. Set it true only when you can see that the code ends where your transcription ends. This is an observation about the photograph, like "?", not a judgement about the code: never reason from what a complete code of this kind would look like.
 
 confidence is your own probability, 0 to 1, that text is character-for-character correct as printed. A "?" you are sure about does not lower it; a character you had to lean on does.
 
 Reply with one JSON object and nothing else:
-{"text": "<the code as printed>", "confidence": <0-1>, "otherLines": ["<other legible lines>"]}`;
+{"text": "<the code as printed>", "confidence": <0-1>, "complete": <true if you can see the code end, false otherwise>, "otherLines": ["<other legible lines>"]}`;
 
 const repairMessage = (errors: string[]): string =>
   [

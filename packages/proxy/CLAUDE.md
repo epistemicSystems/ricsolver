@@ -28,6 +28,12 @@ the bench works: `VITE_OCR_URL` is unset, the camera card never renders, the cod
 The wire contract is `packages/schemas/src/ocr.ts` (`OcrRequest`, `OcrRead`, `OcrFailure`) — the
 bench, the proxy, and the eval all validate against those, so no side can drift.
 
+An `OcrRead` carries two observations about the photograph beside the text: `confidence`, and
+`complete` — could the end of the code be seen? Both are the model reporting what it saw, never
+judging what the code is. `complete` becomes `Evidence.complete`, which stops `parse` settling an
+optional box on "(without code)" when the box was merely never read (see the truncation finding in
+`docs/ocr-accuracy.md`). The technician confirms it on the bench alongside the characters.
+
 ## Rules
 
 - **Relative imports carry `.ts` suffixes** (unlike every package but `core`, which uses `.js`).

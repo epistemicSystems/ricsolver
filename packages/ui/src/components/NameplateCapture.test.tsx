@@ -24,9 +24,33 @@ describe("NameplateCapture", () => {
     await user.type(screen.getByRole("textbox"), "M");
     expect(onTextChange).toHaveBeenCalled();
     await user.click(screen.getByRole("button", { name: "Use this code" }));
-    expect(onUse).toHaveBeenCalledWith("FX 45 ?/10-N");
+    expect(onUse).toHaveBeenCalledWith("FX 45 ?/10-N", true);
     await user.click(screen.getByRole("button", { name: "Retake" }));
     expect(onRetake).toHaveBeenCalledTimes(1);
+  });
+
+  it("carries the extent of the read: the technician says whether the code ends where the text does", async () => {
+    const user = userEvent.setup();
+    const onUse = vi.fn();
+    const onCompleteChange = vi.fn();
+    // A clipped photograph: the model could not see the end, so the box comes up unchecked and
+    // the card says what that costs.
+    const { rerender } = render(
+      <NameplateCapture phase="confirm" text="4WE 6 E6X/EG24N9K4" complete={false} onUse={onUse} onCompleteChange={onCompleteChange} />,
+    );
+    const box = screen.getByRole("checkbox");
+    expect(box).not.toBeChecked();
+    expect(screen.getByText(/Positions after the last character read will stay open/)).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Use this code" }));
+    expect(onUse).toHaveBeenCalledWith("4WE 6 E6X/EG24N9K4", false);
+
+    // The technician has the plate in their hand and can overrule it.
+    await user.click(box);
+    expect(onCompleteChange).toHaveBeenCalledWith(true);
+    rerender(<NameplateCapture phase="confirm" text="4WE 6 E6X/EG24N9K4" complete onUse={onUse} onCompleteChange={onCompleteChange} />);
+    expect(screen.getByRole("checkbox")).toBeChecked();
+    await user.click(screen.getByRole("button", { name: "Use this code" }));
+    expect(onUse).toHaveBeenLastCalledWith("4WE 6 E6X/EG24N9K4", true);
   });
 
   it("cannot use an empty read", () => {

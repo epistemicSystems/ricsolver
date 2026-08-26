@@ -93,8 +93,12 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
   };
 
   const submitCode = (code: string) => add(codeEvidence(newId(), code));
-  /** A confirmed nameplate read: the photo is how it arrived, the confidence is what to distrust. */
-  const useOcr = (text: string, confidence: number) => add({ ...codeEvidence(newId(), text, "ocr"), confidence });
+  /**
+   * A confirmed nameplate read: the photo is how it arrived, the confidence is what to distrust,
+   * and `complete` is whether the technician could see where the code ends. A photograph that
+   * clipped the tail settles nothing past it — see `Evidence.complete`.
+   */
+  const useOcr = (text: string, confidence: number, complete: boolean) => add({ ...codeEvidence(newId(), text, "ocr", complete), confidence });
   const pickFamily = (f: BenchFamily) => {
     if (!f.familyId) {
       setNote(`Only ${families.map((x) => x.bundle.family.displayName).join(", ")} is loaded on this bench — other families sync from the library.`);

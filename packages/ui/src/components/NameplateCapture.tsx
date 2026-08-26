@@ -13,6 +13,13 @@ export interface NameplateCaptureProps {
   text?: string;
   /** OCR confidence 0–1, shown so the technician knows how much to distrust the read. */
   confidence?: number | null;
+  /**
+   * Whether the end of the code is visible. Starts as what the read reported and is the
+   * technician's to correct: they can tilt the plate to the light, and the photograph cannot.
+   * Unchecked, every position after the last character read stays open and the resolver asks.
+   */
+  complete?: boolean;
+  onCompleteChange?: (complete: boolean) => void;
   /** Other lines the photo showed — serial, date code, sticker. Context only; never evidence. */
   otherLines?: string[];
   /** What went wrong with the last attempt. The card stays usable; the code can be typed instead. */
@@ -25,8 +32,8 @@ export interface NameplateCaptureProps {
   title?: string;
   onCapture?: () => void;
   onTextChange?: (text: string) => void;
-  /** Called with the confirmed text; the app turns it into `codeText` evidence with `source: "ocr"`. */
-  onUse?: (text: string) => void;
+  /** Called with the confirmed text and extent; the app turns it into `codeText` evidence with `source: "ocr"`. */
+  onUse?: (text: string, complete: boolean) => void;
   /** Back to the viewfinder. During `reading` this is the cancel. */
   onRetake?: () => void;
   className?: string;
@@ -47,6 +54,8 @@ export function NameplateCapture({
   phase,
   text = "",
   confidence,
+  complete = true,
+  onCompleteChange,
   otherLines,
   error,
   viewfinder,
@@ -94,7 +103,7 @@ export function NameplateCapture({
           className="space-y-2"
           onSubmit={(e) => {
             e.preventDefault();
-            if (text.trim()) onUse?.(text.trim());
+            if (text.trim()) onUse?.(text.trim(), complete);
           }}
         >
           <label htmlFor={id} className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
@@ -104,6 +113,18 @@ export function NameplateCapture({
           <p className="font-mono text-xs text-muted-foreground">
             {confidence != null ? `OCR confidence ${confidence.toFixed(2)} — ` : ""}unreadable characters stay as ?; the resolver asks about them.
           </p>
+          <label className="flex items-start gap-2 text-xs text-muted-foreground">
+            <input
+              type="checkbox"
+              className="mt-0.5"
+              checked={complete}
+              onChange={(e) => onCompleteChange?.(e.target.checked)}
+            />
+            <span>
+              The code ends here — nothing is cut off by the edge of the plate, the edge of the photo, or paint.
+              {!complete && " Positions after the last character read will stay open, and the resolver will ask about them."}
+            </span>
+          </label>
           {otherLines && otherLines.length > 0 && (
             <div className="space-y-1">
               <p className="text-xs text-muted-foreground">Also on the plate — not part of the code:</p>

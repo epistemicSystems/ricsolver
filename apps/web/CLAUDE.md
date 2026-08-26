@@ -23,6 +23,8 @@ evidence walks the bench backwards through the same frame. Spec: `docs/design/be
 
 - Nothing in a resolution path may import `src/lib/ocr.ts`. A model read is an input to the evidence log like a
   typed code; a corrected read carries the technician's certainty (confidence 1), an unedited one the model's.
+  The confirm card also asks whether the code was clipped: unchecked, the evidence carries `complete: false` and
+  every position after the last character read stays a hole instead of settling on "(without code)".
 - All resolution state comes from `@resolver/core`: `resolve(bundle, evidence)` → packet → view-models. Never re-derive parsing, domains, or BOM logic in the app.
 - Retraction appends `{retracts: id}`; nothing is ever removed from `evidence`.
 - **Only allow-listed classes.** The app runs no Tailwind; `@resolver/ui/style.css` is the whole stylesheet. Write `className` as string literals from `packages/ui/README.md`'s table — `src/allowlist.test.tsx` fails on anything else, including computed classNames and `cn()`.

@@ -83,22 +83,31 @@ export type Family = z.infer<typeof Family>;
 export const AttrValue = z.union([z.string(), z.number(), z.boolean()]);
 
 export const Token = z.object({
-  value: z.string().min(1), // literal as printed in the code
+  // Literal as printed in the code. "" is legal only on an optional position: the
+  // "(without code)" row of a type-code table, so that absence is a value with its own
+  // meaning and provenance rather than a hole.
+  value: z.string(),
   meaning: z.string().min(1),
   attrs: z.record(AttrValue).default({}),
   provenance: Provenance,
 });
 export type Token = z.infer<typeof Token>;
 
-export const Position = z.object({
-  id: PositionId,
-  label: z.string().min(1),
-  separatorBefore: z.string().default(""),
-  optional: z.boolean().default(false),
-  safetyCritical: z.boolean().default(false),
-  matching: z.enum(["exact", "longest"]).default("longest"),
-  tokens: z.array(Token).min(1),
-});
+export const Position = z
+  .object({
+    id: PositionId,
+    label: z.string().min(1),
+    separatorBefore: z.string().default(""),
+    optional: z.boolean().default(false),
+    safetyCritical: z.boolean().default(false),
+    matching: z.enum(["exact", "longest"]).default("longest"),
+    tokens: z.array(Token).min(1),
+  })
+  .superRefine((p, ctx) => {
+    if (p.tokens.some((t) => t.value === "") && !p.optional) {
+      ctx.addIssue({ code: "custom", message: `position ${p.id}: an empty-valued ("absent") token requires optional: true` });
+    }
+  });
 export type Position = z.infer<typeof Position>;
 
 export const Constraint = z.object({

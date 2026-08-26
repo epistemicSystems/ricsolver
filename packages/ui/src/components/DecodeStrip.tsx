@@ -17,7 +17,7 @@ export interface DecodeSegment {
   label: string;
   /** Separator printed before this position in the code, e.g. "/" or "-". */
   separatorBefore?: string;
-  /** The determined token value. Null or absent means the position is a hole. */
+  /** The determined token value. Null or absent means the position is a hole; "" is a determined "(without code)" token, drawn as a dash. */
   value?: string | null;
   /** Human-readable meaning of the determined token. */
   meaning?: string | null;
@@ -90,7 +90,7 @@ function Segment({ segment: s, onPick, showLabel, size }: { segment: DecodeSegme
   if (determined) {
     chip = (
       <span className={cn(chipBase, "border-border bg-card text-foreground")} title={s.meaning ?? undefined}>
-        {s.value}
+        {s.value === "" ? "—" : s.value}
       </span>
     );
   } else {

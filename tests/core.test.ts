@@ -4,6 +4,7 @@ import {
   isDetermined, loadAllFamilies, loadFamily, narrow, openAst, parse, print, provenanceOf, resolve,
 } from "@resolver/core";
 import type { Ast } from "@resolver/core";
+import { Grammar as GrammarSchema } from "@resolver/schemas";
 import type { Evidence, FamilyBundle, Grammar } from "@resolver/schemas";
 
 const families = loadAllFamilies("data/families");
@@ -237,5 +238,65 @@ describe("fact store", () => {
 describe("schema gates", () => {
   it("candidateCount on the open AST is the product of domains", () => {
     expect(candidateCount(openAst(fx.grammar))).toBe(72);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Optional positions whose absence is a value. A type-code row printed "(without code)"
+// is a token with value "": absent is determined, with its own meaning and provenance,
+// never a hole that multiplies the candidate count (a Rexroth version prefix, a
+// connector suffix). A position that is merely unprinted — meaning unknown — stays a hole.
+// ---------------------------------------------------------------------------
+const prov = fx.grammar.provenance;
+const tok = (value: string, meaning: string) => ({ value, meaning, attrs: {}, provenance: prov });
+const absentGrammar: Grammar = GrammarSchema.parse({
+  familyId: "fixture-absent", version: "1", provenance: prov,
+  positions: [
+    { id: "version", label: "Version", optional: true, tokens: [tok("", "Standard version (without code)"), tok("E", "HF fluids"), tok("H", "High-speed")] },
+    { id: "unit", label: "Unit", tokens: [tok("FX", "Fixture")] },
+    { id: "size", label: "Size", separatorBefore: " ", tokens: [tok("10", "10 cc"), tok("20", "20 cc")] },
+    { id: "rot", label: "Rotation", separatorBefore: "/", tokens: [tok("R", "cw"), tok("L", "ccw")] },
+    { id: "connector", label: "Connector", optional: true, tokens: [tok("", "Without connector (no code)"), tok("H", "Hirschmann")] },
+  ],
+  examples: [{ code: "FX 10/R" }, { code: "EFX 20/LH" }],
+});
+const valueOf = (s: Ast[string] | undefined): string | null => (s && isDetermined(s) ? s.token.value : null);
+
+describe("absent-as-value optional positions", () => {
+  it("a code without the optional prefix and suffix is fully determined: one candidate, not four", () => {
+    const r = parse(absentGrammar, "FX 10/R");
+    expect(r.diagnostics).toEqual([]);
+    expect(valueOf(r.ast.version)).toBe("");
+    expect(valueOf(r.ast.connector)).toBe("");
+    expect(candidateCount(r.ast)).toBe(1);
+    expect(print(absentGrammar, r.ast)).toEqual({ code: "FX 10/R" });
+  });
+  it("a printed token wins over the empty one, at either end", () => {
+    const r = parse(absentGrammar, "EFX 20/LH");
+    expect(r.diagnostics).toEqual([]);
+    expect(valueOf(r.ast.version)).toBe("E");
+    expect(valueOf(r.ast.connector)).toBe("H");
+    expect(print(absentGrammar, r.ast)).toEqual({ code: "EFX 20/LH" });
+  });
+  it("truncated input leaves the trailing optional position a hole — absence is not assumed", () => {
+    const r = parse(absentGrammar, "FX 10");
+    expect(r.diagnostics.map((d) => d.position)).toEqual(["rot"]);
+    expect(isDetermined(r.ast.connector)).toBe(false);
+    expect(valueOf(r.ast.version)).toBe("");
+  });
+  it("narrowing keeps absence in the open domain and collapses it on a code", () => {
+    expect(candidateCount(openAst(absentGrammar))).toBe(3 * 1 * 2 * 2 * 2);
+    const { ast } = narrow(absentGrammar, [codeEvidence("e1", "FX 10/R")]);
+    expect(candidateCount(ast)).toBe(1);
+    expect(resolve({ ...fx, family: { ...fx.family, familyId: "fixture-absent" }, grammar: absentGrammar, bom: [], kits: [], procedures: [], discriminators: [] }, [codeEvidence("e1", "FX 10/R")]).candidateCount).toBe(1);
+  });
+  it("typographic dashes normalize to the nameplate's hyphen-minus", () => {
+    const r = parse(fx.grammar, "FX 10 A/10R\u2013N");
+    expect(r.diagnostics).toEqual([]);
+    expect(r.normalized).toBe("FX 10 A/10R-N");
+  });
+  it("the schema refuses an empty token on a non-optional position", () => {
+    const bad = { ...absentGrammar, positions: absentGrammar.positions.map((p) => (p.id === "version" ? { ...p, optional: false } : p)) };
+    expect(GrammarSchema.safeParse(bad).success).toBe(false);
   });
 });

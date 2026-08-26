@@ -11,7 +11,7 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 
 | familyId | Family | Grammar doc (edition) | G | P | L | X | Paradigm | Human verified |
 |---|---|---|---|---|---|---|---|---|
-| rexroth-a10vso-31 | Bosch Rexroth A10VSO series 31 | RE 92711 / 2021-05-17 (RE-A 92711 04.2017 Americas) | id-only | id-only (RE 92701-01-B install only; no public teardown) | gated (spc portal) → self | self | piecePart | |
+| rexroth-a10vso-31 | Bosch Rexroth A10VSO series 31 | **RE 92711 / 2026-03-02** (replaces 2025-11-14; sizes 18–100, size 140 moved to RE 92714). RE-A 92711 (Americas) still to be diffed | **public** (owner retrieved the on-domain PDF from the Rexroth Media Directory, 2026-08-25) | id-only (RE 92701-01-B install only; no public teardown) | gated (spc portal) → self | self | piecePart | grammar curated from the 2026-03-02 edition via `pipeline:extract-grammar` (2026-08-25); rows await `/review/rexroth-a10vso-31`; BOM empty (gated) |
 | rexroth-4we-6x | Bosch Rexroth 4WE 6, series 6X | RE 23178 / 2013-06 (older RA 23178/04.04) | id-only | — (serviced by replacement) | gated; complete-valve material nos. in datasheet | self | valveService | |
 | danfoss-charlynn-2000-{003,004,005} | Char-Lynn 2000 series Geroler motors | BC453983407117en-000104 (LSHT guide) | public | public (in parts list) | **public** AX456267232683en-000101, design codes 003/004/005 | — | piecePart | **validated 2026-08-25** — sources confirmed and every row accepted through the review flow; curated from both on-domain PDFs by `pnpm pipeline:charlynn-2000` (regeneration keeps validation on unchanged rows) |
 | danfoss-charlynn-4000 | Char-Lynn 4000 series | same guide | public | public | **public** AX439462038017en-000101 | — | piecePart | |
@@ -40,7 +40,7 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 
 ## Open items (human, ~1 hour)
 
-1. Retrieve RE 92711 (2021-05-17) and RE-A 92711 from the Rexroth Media Directory; record media-ID URLs; diff the two ordering-code tables.
+1. ~~Retrieve RE 92711 from the Rexroth Media Directory~~ (2026-03-02 edition in hand 2026-08-25; media-ID URL still to be recorded in `data/families/rexroth-a10vso-31/sources/README.md`). Still open: RE-A 92711; diff the two ordering-code tables — the PRD's example code is legal only under RE-A (port 12 on size 71, P seals without E).
 2. Confirm on-domain copy of RE 23178.
 3. ~~Open each `public` URL above once and fill "Human verified".~~ Owner confirmed the pass 2026-08-25; the Char-Lynn row is filled, the remaining rows get their column entry when their family is curated.
 4. The audit's TL;DR associates RE 92714 with both "A10VSO series 32" and "A4VG"; the table says A10VSO series 32. Resolve by opening RE 92714.

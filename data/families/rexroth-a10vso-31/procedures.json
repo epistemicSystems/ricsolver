@@ -1,0 +1,103 @@
+[
+  {
+    "id": "installation-instructions",
+    "title": "Installation instructions — filling and air bleeding, installation positions 1 to 9, drain ports L/L1",
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "pp. 43–45, Installation instructions",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE92711-2026-03-02",
+      "locator": "pp. 43–45, Installation instructions",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "project-planning-notes",
+    "title": "Project planning notes",
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "p. 46, Project planning notes",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE92711-2026-03-02",
+      "locator": "p. 46, Project planning notes",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "safety-instructions",
+    "title": "Safety instructions",
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "p. 47, Safety instructions",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE92711-2026-03-02",
+      "locator": "p. 47, Safety instructions",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "operating-instructions-92701-01-b",
+    "title": "Operating instructions — Axial piston variable pump A10VO, A10VSO series 31 (Bosch Rexroth document 92701-01-B)",
+    "sourceId": "RE92701-01-B",
+    "locator": "whole document; referenced from RE 92711/2026-03-02 p. 48, Related documentation",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE92711-2026-03-02",
+      "locator": "p. 48, Related documentation, Operating instructions, document number 92701-01-B",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "solenoid-connector",
+    "title": "Connector for solenoids — HIRSCHMANN DIN EN 175 301-803-A / ISO 4400: fixing screw M3 (0.5 Nm), cable gland M16x1.5 (1.5 to 2.5 Nm), turning the solenoid body",
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "p. 42, Connector for solenoids",
+    "appliesWhen": {
+      "in": [
+        "control",
+        [
+          "ED72",
+          "ER72"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "RE92711-2026-03-02",
+      "locator": "p. 42, Connector for solenoids; p. 2, type code box 05: ED72 and ER72 are the electric controls (U = 24 V)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "through-drive-spacer",
+    "title": "Through drive — remove the spacer before installing the 2nd pump and before commissioning; through drives are plugged with a non-pressure-resistant cover",
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "p. 41, Combination pumps, Notice",
+    "appliesWhen": {
+      "not": {
+        "eq": [
+          "throughdrive",
+          "N00"
+        ]
+      }
+    },
+    "provenance": {
+      "sourceId": "RE92711-2026-03-02",
+      "locator": "p. 41, Combination pumps A10VSO + A10VSO, Notice; p. 3, type code box 12: N00 = without through drive",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

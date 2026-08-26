@@ -45,4 +45,5 @@ conventions (position ids, attr spellings) — never values.
 
 - Position ids (`size`, `control`, `rot`, `seals`…) are the namespace every predicate references; renaming one is a migration.
 - Mark `safetyCritical` positions (rotation, spool symbol): the resolver refuses a packet while they are holes.
+- A type-code row printed "(without code)" is a token with `value: ""` on an `optional: true` position: absence is a determined value with its own meaning and provenance, never a hole. A position that is merely sometimes unprinted, meaning unknown, stays `optional` without an empty token.
 - Token `attrs` hold physical values (`displacementCc: 71`) so `attr` predicates and the v2 transpile can read them.

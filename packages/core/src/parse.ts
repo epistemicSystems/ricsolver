@@ -9,17 +9,25 @@ export type Diagnostic = {
 };
 
 export function normalize(grammar: Grammar, code: string): string {
-  let s = code.trim();
+  // Datasheets print typographic dashes ("–") where nameplates and typists use "-".
+  let s = code.trim().replace(/[\u2010-\u2015\u2212]/g, "-");
   if (grammar.normalize.uppercase) s = s.toUpperCase();
   if (grammar.normalize.collapseWhitespace) s = s.replace(/\s+/g, " ");
   return s;
 }
 
+/**
+ * Longest match by default. An optional position may carry one empty-valued token — the
+ * "(without code)" row of a type-code table — which matches anywhere and therefore wins only
+ * when no printed token does: absence is then a determined value, not a hole.
+ */
 function matchToken(p: Position, s: string, i: number): Token | null {
   const cands = p.tokens.filter((t) => s.startsWith(t.value, i));
   if (cands.length === 0) return null;
-  if (p.matching === "exact") return cands[0]!;
-  return cands.reduce((a, b) => (b.value.length > a.value.length ? b : a));
+  const printed = cands.filter((t) => t.value !== "");
+  if (printed.length === 0) return cands[0]!;
+  if (p.matching === "exact") return printed[0]!;
+  return printed.reduce((a, b) => (b.value.length > a.value.length ? b : a));
 }
 
 /**
@@ -32,6 +40,9 @@ export function parse(grammar: Grammar, code: string): { ast: Ast; diagnostics: 
   const ast: Ast = {};
   const diagnostics: Diagnostic[] = [];
   let i = 0;
+  // Set once a required position ran off the end of the input: from there on an empty
+  // "absent" token is indistinguishable from truncation and must stay a hole.
+  let truncated = false;
   const positions = grammar.positions;
 
   for (let k = 0; k < positions.length; k++) {
@@ -46,7 +57,7 @@ export function parse(grammar: Grammar, code: string): { ast: Ast; diagnostics: 
     }
 
     const tok = matchToken(p, s, j);
-    if (tok) {
+    if (tok && !(tok.value === "" && truncated)) {
       ast[p.id] = { token: tok };
       i = j + tok.value.length;
       continue;
@@ -54,6 +65,7 @@ export function parse(grammar: Grammar, code: string): { ast: Ast; diagnostics: 
     ast[p.id] = { hole: true, domain: [...p.tokens] };
     if (p.optional) continue;
     if (j >= s.length) {
+      truncated = true;
       diagnostics.push({ position: p.id, offset: j, message: `missing ${p.label}`, legal: p.tokens.map((t) => t.value) });
       continue;
     }
@@ -83,6 +95,7 @@ export function print(grammar: Grammar, ast: Ast): { code: string } | { error: "
   for (const p of grammar.positions) {
     const s = ast[p.id];
     if (!isDetermined(s)) continue;
+    if (s.token.value === "") continue; // absent: nothing is printed, not even the separator
     out += p.separatorBefore + s.token.value;
   }
   return { code: out };

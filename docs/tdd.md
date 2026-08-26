@@ -122,7 +122,7 @@ Position = {
   id: string;                          // "size", "control", "seals" — stable, used by predicates
   label: string;
   separatorBefore?: string;            // " ", "/", "-", "" 
-  optional?: boolean;
+  optional?: boolean;                  // may be absent; a "(without code)" row is a token with value "" — absence as a value
   safetyCritical?: boolean;            // must be determined before any packet is issued
   tokens: Token[];
   matching?: "exact" | "longest";      // default "longest" to handle multi-char tokens

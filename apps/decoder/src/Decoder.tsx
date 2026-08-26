@@ -28,14 +28,19 @@ const CONCIERGE_EMAIL = (import.meta.env.VITE_CONCIERGE_EMAIL as string | undefi
 const CAPTURE_URL = (import.meta.env.VITE_CAPTURE_URL as string | undefined) ?? "";
 
 /** Route a typed code to the family it belongs to — same rule as the bench (apps/web lib/route.ts):
- * the grammar that determines the largest share of its positions, then fewest diagnostics, then a
+ * the grammar that determines the largest share of its positions from printed tokens (an absent
+ * "(without code)" token matches anything and so counts for nothing), then fewest diagnostics, then a
  * current (non-superseded) revision. */
 function familyForCode(code: string): DecoderFamily | undefined {
   let best: { family: DecoderFamily; determined: number; diagnostics: number } | undefined;
   for (const family of families) {
     const { ast, diagnostics } = parse(family.grammar, code);
     const positions = family.grammar.positions;
-    const determined = positions.filter((p) => isDetermined(ast[p.id])).length / positions.length;
+    const determined =
+      positions.filter((p) => {
+        const slot = ast[p.id];
+        return isDetermined(slot) && slot.token.value !== "";
+      }).length / positions.length;
     const current = currentFamilies.includes(family);
     const better =
       !best ||

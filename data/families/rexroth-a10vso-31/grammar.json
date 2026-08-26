@@ -1,0 +1,1250 @@
+{
+  "familyId": "rexroth-a10vso-31",
+  "version": "1",
+  "provenance": {
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "p. 2-3, type code, boxes 01-13; size displacements from p. 7, Technical data, standard unit; order example from p. 41, Combination pumps A10VSO + A10VSO",
+    "extractedBy": "model",
+    "status": "draft"
+  },
+  "normalize": {
+    "uppercase": true,
+    "collapseWhitespace": true
+  },
+  "positions": [
+    {
+      "id": "version",
+      "label": "Version",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Standard version for mineral oil (without code)",
+          "attrs": {
+            "fluid": "mineral"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 01 Version, row Standard version for mineral oil (without code)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "E",
+          "meaning": "HFA, HFB, HFC hydraulic fluid",
+          "attrs": {
+            "fluid": "hf"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 01 Version, row HFA, HFB, HFC hydraulic fluid",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H",
+          "meaning": "High-speed version (external dimensions are not affected by this option)",
+          "attrs": {
+            "highSpeed": true
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 01 Version, row High-speed version",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit",
+      "label": "Axial piston unit",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "A10VS",
+          "meaning": "Swashplate design, variable, nominal pressure 280 bar, maximum pressure 350 bar",
+          "attrs": {
+            "design": "swashplate",
+            "nominalPressureBar": 280,
+            "maxPressureBar": 350
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 02 Axial piston unit, row Swashplate design, variable",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mode",
+      "label": "Operating mode",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "O",
+          "meaning": "Pump, open circuit",
+          "attrs": {
+            "function": "pump",
+            "circuit": "open"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 03 Operating mode, row Pump, open circuit",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "label": "Size (NG)",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "18",
+          "meaning": "Size NG 18, geometric displacement Vg max 18 cm³",
+          "attrs": {
+            "displacementCc": 18
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 04 Size (NG), column 18; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 18",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "28",
+          "meaning": "Size NG 28, geometric displacement Vg max 28 cm³",
+          "attrs": {
+            "displacementCc": 28
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 04 Size (NG), column 28; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 28",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "45",
+          "meaning": "Size NG 45, geometric displacement Vg max 45 cm³",
+          "attrs": {
+            "displacementCc": 45
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 04 Size (NG), column 45; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 45",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "71",
+          "meaning": "Size NG 71, geometric displacement Vg max 71 cm³",
+          "attrs": {
+            "displacementCc": 71
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 04 Size (NG), column 71; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 71",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "88",
+          "meaning": "Size NG 88, geometric displacement Vg max 88 cm³",
+          "attrs": {
+            "displacementCc": 88
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 04 Size (NG), column 88; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 88",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "100",
+          "meaning": "Size NG 100, geometric displacement Vg max 100 cm³",
+          "attrs": {
+            "displacementCc": 100
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 04 Size (NG), column 100; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 100",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "label": "Control device",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "DG",
+          "meaning": "Two-point control, direct operated",
+          "attrs": {
+            "controlType": "two-point",
+            "directOperated": true
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row DG",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DR",
+          "meaning": "Pressure controller, hydraulic",
+          "attrs": {
+            "controlType": "pressure",
+            "actuation": "hydraulic"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row DR",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DFR",
+          "meaning": "Pressure controller with flow controller, hydraulic, X-T open",
+          "attrs": {
+            "controlType": "pressure-flow",
+            "actuation": "hydraulic",
+            "xt": "open"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row DFR",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DFR1",
+          "meaning": "Pressure controller with flow controller, hydraulic, X-T plugged, with flushing function",
+          "attrs": {
+            "controlType": "pressure-flow",
+            "actuation": "hydraulic",
+            "xt": "plugged",
+            "flushing": true
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row DFR1",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DRG",
+          "meaning": "Pressure controller with pressure cut-off, hydraulic, remote controlled",
+          "attrs": {
+            "controlType": "pressure",
+            "pressureCutOff": true,
+            "actuation": "hydraulic",
+            "remote": true
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row DRG",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "ED72",
+          "meaning": "Pressure controller with pressure cut-off, electric, negative control, U = 24 V",
+          "attrs": {
+            "controlType": "pressure",
+            "pressureCutOff": true,
+            "actuation": "electric",
+            "polarity": "negative",
+            "solenoidVoltage": 24
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row ED72",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "ER72",
+          "meaning": "Pressure controller with pressure cut-off, electric, positive control, U = 24 V",
+          "attrs": {
+            "controlType": "pressure",
+            "pressureCutOff": true,
+            "actuation": "electric",
+            "polarity": "positive",
+            "solenoidVoltage": 24
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row ER72",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DFLR",
+          "meaning": "Pressure, flow and power controller",
+          "attrs": {
+            "controlType": "pressure-flow-power"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 05 Control device, row DFLR",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "label": "Series",
+      "separatorBefore": "/",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "31",
+          "meaning": "Series 3, index 1",
+          "attrs": {
+            "series": 3,
+            "index": 1
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 06 Series, row Series 3, index 1",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rot",
+      "label": "Direction of rotation",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": true,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "R",
+          "meaning": "Viewed on drive shaft, clockwise",
+          "attrs": {
+            "rotation": "cw"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 07 Direction of rotation, row clockwise",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "L",
+          "meaning": "Viewed on drive shaft, counter-clockwise",
+          "attrs": {
+            "rotation": "ccw"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 07 Direction of rotation, row counter-clockwise",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seals",
+      "label": "Sealing material",
+      "separatorBefore": "-",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "V",
+          "meaning": "FKM (fluorocarbon rubber)",
+          "attrs": {
+            "sealMaterial": "FKM"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 08 Sealing material, row FKM (fluorocarbon rubber)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "P",
+          "meaning": "NBR (nitrile rubber) only with use of HFA, HFB, HFC hydraulic fluid (position 01; order code \"E\")",
+          "attrs": {
+            "sealMaterial": "NBR"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 08 Sealing material, row NBR (nitrile rubber)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shaft",
+      "label": "Drive shaft",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "S",
+          "meaning": "Splined shaft ISO 3019-1, standard shaft",
+          "attrs": {
+            "shaftType": "splined",
+            "standard": "ISO 3019-1"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 09 Drive shaft, row Splined shaft ISO 3019-1 / standard shaft",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R",
+          "meaning": "Splined shaft ISO 3019-1, similar to shaft \"S\" however for higher torque",
+          "attrs": {
+            "shaftType": "splined",
+            "standard": "ISO 3019-1",
+            "highTorque": true
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 09 Drive shaft, row Splined shaft ISO 3019-1 / Similar to shaft \"S\" however for higher torque",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "P",
+          "meaning": "Parallel keyed shaft DIN 6885, permissible through-drive torque (see page 9)",
+          "attrs": {
+            "shaftType": "keyed",
+            "standard": "DIN 6885"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 2, type code, box 09 Drive shaft, row Parallel keyed shaft DIN 6885",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "flange",
+      "label": "Mounting flange",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "A",
+          "meaning": "ISO 3019-2, 2-hole",
+          "attrs": {
+            "standard": "ISO 3019-2",
+            "holes": 2
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 10 Mounting flange, row ISO 3019-2 / 2-hole",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ports",
+      "label": "Working port",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "12",
+          "meaning": "SAE flange ports according to ISO 6162, metric fastening thread, laterally opposite",
+          "attrs": {
+            "standard": "ISO 6162",
+            "thread": "metric",
+            "layout": "lateral-opposite"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 11 Working port, row 12",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "42",
+          "meaning": "SAE flange ports according to ISO 6162, metric fastening thread, laterally opposite",
+          "attrs": {
+            "standard": "ISO 6162",
+            "thread": "metric",
+            "layout": "lateral-opposite"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 11 Working port, row 42",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "throughdrive",
+      "label": "Through drive",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "N00",
+          "meaning": "Without through drive",
+          "attrs": {
+            "hasThroughDrive": false
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, row Without through drive",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K01",
+          "meaning": "Through drive, flange ISO 3019-1 82-2 (A), hub for splined shaft 5/8 in 9T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-1",
+            "flange": "82-2 (A)",
+            "hub": "5/8 in 9T 16/32DP",
+            "teeth": 9
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 82-2 (A) / 5/8 in 9T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K52",
+          "meaning": "Through drive, flange ISO 3019-1 82-2 (A), hub for splined shaft 3/4 in 11T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-1",
+            "flange": "82-2 (A)",
+            "hub": "3/4 in 11T 16/32DP",
+            "teeth": 11
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 82-2 (A) / 3/4 in 11T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K68",
+          "meaning": "Through drive, flange ISO 3019-1 101-2 (B), hub for splined shaft 7/8 in 13T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-1",
+            "flange": "101-2 (B)",
+            "hub": "7/8 in 13T 16/32DP",
+            "teeth": 13
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 7/8 in 13T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K04",
+          "meaning": "Through drive, flange ISO 3019-1 101-2 (B), hub for splined shaft 1 in 15T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-1",
+            "flange": "101-2 (B)",
+            "hub": "1 in 15T 16/32DP",
+            "teeth": 15
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 1 in 15T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K07",
+          "meaning": "Through drive, flange ISO 3019-1 127-2 (C), hub for splined shaft 1 1/4 in 14T 12/24DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-1",
+            "flange": "127-2 (C)",
+            "hub": "1 1/4 in 14T 12/24DP",
+            "teeth": 14
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/4 in 14T 12/24DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K24",
+          "meaning": "Through drive, flange ISO 3019-1 127-2 (C), hub for splined shaft 1 1/2 in 17T 12/24DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-1",
+            "flange": "127-2 (C)",
+            "hub": "1 1/2 in 17T 12/24DP",
+            "teeth": 17
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/2 in 17T 12/24DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "KB2",
+          "meaning": "Through drive, flange ISO 3019-2 80, 2-hole, hub for splined shaft 3/4 in 11T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-2",
+            "flange": "80, 2-hole",
+            "hub": "3/4 in 11T 16/32DP",
+            "teeth": 11
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 80, 2-hole / 3/4 in 11T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "KB3",
+          "meaning": "Through drive, flange ISO 3019-2 100, 2-hole, hub for splined shaft 7/8 in 13T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-2",
+            "flange": "100, 2-hole",
+            "hub": "7/8 in 13T 16/32DP",
+            "teeth": 13
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 7/8 in 13T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "KB4",
+          "meaning": "Through drive, flange ISO 3019-2 100, 2-hole, hub for splined shaft 1 in 15T 16/32DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-2",
+            "flange": "100, 2-hole",
+            "hub": "1 in 15T 16/32DP",
+            "teeth": 15
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 1 in 15T 16/32DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "KB5",
+          "meaning": "Through drive, flange ISO 3019-2 125, 2-hole, hub for splined shaft 1 1/4 in 14T 12/24DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-2",
+            "flange": "125, 2-hole",
+            "hub": "1 1/4 in 14T 12/24DP",
+            "teeth": 14
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/4 in 14T 12/24DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "KB6",
+          "meaning": "Through drive, flange ISO 3019-2 125, 2-hole, hub for splined shaft 1 1/2 in 17T 12/24DP",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flangeStandard": "ISO 3019-2",
+            "flange": "125, 2-hole",
+            "hub": "1 1/2 in 17T 12/24DP",
+            "teeth": 17
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/2 in 17T 12/24DP",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K57",
+          "meaning": "Through drive, flange ⌀63, metric 4-hole, shaft key ⌀25",
+          "attrs": {
+            "hasThroughDrive": true,
+            "flange": "⌀63, metric 4-hole",
+            "hub": "Shaft key ⌀25"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 12 Through drive, row ⌀63, metric 4-hole / Shaft key ⌀25 (no flange-standard section heading printed for this row)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "connector",
+      "label": "Connector for solenoids",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Without connector (without solenoid, only for hydraulic controls, no code)",
+          "attrs": {
+            "connector": "none"
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 13 Connector for solenoids, row Without connector (no code)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H",
+          "meaning": "HIRSCHMANN connector – without suppressor diode",
+          "attrs": {
+            "connector": "hirschmann",
+            "suppressorDiode": false
+          },
+          "provenance": {
+            "sourceId": "RE92711-2026-03-02",
+            "locator": "p. 3, type code, box 13 Connector for solenoids, row HIRSCHMANN connector – without suppressor diode",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "version-H-sizes",
+      "description": "High-speed version (external dimensions are not affected by this option): NG 18 –, 28 –, 45 ●, 71 ●, 88 –, 100 ● — available for NG 45, 71, 100 only.",
+      "when": {
+        "eq": [
+          "version",
+          "H"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "45",
+            "71",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 2, type code, box 01 Version, row High-speed version, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "control-DFLR-sizes",
+      "description": "Pressure, flow and power controller (DFLR): NG 18 –, 28 ●, 45 ●, 71 ●, 88 ●, 100 ● — not available for NG 18.",
+      "when": {
+        "eq": [
+          "control",
+          "DFLR"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "28",
+            "45",
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 2, type code, box 05 Control device, row DFLR, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "seals-P-requires-version",
+      "description": "NBR (nitrile rubber) only with use of HFA, HFB, HFC hydraulic fluid (position 01; order code \"E\").",
+      "when": {
+        "eq": [
+          "seals",
+          "P"
+        ]
+      },
+      "require": {
+        "eq": [
+          "version",
+          "E"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 2, type code, box 08 Sealing material, row NBR (nitrile rubber)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "shaft-R-sizes",
+      "description": "Splined shaft ISO 3019-1, similar to shaft \"S\" however for higher torque (R): NG 18 ●, 28 ●, 45 ●, 71 ●, 88 ●, 100 – — not available for NG 100.",
+      "when": {
+        "eq": [
+          "shaft",
+          "R"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "18",
+            "28",
+            "45",
+            "71",
+            "88"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 2, type code, box 09 Drive shaft, row Similar to shaft \"S\" however for higher torque, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ports-12-sizes",
+      "description": "SAE flange ports according to ISO 6162, metric fastening thread, laterally opposite (12): NG 18 ●, 28 ●, 45 ●, 71 –, 88 –, 100 ● — not available for NG 71, 88.",
+      "when": {
+        "eq": [
+          "ports",
+          "12"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "18",
+            "28",
+            "45",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 11 Working port, row 12, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ports-42-sizes",
+      "description": "SAE flange ports according to ISO 6162, metric fastening thread, laterally opposite (42): NG 18 –, 28 –, 45 –, 71 ●, 88 ●, 100 – — available for NG 71, 88 only.",
+      "when": {
+        "eq": [
+          "ports",
+          "42"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "71",
+            "88"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 11 Working port, row 42, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-K68-sizes",
+      "description": "Through drive ISO 3019-1 101-2 (B), 7/8 in 13T 16/32DP (K68): NG 18 –, 28 ●, 45 ●, 71 ●, 88 ●, 100 ● — not available for NG 18.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "K68"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "28",
+            "45",
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 7/8 in 13T 16/32DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-K04-sizes",
+      "description": "Through drive ISO 3019-1 101-2 (B), 1 in 15T 16/32DP (K04): NG 18 –, 28 –, 45 ●, 71 ●, 88 ●, 100 ● — not available for NG 18, 28.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "K04"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "45",
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 1 in 15T 16/32DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-K07-sizes",
+      "description": "Through drive ISO 3019-1 127-2 (C), 1 1/4 in 14T 12/24DP (K07): NG 18 –, 28 –, 45 –, 71 ●, 88 ●, 100 ● — available for NG 71, 88, 100 only.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "K07"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/4 in 14T 12/24DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-K24-sizes",
+      "description": "Through drive ISO 3019-1 127-2 (C), 1 1/2 in 17T 12/24DP (K24): NG 18 –, 28 –, 45 –, 71 –, 88 –, 100 ● — available for NG 100 only.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "K24"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/2 in 17T 12/24DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-KB3-sizes",
+      "description": "Through drive ISO 3019-2 100, 2-hole, 7/8 in 13T 16/32DP (KB3): NG 18 –, 28 ●, 45 ●, 71 ●, 88 ●, 100 ● — not available for NG 18.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "KB3"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "28",
+            "45",
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 7/8 in 13T 16/32DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-KB4-sizes",
+      "description": "Through drive ISO 3019-2 100, 2-hole, 1 in 15T 16/32DP (KB4): NG 18 –, 28 –, 45 ●, 71 ●, 88 ●, 100 ● — not available for NG 18, 28.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "KB4"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "45",
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 1 in 15T 16/32DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-KB5-sizes",
+      "description": "Through drive ISO 3019-2 125, 2-hole, 1 1/4 in 14T 12/24DP (KB5): NG 18 –, 28 –, 45 –, 71 ●, 88 ●, 100 ● — available for NG 71, 88, 100 only.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "KB5"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/4 in 14T 12/24DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-KB6-sizes",
+      "description": "Through drive ISO 3019-2 125, 2-hole, 1 1/2 in 17T 12/24DP (KB6): NG 18 –, 28 –, 45 –, 71 –, 88 –, 100 ● — available for NG 100 only.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "KB6"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/2 in 17T 12/24DP, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "throughdrive-K57-sizes",
+      "description": "Through drive ⌀63, metric 4-hole, shaft key ⌀25 (K57): NG 18 –, 28 ●, 45 ●, 71 ●, 88 ●, 100 ● — not available for NG 18.",
+      "when": {
+        "eq": [
+          "throughdrive",
+          "K57"
+        ]
+      },
+      "require": {
+        "in": [
+          "size",
+          [
+            "28",
+            "45",
+            "71",
+            "88",
+            "100"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 12 Through drive, row ⌀63, metric 4-hole / Shaft key ⌀25, columns 18-100",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connector--requires-control",
+      "description": "Connector (no code) \"Without connector (without solenoid, only for hydraulic controls, no code)\": allowed with the control devices whose rows do not print a solenoid (U = 24 V is printed only on ED72 and ER72)",
+      "when": {
+        "eq": [
+          "connector",
+          ""
+        ]
+      },
+      "require": {
+        "in": [
+          "control",
+          [
+            "DG",
+            "DR",
+            "DFR",
+            "DFR1",
+            "DRG",
+            "DFLR"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE92711-2026-03-02",
+        "locator": "p. 3, type code, box 13 Connector for solenoids, row \"Without connector\"; control rows p. 2, type code, box 05 Control device (solenoid U = 24 V printed on rows ED72, ER72 only)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "code": "A10VSO100DFR1/31R-VSA12KB4",
+      "note": "p. 41, Combination pumps A10VSO + A10VSO, Order example — 1st pump (printed before the \"+\")"
+    },
+    {
+      "code": "A10VSO45DFR/31R-VSA12N00",
+      "note": "p. 41, Combination pumps A10VSO + A10VSO, Order example — 2nd pump (printed after the \"+\")"
+    }
+  ],
+  "canonical": {
+    "size": "displacementCc",
+    "rot": "rotation",
+    "seals": "sealMaterial",
+    "shaft": "shaftType"
+  }
+}

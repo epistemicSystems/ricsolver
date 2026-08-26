@@ -13,7 +13,7 @@ console.log(`\n${b.family.displayName}\n  input:  ${code}\n  norm:   ${normalize
 for (const s of pkt.spec) {
   const slot = pkt.ast[s.id];
   const dom = slot && !isDetermined(slot) ? `  ∈ {${slot.domain.map((t) => t.value).join(", ")}}` : "";
-  console.log(`  ${s.label.padEnd(18)} ${(s.value ?? "?").padEnd(6)} ${s.meaning ?? "(hole)"}${dom}`);
+  console.log(`  ${s.label.padEnd(18)} ${(s.value === "" ? "—" : (s.value ?? "?")).padEnd(6)} ${s.meaning ?? "(hole)"}${dom}`);
 }
 for (const d of diagnostics) console.log(`  ! ${d.position}@${d.offset}: ${d.message}${d.legal.length ? ` (legal: ${d.legal.join(", ")})` : ""}`);
 if (pkt.violations.length) console.log(`  ! constraint violations: ${pkt.violations.join(", ")}`);

@@ -23,6 +23,19 @@ describe("DecodeStrip", () => {
     expect(onPick).toHaveBeenCalledWith("control", "C1");
   });
 
+  it('draws a determined "(without code)" token as a dash, never as a hole', () => {
+    render(
+      <DecodeStrip
+        segments={[
+          { id: "version", label: "Version", optional: true, value: "", meaning: "Standard version for mineral oil (without code)" },
+          { id: "size", label: "Size", value: "45", meaning: "45 cm³" },
+        ]}
+      />,
+    );
+    expect(screen.getByTitle("Standard version for mineral oil (without code)")).toHaveTextContent("—");
+    expect(screen.queryByLabelText("Version: undetermined")).not.toBeInTheDocument();
+  });
+
   it("is read-only without onPick", () => {
     render(<DecodeStrip segments={segmentsPartial} />);
     expect(screen.queryByRole("button", { name: "Control: choose a value" })).not.toBeInTheDocument();

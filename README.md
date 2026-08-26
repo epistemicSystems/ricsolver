@@ -38,6 +38,7 @@ pnpm validate                                  # every family validates, with fa
 pnpm test                                      # core tests + UI component tests + bench state tests
 pnpm decode fixture-tiny "FX 20 C1/10L-VM"     # full resolution
 pnpm decode fixture-tiny "FX 45 ?/10-N"        # partial: holes, legal tokens, next question
+pnpm decode rexroth-a10vso-31 "A10VSO45DFR/31R-VSA12N00"   # a real family: the datasheet's own order example, 13 positions
 pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages] …   # model-assisted draft under drafts/
 pnpm pipeline:diff <familyId>                  # acceptance: model draft vs committed transcription
 pnpm dev                                       # the bench at :5173 and the public decoder at :5174 (builds the UI package first); VITE_THREE_VIEW=1 enables the 3D toggle
@@ -90,5 +91,15 @@ and a BOM line depends on it, while leaving the control position open because no
   concierge links behind `VITE_CAPTURE_URL` / `VITE_CONCIERGE_EMAIL` (family and code only, no PII).
   `.github/workflows/deploy-decoder.yml` deploys it to GitHub Pages on every push to `main` — the live URL exists
   once this branch merges.
-- **Next.** Merge → live decoder URL (Sprint 3.2: share it where techs are); Rexroth A10VSO/31 through the pipeline
-  as its first new family, once RE 92711 / RE-A 92711 is in hand (parts stay `placeholder`).
+- **Second family: Rexroth A10VSO/31, grammar through the model pipeline (draft, awaiting review).**
+  `data/families/rexroth-a10vso-31`: 13 positions, 45 tokens, 16 constraints (the type-code availability matrix and
+  two cross-position rules), both datasheet order examples as goldens — from RE 92711/2026-03-02 via
+  `pipeline:extract-grammar` under the no-baseline **self-consistency protocol** (concurrent hermetic runs diffed
+  against each other; the one column-shift misread was adjudicated against the PDF's text layer — run log in
+  `docs/pipeline-acceptance.md`). Six procedure references and three hand-authored discriminators; `bom.json` and
+  `kits.json` are empty because Rexroth gates parts. The family needed one schema change, not family code: a
+  type-code row printed "(without code)" is a token with `value: ""` — absence is a value, so a standard pump
+  decodes to one candidate.
+- **Next.** Set the Pages source to GitHub Actions → live decoder URL (Sprint 3.2: share it where techs are);
+  `/review/rexroth-a10vso-31`; diff RE-A 92711 against the RE edition (the PRD's example code is legal only under
+  RE-A); Sprint 4.4's remainder (offline PWA, session-timing export).

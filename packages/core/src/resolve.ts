@@ -52,7 +52,7 @@ export function narrow(grammar: Grammar, evidence: Evidence[]): { ast: Ast; viol
         const before = candidateCount(ast);
         ast = settle(constrainByExpr(ast, c.require));
         if (candidateCount(ast) !== before) changed = true;
-        if (evaluate(c.require, ast) === false) violations.push(c.id);
+        if (evaluate(c.require, ast) === false && !violations.includes(c.id)) violations.push(c.id);
       } else if (whenV === "unknown") {
         // If `require` is already impossible, `when` must be false.
         if (evaluate(c.require, ast) === false) {

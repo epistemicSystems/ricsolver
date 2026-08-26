@@ -61,6 +61,7 @@ Grammar-specific rules:
 - Positions appear in the order they occur in the printed code; token values are the literal strings a nameplate carries.
 - attrs hold the physical attributes each token encodes (mounting, shaft, ports, displacement, …) so predicates can select on them. Use consistent attr names across tokens of the same position.
 - Include every token the documents attest for this family/revision — completeness matters; a missing token means a real unit will fail to decode.
+- A row printed "(without code)" / "no code" in a position's table is a real alternative: emit it as a token with "value": "" on that position, with "optional": true on the position, carrying that row's meaning, attrs, and provenance. Absence is then a determined value, not an unknown. Do not mark a position optional for any other reason unless the document says its code may be omitted.
 - examples[] may contain only codes the documents themselves print, or combinations the tables directly attest (e.g. a product number from the product table combined with this family's design/revision code). Each example's note says where.
 - Token values must be unique within a position; position ids unique within the grammar.
 

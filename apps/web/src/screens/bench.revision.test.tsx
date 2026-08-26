@@ -15,6 +15,11 @@ describe("bench: revision routing on Char-Lynn 2000 (designs 003 / 004 / 005)", 
     expect(familyForCode("104-1004-004")?.bundle.family.familyId).toBe("danfoss-charlynn-2000-004");
     expect(familyForCode("104-1004-005")?.bundle.family.familyId).toBe("danfoss-charlynn-2000-005");
     expect(familyForCode("104-1004-???")?.bundle.family.familyId).toBe("danfoss-charlynn-2000-005");
+    // A second real family with a different code shape routes on its printed tokens; its absent
+    // "(without code)" prefix matches anything and must not pull unreadable input its way.
+    expect(familyForCode("A10VSO45DFR/31R-VSA12N00")?.bundle.family.familyId).toBe("rexroth-a10vso-31");
+    expect(familyForCode("A10VSO 71 DFR1/31L-VSA42K07H")?.bundle.family.familyId).toBe("rexroth-a10vso-31");
+    expect(familyForCode("ZZZ")?.bundle.family.familyId).toBe("danfoss-charlynn-2000-005");
     expect(familyForCode("FX 45 ?/10-N")?.bundle.family.familyId).toBe("fixture-tiny");
   });
 

@@ -69,3 +69,50 @@ For a family with no committed baseline, run the extraction **twice** and diff t
 each other: B3 and B4 disagree on exactly the union of both runs' misreads (8536, the item-38 digit,
 items 18/19), so self-consistency flags 100% of this error pool with no ground truth at all. The
 reviewer then adjudicates the disagreement list against the PDF instead of re-checking every row.
+
+---
+
+# Second family — Rexroth A10VSO/31 with no baseline: the self-consistency protocol
+
+**What this is:** the first family whose grammar enters through `pipeline:extract-grammar` with **no committed
+transcription to diff against** — the case the section above ends on. Protocol as prescribed there: run the
+hermetic extraction more than once, diff the drafts against each other, adjudicate the disagreement list against
+the PDF, and promote the adjudicated draft (still `status: "draft"`) for the review flow.
+
+**Date:** 2026-08-25/26 · **Source:** RE 92711/2026-03-02 (pp. 2–3 type code, p. 7 technical data, p. 41 order
+example), retrieved by the owner from the Rexroth Media Directory · **Transport:** `claude -p` (cli), hermetic ·
+**Instruments:** `pipeline:diff` (grammar section) via a draft-vs-draft harness, and a deterministic text-layer
+cross-check of the availability matrix (`sources/availability-check.py`).
+
+## Run log
+
+| Run | Hints | Result | Adjudication → what changed |
+|---|---|---|---|
+| 1 | v1 — `" "` before size and control; optional boxes 01/13 modelled as *absence of a position* | 13 positions, 43 tokens, 15 constraints, both p. 41 examples; valid on attempt 1 | Every token value right; 14 of 15 availability constraints right (see run 3 for the 15th). Two structural findings, both mine, not the model's: (a) the order example prints the code **contiguous** (`A10VSO45DFR/31R-VSA12N00`), so the `" "` separators broke `print∘parse` identity → hints corrected; (b) with absence modelled as a hole, a standard pump decodes to **4 candidates** and `settle()` collapses the one-token `connector` position to `H` (`…N00H`). → Schema/engine change: a "(without code)" row is a token with `value: ""` on an optional position — absence is a determined value with its own meaning and provenance (`data/families/CLAUDE.md`; tests in `tests/core.test.ts`). Typographic dashes now normalize to `-` |
+| 2 | v2 — `""` tokens, contiguous separators | 45 tokens, **16 constraints**, valid on attempt 1 | The empty connector row made a real constraint expressible, and the model found it from the row text: `connector "" → control ∈ {hydraulic controls}`. vs run 1: 15 blocking, all explained — the convention changes, one glyph (Ø vs ∅ for the ⌀63 through drive), and **attr-set variance** on the control rows (run 1 carried `pressureCutOff`, run 2 `remote: false` on every row). → hints v3: name the full attr set per position and carry only printed properties, never negative defaults; the diameter sign is `⌀` (U+2300) as the text layer prints it |
+| 3 | v2 (concurrent with run 2) | valid on attempt 1 | **vs run 2: 1 blocking, 35 prose.** `shaft-R-sizes`: run 2 excludes size 88, run 3 excludes size 100. Adjudicated by the text layer (`pdftotext -layout` p. 2: `● ● ● ● ● –`, the dash under 100) and corroborated by p. 7 (no R rotary stiffness for size 100): **run 3 is right; runs 1 and 2 — and my own read of the rendered page — shifted the dash one column.** A deterministic cross-check of every availability row against the text layer (34 rows) gives run 3 zero disagreements and runs 1/2 exactly this one |
+| 4, 5 | v3 (concurrent) | both valid on attempt 1; 45 tokens each; attrs now identical across the pair and exactly the printed properties (`pressureCutOff`, `directOperated`, no negative defaults, `⌀`) | **vs each other: 2 blocking, 35 prose.** (1) `shaft-R-sizes` again — run 4 excludes 100 (text layer: 0 disagreements on all 34 rows), run 5 excludes 88: the same hard cell as runs 1 and 2, a fixed pool of one. (2) `connector--requires-control`: runs 2 and 5 read the "(no code)" row's *"only for hydraulic controls"* as the cross-position rule it is; runs 3 and 4 left it implicit. Adjudicated in: the row prints the restriction. **Promoted:** run 4 + that constraint carried verbatim with run 5's provenance; `pipeline:diff` with run 5 as the draft reports exactly the one adjudicated line |
+
+## What held
+
+- **The prediction from the Char-Lynn rounds held on the first try:** two independent runs disagreed on exactly
+  the one substantive misread, and the disagreement list — one line — was the whole review effort.
+- **Column position is not a vision task when the PDF has a text layer.** The one real error was a
+  column-shift read of an availability dot, the same class as the Char-Lynn 8536 row. `pdftotext -layout` keeps
+  columns exact, so the availability matrix is now cross-checked deterministically; vision reads stay for what
+  the text layer cannot align.
+- **The grammar is stable across runs:** 13 positions, every token value, both examples, and 14 of 16
+  constraints agreed in all five runs; the remaining two are the one hard cell and one row-text rule, both
+  adjudicated above. Attrs converged once the hints named the vocabulary (runs 4 and 5 are attr-identical).
+- **One more engine consequence, caught by the decoder's own test:** an empty token matches any input, so a
+  family with a "(without code)" prefix "determined" 1/13 of its positions on garbage and out-routed Char-Lynn
+  (0/2). Both routers (decoder and bench) now count printed determinations only.
+
+## Lessons now encoded
+
+1. **"(without code)" rows are data** (schema + engine): an optional position may carry one empty-valued token;
+   `parse` treats absence as determined unless the input is already known to be truncated; `print` skips it.
+2. **Hints name the attr set, not the values** — a position's attr vocabulary must be complete or runs vary in
+   which printed properties they carry; each variation is schema-valid and only the diff sees it.
+3. **Separators come from the printed example, not from how people space the code**; the parser was already
+   whitespace-tolerant, so only `print` cared.

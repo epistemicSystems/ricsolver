@@ -1,0 +1,14 @@
+{
+  "familyId": "rexroth-a10vso-31",
+  "manufacturer": "Bosch Rexroth",
+  "series": "A10VSO",
+  "revision": "31",
+  "displayName": "Bosch Rexroth A10VSO series 31 axial piston variable pump",
+  "repairParadigm": "piecePart",
+  "provenance": {
+    "sourceId": "RE92711-2026-03-02",
+    "locator": "p. 1, title \"Axial piston variable pump A10VSO series 31\"; p. 2, type code box 06 Series: \"Series 3, index 1\" = 31",
+    "extractedBy": "model",
+    "status": "draft"
+  }
+}

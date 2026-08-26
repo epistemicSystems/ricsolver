@@ -49,6 +49,16 @@ describe("public decoder (Sprint 3.1)", () => {
     expect(screen.getByText("184 variants match")).toBeInTheDocument();
   });
 
+  it("a Rexroth code decodes to one variant with its absent boxes drawn as dashes", async () => {
+    const user = userEvent.setup();
+    render(<Decoder />);
+    await user.type(screen.getByLabelText(CODE_FIELD), "A10VSO45DFR/31R-VSA12N00");
+    expect(screen.getByText("1 variant — fully determined")).toBeInTheDocument();
+    expect(screen.getByTitle("Standard version for mineral oil (without code)")).toHaveTextContent("—");
+    expect(screen.queryByLabelText("Version: undetermined")).not.toBeInTheDocument();
+    expect(screen.getAllByText("DFR").length).toBeGreaterThan(0);
+  });
+
   it("with no capture endpoint or concierge configured, nothing offers to send anything", async () => {
     const user = userEvent.setup();
     render(<Decoder />);

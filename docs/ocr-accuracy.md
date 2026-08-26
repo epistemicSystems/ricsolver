@@ -71,11 +71,21 @@ written. What that substitution costs is set out under "Seller photographs and b
    ```
 
    `familyId` is optional; without it the read is scored as text instead of through a grammar.
-4. Run the instrument and commit the table it writes — never the photographs:
+4. Run the instrument and commit the table it writes:
 
    ```
    ANTHROPIC_API_KEY=… pnpm ocr:eval ~/bench-photos --out docs/ocr-accuracy.md
    ```
+
+   Photographs are normally not committed. The recorded run's ten are, as a knowing exception, so
+   the rate is reproducible against the exact images that produced it — they live in
+   `packages/proxy/fixtures/nameplates/` with a `source` locator each, and that directory's README
+   sets out why the exception was taken and what it does not license. Bench photographs of our own
+   units carry no such question, and re-running this on a set we shot ourselves is the better end
+   state.
+
+   Note that `--out` rewrites the target file whole, table only. This document is hand-maintained
+   around the generated table, so write to a scratch path and splice, or back it up first.
 
    Every read is also appended to `<dir>/ocr-eval.jsonl` with the model, attempt count, and the
    plate's other lines, so a number can always be traced back to a specific run.
@@ -117,6 +127,18 @@ surplus units, scored through each family's committed grammar. Every golden is m
 photograph, written down before the run and checked against the grammar only for legality — never
 copied from the seller's title, which disagrees with the plate often enough to be worthless as
 ground truth.
+
+The ten photographs are committed at `packages/proxy/fixtures/nameplates/`, with a `source` locator
+each, so the rate can be re-run against the exact images that produced it:
+
+```
+pnpm ocr:eval packages/proxy/fixtures/nameplates --transport cli
+```
+
+That directory is a knowing exception to the rule that photographs are not committed — they are
+third-party listing photographs and no licence has been cleared for them. Its README says what the
+exception does and does not cover; read it before republishing any of them or changing the
+repository's visibility.
 
 ### Seller photographs and bench photographs
 

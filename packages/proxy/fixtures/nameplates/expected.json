@@ -1,0 +1,14 @@
+{
+  "photos": [
+    { "file": "01-a10vso-45-so405.jpg", "familyId": "rexroth-a10vso-31", "code": "A10VSO 45 DFR1/31R-PPA12N00-SO405", "note": "black anodised plate, red overspray at the edges; code wraps over two lines and the plate is cropped at the left edge", "source": "https://i.ebayimg.com/images/g/nHQAAeSwk8Zqa1rL/s-l1600.jpg" },
+    { "file": "02-a10vso-18-worn.jpg", "familyId": "rexroth-a10vso-31", "code": "A10VSO 18 DFR1/31R-PPA12N00", "note": "stamped aluminium, very low contrast, oblique; the control code is partly worn away", "source": "https://i.ebayimg.com/images/g/o2kAAeSw8QJqYNQ5/s-l1600.jpg" },
+    { "file": "03-a10vso-100.jpg", "familyId": "rexroth-a10vso-31", "code": "A10VSO100 DFR1/31R-PPA12N00-SO405", "note": "plate is a small part of the frame, slightly oblique, dusty painted housing", "source": "https://i.ebayimg.com/images/g/a2QAAeSw3xtqdgUp/s-l1600.jpg" },
+    { "file": "04-a10vso-18-arburg.jpg", "familyId": "rexroth-a10vso-31", "code": "A10VSO 18 DFR1/31R-PRA12KB2-S1439", "note": "OEM (Arburg) plate rather than Rexroth's own; whole-pump shot, plate is ~30% of the frame", "source": "https://i.ebayimg.com/images/g/PusAAOSwrztlhj4a/s-l1600.jpg" },
+    { "file": "05-4we6-d62.jpg", "familyId": "rexroth-4we-6x", "code": "4WE 6 D62/OFEG24N7K4/T06ZV", "note": "worn painted valve plate; spool symbol diagram, MNR and FD lines share the plate", "source": "https://i.ebayimg.com/images/g/PHIAAeSw16pqDUz-/s-l1600.jpg" },
+    { "file": "06-charlynn-1044.jpg", "familyId": "danfoss-charlynn-2000-005", "code": "104-1044-005", "note": "embossed steel, no ink, dust and debris; serial and a second stamped number share the plate", "source": "https://i.ebayimg.com/images/g/XoUAAeSwxnRo3ZQY/s-l1600.jpg" },
+    { "file": "07-vq12-overstamp.jpg", "familyId": "vickers-vq-20", "code": "25VQ12A 1B20", "note": "stamped plate, rust bloom; the port-position character is overstamped and a corrected B is stamped above the line", "source": "https://i.ebayimg.com/images/g/I1kAAOSwQpJlfEYS/s-l1600.jpg" },
+    { "file": "08-vq14.jpg", "familyId": "vickers-vq-20", "code": "25VQ14A 1C20", "note": "clean modern label, mild glare; a casting number sits below the plate", "source": "https://i.ebayimg.com/images/g/lUQAAeSw-j1oibLy/s-l1600.jpg" },
+    { "file": "09-vq17-etched.jpg", "familyId": "vickers-vq-20", "code": "25VQ17A-11C20R", "note": "laser-etched brushed aluminium, low contrast, scratched across the tail of the code", "source": "https://i.ebayimg.com/images/g/zs8AAeSwijdqjoB3/s-l1600.jpg" },
+    { "file": "10-vq21-greasy.jpg", "familyId": "vickers-vq-20", "code": "25VQ21A 11C20 LH", "note": "grease and dirt over the plate and its surround; the LH rotation suffix is set off from the code", "source": "https://i.ebayimg.com/images/g/SRMAAeSwMk1qhO3Z/s-l1600.jpg" }
+  ]
+}

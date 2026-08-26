@@ -55,5 +55,10 @@ pnpm dlx wrangler@latest secret put ANTHROPIC_API_KEY             # deploy: the 
 pnpm dlx wrangler@latest deploy --config packages/proxy/wrangler.toml
 ```
 
-`docs/ocr-accuracy.md` holds the protocol and the recorded numbers. Photographs are the curator's
-own and are never committed.
+`docs/ocr-accuracy.md` holds the protocol and the recorded numbers.
+
+**Photographs.** The default is that they are the curator's own and are not committed. The Sprint
+6.1 set is a knowing exception: `fixtures/nameplates/` holds the ten photographs behind the recorded
+rate, committed so the number is reproducible against the exact images that produced it. They are
+third-party listing photographs, unlicensed, with a `source` locator per file — read that
+directory's README before adding to it, changing repository visibility, or republishing any of it.

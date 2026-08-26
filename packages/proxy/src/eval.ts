@@ -24,8 +24,9 @@
  * means.
  *
  * `<dir>/expected.json`: { "photos": [{ "file": "01.jpg", "familyId": "…", "code": "…", "note": "…" }] }
- * Photographs are the curator's own and are never committed (data/families/CLAUDE.md rules
- * for sources apply); only the scored table is.
+ * Photographs are normally the curator's own and are not committed; only the scored table is. The
+ * Sprint 6.1 set is a knowing exception — `fixtures/nameplates/` is committed for reproducibility,
+ * with a `source` locator per photograph. See that directory's README.
  */
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, extname, join, resolve } from "node:path";
@@ -46,6 +47,12 @@ export const EvalPhoto = z.object({
   familyId: z.string().optional(),
   /** Conditions worth knowing when the number is read later: glare, paint, angle, wear. */
   note: z.string().optional(),
+  /**
+   * Where the photograph came from, when it is not the curator's own — a locator, so a committed
+   * set can be traced back to what it was taken from. Provenance for an eval set is the same
+   * obligation as provenance for a part number.
+   */
+  source: z.string().optional(),
 });
 export const EvalSet = z.object({ photos: z.array(EvalPhoto).min(1) });
 export type EvalPhoto = z.infer<typeof EvalPhoto>;

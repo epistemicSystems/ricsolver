@@ -144,6 +144,14 @@ export interface FailedRead {
   error: string;
 }
 
+/**
+ * One table cell. A read is model output and a note is free text, so either can carry a
+ * newline or a pipe — both of which end the row early and split the table. Neutralise them
+ * here rather than trusting the input: a plate photographed with its code on two lines does
+ * produce a two-line read.
+ */
+const cell = (s: string): string => s.replace(/\s*\n\s*/g, " ").replace(/\|/g, "\\|");
+
 /** The table that goes in `docs/ocr-accuracy.md`; the run stamps it with model and date. */
 export function markdownReport(rows: ScoredRead[], meta: { model: string; at: string; dir: string }, failures: FailedRead[] = []): string {
   const s = summarize(rows);
@@ -159,7 +167,7 @@ export function markdownReport(rows: ScoredRead[], meta: { model: string; at: st
           : r.verdict === "holes"
             ? `holes at ${r.holePositions.join(", ")}`
             : "";
-      return `| ${r.file} | ${r.familyId ?? "—"} | \`${r.expected}\` | \`${r.read}\` | ${r.confidence.toFixed(2)} | ${r.verdict} | ${[r.note, detail].filter(Boolean).join(" · ")} |`;
+      return `| ${cell(r.file)} | ${r.familyId ?? "—"} | \`${cell(r.expected)}\` | \`${cell(r.read)}\` | ${r.confidence.toFixed(2)} | ${r.verdict} | ${cell([r.note, detail].filter(Boolean).join(" · "))} |`;
     }),
     "",
     `**${s.total} photos — exact ${s.exact} (${pct(s.exact, s.total)}) · holes ${s.holes} (${pct(s.holes, s.total)}) · wrong ${s.wrong} (${pct(s.wrong, s.total)})**`,

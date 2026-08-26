@@ -5,11 +5,15 @@ record the read-correctly rate honestly. No preprocessing work unless the rate d
 This file holds the protocol, the instrument, and every recorded run. The number that ends up in
 the Stage 6 demo and the Stage 7 metrics readout comes from here and nowhere else.
 
-**Status (2026-08-26):** instrument built and end-to-end verified. The ten real photographs are the
-bench step and are **not yet taken**, so no rate is claimed. A synthetic probe was run in the
-meantime — it is a fixture with a known answer, not a rate, and it surfaced an engine defect that
-matters more than any number would have: see "Finding: a truncated code is read as a positive
-assertion of absence".
+**Status (2026-08-26):** instrument built and end-to-end verified. The bench session the protocol
+below describes — ten units in hand, photographed by the technician who then reads each plate by
+eye — has **still not happened**, so the Sprint 6.1 exit criterion is not met and no bench rate is
+claimed. Two runs stand in the meantime, each labelled with what it is and neither pretending to be
+that number: a synthetic probe (rendered plates, a regression fixture) and a run over ten **real
+photographs sourced by web image search** — real plates and real optics, but a seller's population
+rather than a shop floor's, which scored **exact 5 · holes 5 · wrong 0**. Between them these two
+runs have surfaced three engine findings that matter more than any rate would have; they are the
+three "Finding" sections at the end of this file.
 
 ## What is being measured
 
@@ -69,11 +73,14 @@ token* is wrong even though it parses cleanly.
 
 ## Runs
 
-_None yet — the ten photographs have not been taken._
+_No bench run yet — the ten units have not been photographed in hand. The row below is a real-plate
+run over web-sourced photographs, which is a different population; it is recorded here so the number
+is findable, and flagged so it is never quoted as the bench rate._
 
 | Date | Model | Photos | Exact | Holes | Wrong | Notes |
 |---|---|---|---|---|---|---|
-| — | — | — | — | — | — | awaiting the bench session |
+| — | — | — | — | — | — | the bench session — still outstanding |
+| 2026-08-26 | `cli` (`claude -p` transport) | 10 | 5 | 5 | 0 | **not the bench population** — web-sourced seller photographs; see the section below |
 
 ## Verified so far (2026-08-26)
 
@@ -91,6 +98,73 @@ Everything but the model's own reading, which needs the owner's API key:
   it can never reach the bench as a 200.
 - With no `VITE_OCR_URL`, or with the bench offline, the camera card does not render at all and the
   bench is exactly what it was in Sprint 4.4.
+
+## Web-sourced photographs (2026-08-26) — real plates, not a bench population
+
+Ten real photographs of real nameplates, found by web image search over listings for used and
+surplus units, scored through each family's committed grammar. Every golden is my own reading of the
+photograph, written down before the run and checked against the grammar only for legality — never
+copied from the seller's title, which disagrees with the plate often enough to be worthless as
+ground truth.
+
+**This is not the Sprint 6.1 read rate, and the exit criterion stays open.** The protocol above asks
+for ten units *on a bench*, photographed by the technician who then reads each plate by eye. Three
+things differ here, and all three push the number the same way — up:
+
+- **The population is a seller's, not a shop floor's.** A listing photograph exists to sell the
+  unit, so the plate has usually been wiped, squared up and lit. The plate that is caked in oil and
+  gets photographed anyway, because it is the plate that is there, is systematically absent — nobody
+  lists that photograph. Expect the bench number to be worse than this one.
+- **The golden cannot be checked against the unit.** On a bench the plate is in your hand and you can
+  tilt it to the light. Here my golden is a reading of the same photograph the model read, so where
+  the photograph is ambiguous I am guessing from the same evidence. `09-vq17-etched` is the live
+  case: I read the scratched last character as `R`, the model read `P`, and neither of us can be
+  checked. Nothing scored on it — the grammar has no position for a trailing `R` — but on a family
+  where it did, the golden itself would be in doubt.
+- **Selection was mine.** I kept ten plates I judged legible enough to have a golden at all. The
+  bench applies no such filter.
+
+What it is good for is what the synthetic probe cannot fake: real depth, real specular metal, real
+lens and real focus falloff, across four plate technologies — embossed steel, stamped aluminium,
+black anodised, laser-etched — and four families.
+
+| Photo | Family | Golden | Read | Conf. | Verdict | Notes |
+|---|---|---|---|---|---|---|
+| 01-a10vso-45-so405.jpg | rexroth-a10vso-31 | `A10VSO 45 DFR1/31R-PPA12N00-SO405` | `A10VSO 45 DFR1/31R-PPA12N00` | 0.75 | exact | black anodised plate, red overspray at the edges; code wraps over two lines and the plate is cropped at the left edge |
+| 02-a10vso-18-worn.jpg | rexroth-a10vso-31 | `A10VSO 18 DFR1/31R-PPA12N00` | `A10VSO 18 DFR1/31 R-PPA 12 N 00` | 0.55 | holes | stamped aluminium, very low contrast, oblique; the control code is partly worn away · holes at throughdrive |
+| 03-a10vso-100.jpg | rexroth-a10vso-31 | `A10VSO100 DFR1/31R-PPA12N00-SO405` | `A10VS?100 DFR1/31R- PPA12N00 -S?405` | 0.50 | holes | plate is a small part of the frame, slightly oblique, dusty painted housing · holes at mode, size, control |
+| 04-a10vso-18-arburg.jpg | rexroth-a10vso-31 | `A10VSO 18 DFR1/31R-PRA12KB2-S1439` | `A10VSO 18 DFR1/31R-PRA12KB2-S1439` | 0.75 | exact | OEM (Arburg) plate rather than Rexroth's own; whole-pump shot, plate is ~30% of the frame |
+| 05-4we6-d62.jpg | rexroth-4we-6x | `4WE 6 D62/OFEG24N7K4/T06ZV` | `4WE 6 D62/OFEG24N7K4/T06ZV` | 0.80 | exact | worn painted valve plate; spool symbol diagram, MNR and FD lines share the plate |
+| 06-charlynn-1044.jpg | danfoss-charlynn-2000-005 | `104-1044-005` | `104 1044 C05` | 0.55 | holes | embossed steel, no ink, dust and debris; serial and a second stamped number share the plate · holes at product, design |
+| 07-vq12-overstamp.jpg | vickers-vq-20 | `25VQ12A 1B20` | `25VQ12A 1?20` | 0.72 | holes | stamped plate, rust bloom; the port-position character is overstamped and a corrected B is stamped above the line · holes at portPosition, design, rot |
+| 08-vq14.jpg | vickers-vq-20 | `25VQ14A 1C20` | `25VQ14A 1C20` | 0.97 | exact | clean modern label, mild glare; a casting number sits below the plate |
+| 09-vq17-etched.jpg | vickers-vq-20 | `25VQ17A-11C20R` | `25V?17A-?1C2?P` | 0.50 | holes | laser-etched brushed aluminium, low contrast, scratched across the tail of the code · holes at vaneType, capacity, ports, shaft, portPosition, design, rot |
+| 10-vq21-greasy.jpg | vickers-vq-20 | `25VQ21A 11C20 LH` | `25VQ21A 11C20 LH` | 0.92 | exact | grease and dirt over the plate and its surround; the LH rotation suffix is set off from the code |
+
+**10 photos — exact 5 (50%) · holes 5 (50%) · wrong 0 (0%)**
+
+Nothing wrong entered a packet in 10 of 10 reads (100%). A "holes" read is a resolvable session: the technician answers what the photograph did not settle.
+
+**exact 5 · holes 5 · wrong 0.** The rows are worth more than the totals:
+
+- **The one confident character error was caught by the grammar, not by confidence.**
+  `06-charlynn-1044` read the leading zero of `005` as `C` at 0.55. `C05` matches no legal token, so
+  the position opened instead of settling, and the packet stayed unresolved rather than going wrong
+  — the same lesson as the probe's `A10VS0`, now on a real plate.
+- **The two deliberately hard plates behaved.** The overstamped port position on
+  `07-vq12-overstamp` — a struck-over character with a corrected `B` punched in above the line —
+  came back `1?20`, not a guess. The low-contrast etching on `09-vq17-etched` came back with three
+  `?` rather than a plausible model number.
+- **Image quality was again rarely the problem.** A plate at 30% of the frame (`04`), a greasy plate
+  (`10`) and a worn painted valve plate (`05`) all read exactly. What cost reads was character-level
+  ambiguity — `O` against `0`, an overstamp, worn etching — which is the failure mode the `?`
+  contract exists for.
+- **Confidence tracked difficulty this time**: 0.97 and 0.92 on the two clean labels, 0.50 on the
+  two worst plates. It did not track it on the probe's one `wrong` row, and one run of ten is not
+  evidence that it now does.
+- **Every read came back on the first attempt.** The validated-retry loop was never exercised.
+- **Two of the five holes were not the photograph's fault**, and one row scored better than it read.
+  Both are findings about the engine rather than the camera; they are written up below.
 
 ## Synthetic probe (2026-08-26) — a fixture, not the rate
 
@@ -178,6 +252,72 @@ input is known to be a whole code, and unread trailing positions stay holes — 
 resolver already knows how to turn into questions. That touches parse semantics and the
 schema feature added in Sprint 5.1, so it is a decision to take deliberately rather than a
 patch to slip in here.
+
+## Finding: a faithful transcription can score worse than a tidied one
+
+`02-a10vso-18-worn` read `A10VSO 18 DFR1/31 R-PPA 12 N 00` against a golden of
+`A10VSO 18 DFR1/31R-PPA12N00` and scored **holes at `throughdrive`**. The read is not wrong. It is
+what the plate prints: that era of Brueninghaus plate sets the code in spaced groups, and the model
+transcribed the spacing it saw. `06-charlynn-1044` is half the same story — the plate stamps
+`104 1044 005`, the read preserved that, and `product` opened because the legal token is `104-1044`.
+Its second hole, `design`, is a real misread (`005` read as `C05`); the spacing cost it the first
+one regardless.
+
+So of the five holes in this run, one is entirely an artefact of spacing and another is half one.
+Neither position was illegible in the photograph.
+
+```
+pnpm decode rexroth-a10vso-31 "A10VSO 18 DFR1/31R-PPA12N00"      → candidates=1
+pnpm decode rexroth-a10vso-31 "A10VSO 18 DFR1/31R-PPA 12 N 00"   → candidates=4
+pnpm decode danfoss-charlynn-2000-005 "104-1044-005"             → candidates=1
+pnpm decode danfoss-charlynn-2000-005 "104 1044 005"             → candidates=184
+```
+
+The two halves of the system disagree, and each is internally reasonable. `OCR_INSTRUCTIONS` rule 1
+tells the model to transcribe "character for character, including spaces, slashes, hyphens and dots
+as they appear. Do not normalize spacing" — and the schema comment on `OcrRead.text` promises that
+"the resolver normalizes". The resolver then does not: `normalize.collapseWhitespace` is
+`s.replace(/\s+/g, " ")` (`packages/core/src/parse.ts:15`), which collapses *runs* of whitespace to
+one space and never removes a space from inside a group. So the system asks for spacing it cannot
+parse, and a plate that prints spaced groups loses positions that were legible all along.
+
+The consequence is not a wrong packet — it is holes, so the resolver asks and the technician
+answers, which is the designed behaviour. But it is a hole the photograph did not leave: the
+character is on the plate, legible, and correctly transcribed. The bench asks a question it already
+has the answer to, and the read rate understates what the camera achieved.
+
+**The fix does not belong in the prompt.** Teaching the model to tidy its output is teaching it to
+edit what it sees, which is exactly what rule 1 and the no-family-hint rule exist to prevent. It
+belongs in the normalizer, which is grammar data: for these families whitespace inside a code
+carries no information, and `normalize` should be able to say so — a third flag alongside
+`uppercase` and `collapseWhitespace`, set per family. That is a schema change plus a data change,
+which is the shape this codebase wants ("if a family needs application code, the schema is wrong"),
+but it is a deliberate change to the parse surface rather than a patch to slip in beside a
+measurement. Left for its own commit, like the truncation finding above.
+
+## Finding: a special code the grammar has no position for is invisible to the score
+
+`01-a10vso-45-so405` scored **exact** on a read that dropped `-SO405`, which its plate prints
+plainly. The A10VSO grammar has no position for the special suffix, so `parse` leaves it as trailing
+text, and `scoreRead` — which compares position by position — never sees it:
+
+```
+pnpm decode rexroth-a10vso-31 "A10VSO45DFR1/31R-PPA12N00-SO405"  → ! $end@27: trailing text "-SO405"
+```
+
+Two things follow, pointing in different directions.
+
+**For this run it is fair but flattering.** Golden and read are parsed the same way, so the
+comparison is honest; it simply measures less than the table looks like it measures. Rows 01 and 03
+are scored on thirteen positions, and the special code is not one of them.
+
+**For the product it is a gap**, and it is the truncation finding above wearing different clothes. An
+`SO` number is the factory's record that the unit departs from the catalogue build — the kind of
+fact that decides whether a seal kit fits. Today a code carrying one parses to a catalogue packet,
+with a `trailing text` diagnostic as the only signal that anything was dropped, and the diagnostic
+does not stop `status: resolved`. Both findings are the same shape: the grammar's silence about part
+of a code reads downstream as a claim about the unit. Whatever notion of completeness fixes the
+truncation case should decide this one too.
 
 ## What is deliberately not done
 

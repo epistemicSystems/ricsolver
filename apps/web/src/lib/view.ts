@@ -10,7 +10,7 @@ import {
   type Diagnostic,
   type RepairPacket,
 } from "@resolver/core/browser";
-import type { BomRow, DecodeSegment, EvidenceItem, KitRow, ProcedureRow, ProvenanceInfo, SpecRow } from "@resolver/ui";
+import type { BomRow, DecodeSegment, EvidenceItem, KitRow, ProcedureRow, ProvenanceInfo, SessionMethod, SessionRow, SpecRow } from "@resolver/ui";
 import type { Session } from "../store/types";
 
 /** Everything a screen shows, derived from the evidence log by calling the pure resolver. */
@@ -181,9 +181,71 @@ export function exportFileName(packet: RepairPacket, failedParts: boolean): stri
   return `${failedParts ? "failed-parts" : "packet"}_${base}.json`;
 }
 
+// ---------------------------------------------------------------------------
+// Sessions → the bench log (TDD §6 Timing). The north-star number is seconds from `startedAt`
+// to the first repair-resolved moment; everything else on a row is read back from the log.
+// ---------------------------------------------------------------------------
+export type BundleLookup = (familyId: string) => FamilyBundle | undefined;
+
+/** Seconds from start to repair-resolved, or null while the session is still open. */
+export function secondsToResolve(session: Pick<Session, "startedAt" | "resolvedAt">): number | null {
+  if (!session.resolvedAt) return null;
+  return Math.max(0, Math.round((new Date(session.resolvedAt).getTime() - new Date(session.startedAt).getTime()) / 1000));
+}
+
+export const formatSeconds = (s: number): string => (s < 60 ? `${s}s` : `${Math.floor(s / 60)}m ${s % 60}s`);
+
 export function formatDuration(startedAt: string, endedAt: string | null): string {
-  if (!endedAt) return "not yet resolved";
-  const ms = Math.max(0, new Date(endedAt).getTime() - new Date(startedAt).getTime());
-  const s = Math.round(ms / 1000);
-  return s < 60 ? `resolved in ${s}s` : `resolved in ${Math.floor(s / 60)}m ${s % 60}s`;
+  const s = secondsToResolve({ startedAt, resolvedAt: endedAt });
+  return s === null ? "not yet resolved" : `resolved in ${formatSeconds(s)}`;
+}
+
+/** How the session began, from its first entry: a typed code, a confirmed nameplate read, or the family alone. */
+export function sessionMethod(session: Pick<Session, "evidence">): SessionMethod {
+  const first = session.evidence[0];
+  if (first?.kind === "codeText") return first.source === "ocr" ? "ocr" : "typed";
+  return "family";
+}
+
+/** The code the session works from: the latest code text still in force, or null when none is. */
+export function sessionCode(trail: Evidence[]): string | null {
+  const last = [...trail].reverse().find((e) => e.kind === "codeText" && typeof e.raw === "string");
+  return last ? (last.raw as string) : null;
+}
+
+const pad2 = (n: number): string => String(n).padStart(2, "0");
+
+/** `2026-08-25` in local time — the bench's own calendar day, not UTC's. */
+export const localDate = (d: Date): string => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+
+/** `2026-08-25 14:02` in local time: the log's date column, the same in every locale. */
+export function formatStarted(iso: string): string {
+  const d = new Date(iso);
+  return `${localDate(d)} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+}
+
+/** The bench log, newest first; each session is resolved once more so its row can name the replacement code. */
+export function toSessionRows(sessions: Session[], bundleFor: BundleLookup): SessionRow[] {
+  return [...sessions]
+    .sort((a, b) => b.startedAt.localeCompare(a.startedAt))
+    .map((s) => {
+      const bundle = bundleFor(s.familyId);
+      const packet = bundle ? resolve(bundle, s.evidence) : null;
+      const seconds = secondsToResolve(s);
+      return {
+        id: s.id,
+        family: bundle?.family.displayName ?? s.familyId,
+        code: sessionCode(packet?.evidenceTrail ?? []),
+        method: sessionMethod(s),
+        started: formatStarted(s.startedAt),
+        duration: seconds === null ? null : formatSeconds(seconds),
+        replacementCode: packet?.replacementCode ?? null,
+      };
+    });
+}
+
+/** `3 sessions · 2 resolved`. */
+export function sessionCountLabel(rows: SessionRow[]): string {
+  const resolved = rows.filter((r) => r.duration !== null).length;
+  return `${rows.length} ${rows.length === 1 ? "session" : "sessions"} · ${resolved} resolved`;
 }

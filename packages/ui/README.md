@@ -14,7 +14,7 @@ import { BenchShell, DecodeStrip, DiscriminatorCard, Diagram, buildDiagramSvg } 
   Tabs, Tooltip.
 - **Resolver**: AppShell, BenchShell, BomTable, CandidateCounter, CodeInput, DecodeStrip, Diagram,
   DiagramThreeView, DiscriminatorCard, EvidenceTrail, FamilyChip, KitList, NameplateCapture, PacketStatus,
-  ProcedureList, ProvenanceBadge, ReplacementCode, SpecList.
+  ProcedureList, ProvenanceBadge, ReplacementCode, SessionLog, SpecList.
 
 Domain components take plain view-model props (see each `*Props` interface) — never core types — so the
 app maps a `RepairPacket` onto them and the library has no dependency on `@resolver/core`.

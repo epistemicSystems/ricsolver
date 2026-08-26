@@ -79,3 +79,9 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
   `stamp`). Spot-checked `DecodeStrip`, `Diagram`, `BenchShell`, `DiagramThreeView` by name (`--max-stories 7`): all still
   match — the fixture's domains are ≤ 3 tokens, so the `N possible` treatment is verified by the bench app, not by a story.
   A `DecodeStrip` story with a large domain would make it story-verifiable next time.
+
+## Sprint 4.4 (2026-08-25): SessionLog added — re-sync pending
+
+- `Resolver/SessionLog` (stories `Default`, `ReadOnly`, `Empty`) is the bench log: one row per session with its
+  time to repair-resolved, rows reopen a session. 32 components. Not yet synced to claude.ai/design — rebuild
+  `dist/` + the reference storybook and run the driver; expect 1 added, everything else verified-by-upload.

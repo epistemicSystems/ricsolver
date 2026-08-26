@@ -10,6 +10,7 @@ import type { EvidenceItem } from "../components/EvidenceTrail";
 import type { KitRow } from "../components/KitList";
 import type { ProcedureRow } from "../components/ProcedureList";
 import type { ProvenanceInfo } from "../components/ProvenanceBadge";
+import type { SessionRow } from "../components/SessionLog";
 import type { SpecRow } from "../components/SpecList";
 
 export const validated: ProvenanceInfo = {
@@ -193,3 +194,10 @@ export const diagramModel: DiagramModel = {
     { id: "port-b", label: "Port B", primitive: { shape: "cylinder", r: 0.09, len: 0.16 }, x: 1.12, ex: 1.86, attachedTo: "end-cap", offset: [-0.06, -0.18, 0.42] },
   ],
 };
+
+/** Three bench sessions: typed and resolved, read from the nameplate and narrowed, started from the family and still open. */
+export const sessionRows: SessionRow[] = [
+  { id: "s1", family: "Fixture FX /10", code: "FX 20 C1/10L-VM", method: "typed", started: "2026-08-25 14:02", duration: "12s", replacementCode: "FX 20 C1/10L-VM" },
+  { id: "s2", family: "Fixture FX /10", code: "FX 45 ?/10-N", method: "ocr", started: "2026-08-25 13:41", duration: "1m 48s", replacementCode: "FX 45 C2/10R-N" },
+  { id: "s3", family: "Fixture FX /10", code: null, method: "family", started: "2026-08-25 13:12", duration: null, replacementCode: null },
+];

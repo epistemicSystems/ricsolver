@@ -13,6 +13,8 @@ evidence walks the bench backwards through the same frame. Spec: `docs/design/be
 | `src/store/session.ts` | Zustand store; `Session` = append-only `Evidence[]` + bench marks (`failedItems`, `accepted`, `resolvedAt`) |
 | `src/store/db.ts` | Dexie (IndexedDB) mirror; `main.tsx` awaits `hydrate()` before the first render |
 | `src/data/families.ts` | Bundles `data/families/*` at build time (airplane mode); validates with the schemas; loads `diagram.json` |
+| `src/lib/csv.ts` | The session-timing export (TDD §6 Timing): `timingCsv(sessions, bundleFor)` — one row per session, oldest first, `secondsToResolve` = `startedAt` → first repair-resolved. The north-star number comes from this file and nowhere else |
+| `src/pwa.ts` + `src/store/pwa.ts` | Service-worker registration (`registerBench()`, called once in `main.tsx`) and the offline status the entry pane shows: `cached`, `updateReady`. `registerType: "prompt"` — an update never reloads a live session |
 | `src/lib/features.ts` | Flags — `VITE_THREE_VIEW=1` shows the 3D toggle |
 | `src/screens/Review.tsx` | `/review` + `/review/<family>` — Sprint 2.3 validation tool over `@resolver/schemas/review` rows; POSTs to the dev server's `/__review` endpoint (`vite.config.ts`), which writes `data/families` through `@resolver/pipeline`. Dev-only: a static build browses provenance read-only |
 
@@ -22,4 +24,22 @@ evidence walks the bench backwards through the same frame. Spec: `docs/design/be
 - Retraction appends `{retracts: id}`; nothing is ever removed from `evidence`.
 - **Only allow-listed classes.** The app runs no Tailwind; `@resolver/ui/style.css` is the whole stylesheet. Write `className` as string literals from `packages/ui/README.md`'s table — `src/allowlist.test.tsx` fails on anything else, including computed classNames and `cn()`.
 - Layout glue is the UI package's components (`BenchShell`, `SectionHeading`, cards as `rounded-lg border border-border bg-card p-4`). Needing a class outside the list means the design system needs the component, not the app the class.
-- Tests live next to the screens (`bench.*.test.tsx`) and run from the repo root against `fixture-tiny`; keep one per shell state.
+- Tests live next to the screens (`bench.*.test.tsx`) and run from the repo root against `fixture-tiny`; keep one per shell state (`bench.log.test.tsx` covers the bench log, CSV, and offline status on the entry pane).
+- The bench log on the entry pane (`SessionLog` rows + "Export timing CSV") is the only place sessions are listed. It has no delete: the log is the metric's record, and test sessions are filtered in the spreadsheet, not erased on the bench.
+
+## Offline (PWA)
+
+`vite.config.ts` runs `vite-plugin-pwa` (generateSW): the shell, the bundled `data/families`, and the icons in
+`public/` are precached, so resolution, viewing, and export never touch the network (TDD §6, plan Sprint 4.4).
+The worker exists only in a production build — `pnpm dev` serves the review endpoint and HMR without it, so
+verify airplane mode against the build:
+
+```
+pnpm build && pnpm --filter @resolver/web exec vite preview --port 4174    # open it once online → "Cached for offline use"
+```
+
+then cut the network and reload: entry, a decode, `/session/<id>/packet`, the bench log, and both exports must work.
+(Verified 2026-08-25 with Playwright against this recipe: every navigation and asset served by the worker, zero
+requests attempted offline.) On a LAN host the worker needs a secure context — `localhost` or HTTPS; plain
+`http://<ip>` never registers it. `public/icon.svg` is the icon source; the PNGs (192, 512, apple-touch 180) are the
+same four bars rasterized full-bleed, so they serve `any` and `maskable`.

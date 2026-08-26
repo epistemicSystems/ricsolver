@@ -44,4 +44,5 @@ export * from "./components/PacketStatus";
 export * from "./components/ProcedureList";
 export * from "./components/ProvenanceBadge";
 export * from "./components/ReplacementCode";
+export * from "./components/SessionLog";
 export * from "./components/SpecList";

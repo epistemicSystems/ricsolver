@@ -3,13 +3,15 @@ import { Navigate, useNavigate, useParams } from "react-router-dom";
 import type { Evidence } from "@resolver/schemas";
 import { answerEvidence, codeEvidence } from "@resolver/core/browser";
 import { BenchShell } from "@resolver/ui";
-import { families, type LoadedFamily } from "../data/families";
+import { families, findFamily, type LoadedFamily } from "../data/families";
 import { benchFamilies, type BenchFamily } from "../data/library";
-import { downloadJson } from "../lib/export";
+import { timingCsv, timingCsvFileName } from "../lib/csv";
+import { downloadJson, downloadText } from "../lib/export";
 import { newId } from "../lib/ids";
 import { currentFamilies, familyForCode } from "../lib/route";
 import { useSession } from "../lib/useSession";
-import { benchState, exportFileName, toBomRows, type BenchState, type Derived } from "../lib/view";
+import { benchState, exportFileName, toBomRows, toSessionRows, type BenchState, type Derived } from "../lib/view";
+import { usePwaStore } from "../store/pwa";
 import { useSessionStore, type Session } from "../store/session";
 import { DiagramPane } from "./bench/DiagramPane";
 import { EntryLeft, EntryRight, OCR_STUB_CONFIDENCE } from "./bench/EntryPanes";
@@ -17,6 +19,8 @@ import { ResolvedRight } from "./bench/ResolvedRight";
 import { ResolvingRight } from "./bench/ResolvingRight";
 
 const RIGHT_LABEL: Record<BenchState, string> = { entry: "Entry", resolving: "Resolving", resolved: "Resolved" };
+
+const bundleFor = (familyId: string) => findFamily(familyId)?.bundle;
 
 const familyEvidence = (id: string, familyId: string): Evidence => ({ id, kind: "familyGuess", source: "manual", confidence: 1, implies: { always: true }, raw: familyId });
 
@@ -49,6 +53,10 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
   const accept = useSessionStore((s) => s.accept);
   const markResolved = useSessionStore((s) => s.markResolved);
   const toggleFailed = useSessionStore((s) => s.toggleFailed);
+  const sessions = useSessionStore((s) => s.sessions);
+  const cached = usePwaStore((s) => s.cached);
+  const updateReady = usePwaStore((s) => s.updateReady);
+  const applyUpdate = usePwaStore((s) => s.applyUpdate);
 
   const { bundle } = family;
   const packet = derived?.packet ?? null;
@@ -59,6 +67,9 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
   const [anchorHold, setAnchorHold] = React.useState(false);
   const [note, setNote] = React.useState<string | null>(null);
   const [exportedLine, setExportedLine] = React.useState<string | null>(null);
+  const [timingLine, setTimingLine] = React.useState<string | null>(null);
+  // The bench log is an entry-pane view; it re-resolves every session, so only build it there.
+  const logRows = React.useMemo(() => (state === "entry" ? toSessionRows(Object.values(sessions), bundleFor) : []), [sessions, state]);
 
   // Landing on /session/:id/packet is the same act as pressing "Open packet".
   React.useEffect(() => {
@@ -109,6 +120,11 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
     });
     setExportedLine(`${filename} → bench export folder`);
   };
+  const exportTiming = () => {
+    const filename = timingCsvFileName(new Date());
+    downloadText(filename, timingCsv(Object.values(sessions), bundleFor), "text/csv");
+    setTimingLine(`${filename} → bench export folder`);
+  };
 
   const anchor = state === "resolving" && !anchorHold ? (packet?.next?.diagramAnchor ?? null) : null;
 
@@ -132,7 +148,17 @@ function BenchSession({ session, family, derived, packetRoute }: BenchSessionPro
 
   let right: React.ReactNode;
   if (state === "entry" || !session || !derived || !packet) {
-    right = <EntryRight defaultFamily={family} onSubmit={submitCode} />;
+    right = (
+      <EntryRight
+        defaultFamily={family}
+        onSubmit={submitCode}
+        sessions={logRows}
+        onOpenSession={(id) => navigate(`/session/${id}`)}
+        onExportTiming={exportTiming}
+        timingLine={timingLine}
+        offline={{ cached, updateReady, onApplyUpdate: applyUpdate }}
+      />
+    );
   } else if (state === "resolving") {
     right = (
       <ResolvingRight

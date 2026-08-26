@@ -22,7 +22,8 @@ pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages][|role] �
 pnpm pipeline:extract-bom <familyId> --doc …    # parts tables → drafts/bom.draft.json + kits.draft.json, predicates over the committed grammar
 pnpm pipeline:diff <familyId>      # acceptance: drafts vs committed — blocking (values/attrs/qty/exprs) fails, prose (wording) reports
 pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev
-pnpm dev                           # the bench at :5173 (builds @resolver/ui first)
+pnpm dev                           # the bench at :5173 (builds @resolver/ui first); no service worker in dev
+pnpm build && pnpm --filter @resolver/web exec vite preview --port 4174   # the bench as installed: PWA + airplane mode (see apps/web/CLAUDE.md)
 pnpm storybook                     # component catalog at :6006
 pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # one file
 ```
@@ -69,6 +70,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 - Class-keyed token blocks in `packages/ui/src/styles.css` (`.dark`, `.rs-*`) must stay outside `@layer` or Tailwind drops them.
 - `apps/web` runs no Tailwind of its own: only the classes in `packages/ui/README.md`'s allow-list exist, and `allowlist.test.tsx` fails on anything else.
 - The three.js diagram view is behind `VITE_THREE_VIEW=1` and is tree-shaken out otherwise.
+- The bench's service worker (`vite-plugin-pwa`) is emitted only by `vite build`; `pnpm dev` has none. `workbox-window` is a direct dependency of `apps/web` because pnpm won't hoist the plugin's peer.
 - After changing `packages/ui/src`, rebuild `dist/` (`pnpm --filter @resolver/ui build`) before running the app; apps/web consumes `dist`.
 
 ## Git etiquette

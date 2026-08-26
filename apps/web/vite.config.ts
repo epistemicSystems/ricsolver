@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin, type ViteDevServer } from "vite";
 import react from "@vitejs/plugin-react";
+import { VitePWA } from "vite-plugin-pwa";
 import path from "node:path";
 import type { ReviewDecision } from "@resolver/schemas/review";
 
@@ -47,7 +48,40 @@ function reviewWriter(): Plugin {
   };
 }
 
+/**
+ * The bench is a PWA (TDD §6, plan Sprint 4.4): the shell and the bundled family data are
+ * precached, so resolution, viewing, and export never touch the network. `prompt`, not
+ * `autoUpdate`: a new build waits for "Reload for the update" instead of reloading a session out
+ * from under a technician. The worker is only emitted by `vite build`; `pnpm dev` runs without it.
+ */
+const pwa = VitePWA({
+  registerType: "prompt",
+  includeAssets: ["icon.svg", "apple-touch-icon.png"],
+  manifest: {
+    name: "Resolver bench",
+    short_name: "Resolver",
+    description: "Model code in, verified repair packet out. Resolution runs on the bench, offline.",
+    start_url: "/",
+    display: "standalone",
+    background_color: "#ffffff",
+    theme_color: "#183162",
+    icons: [
+      { src: "icon-192.png", sizes: "192x192", type: "image/png", purpose: "any maskable" },
+      { src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "any maskable" },
+      { src: "icon.svg", sizes: "any", type: "image/svg+xml" },
+    ],
+  },
+  workbox: {
+    globPatterns: ["**/*.{js,css,html,svg,png,ico,webmanifest}"],
+    // The family data rides inside the main chunk (import.meta.glob, eager); leave room for it and for three.js.
+    maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+    cleanupOutdatedCaches: true,
+    // The dev-only review endpoint is never a page.
+    navigateFallbackDenylist: [/^\/__review/],
+  },
+});
+
 export default defineConfig({
-  plugins: [react(), reviewWriter()],
+  plugins: [react(), reviewWriter(), pwa],
   resolve: { dedupe: ["react", "react-dom"] },
 });

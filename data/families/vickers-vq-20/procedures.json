@@ -1,0 +1,122 @@
+[
+  {
+    "id": "vq-cartridge-replacement",
+    "title": "Cartridge kit replacement",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 2, exploded view and the assembly notes around the cartridge stack",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, exploded view and the assembly notes around the cartridge stack",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-reverse-rotation",
+    "title": "Reversing a cartridge kit's rotation",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 2, note: remove the two 413834 screws, reverse the inlet support plate 430805 and outlet support plate 419079, align with the pump cover, torque to 50 lb·in",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, note: remove the two 413834 screws, reverse the inlet support plate 430805 and outlet support plate 419079, align with the pump cover, torque to 50 lb·in",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-shaft-seal",
+    "title": "Shaft seal installation",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 2, “WIPE O.D. OF SEAL WITH OIL BEFORE PRESSING INTO BODY. APPLY GREASE TO SEAL I.D. BEFORE INSTALLATION OF SHAFT”; p. 3, seal orientation notes (spring-loaded member toward the bearing; flush with the pilot face facing inward)",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, “WIPE O.D. OF SEAL WITH OIL BEFORE PRESSING INTO BODY. APPLY GREASE TO SEAL I.D. BEFORE INSTALLATION OF SHAFT”; p. 3, seal orientation notes (spring-loaded member toward the bearing; flush with the pilot face facing inward)",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-cover-torque",
+    "title": "Cover screw torque",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 2, cover table: SCREW (4 REQ’D), TORQUE TO 65-75 LB. FT",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table: SCREW (4 REQ’D), TORQUE TO 65-75 LB. FT",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-vane-orientation",
+    "title": "Vane orientation in the rotor",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 3, “SHARP EDGE OF VANE MUST LEAD DIRECTION OF ROTATION” with the cover-end L.H./R.H. drawings",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, “SHARP EDGE OF VANE MUST LEAD DIRECTION OF ROTATION” with the cover-end L.H./R.H. drawings",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-parts-ordering",
+    "title": "Parts ordering, and the left-hand kit suffix",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 4, PARTS ORDERING: kits are assembled and tested for a rotation; add suffix “L” to the kit number for left hand",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, PARTS ORDERING: kits are assembled and tested for a rotation; add suffix “L” to the kit number for left hand",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-fluid-cleanliness",
+    "title": "Fluid cleanliness for service life",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 4, ISO cleanliness code 18/16/13 or cleaner, full-flow filtration",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, ISO cleanliness code 18/16/13 or cleaner, full-flow filtration",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-overhaul",
+    "title": "Overhaul — see manual I-3144-S",
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 2, “WARNING: USE THIS FOR PARTS INFORMATION ONLY. SEE OVERHAUL MANUAL I-3144-S FOR MAINTENANCE INFORMATION.” I-3144-S is not in hand; this row is the pointer, never a reproduction",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, “WARNING: USE THIS FOR PARTS INFORMATION ONLY. SEE OVERHAUL MANUAL I-3144-S FOR MAINTENANCE INFORMATION.” I-3144-S is not in hand; this row is the pointer, never a reproduction",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  }
+]

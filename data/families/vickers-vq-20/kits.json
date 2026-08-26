@@ -1,0 +1,1605 @@
+[
+  {
+    "kitId": "cart-kit-12",
+    "partNo": "416439",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "12"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ12A, column CART. KIT; contents from the band header \"THESE PARTS ARE INCLUDED IN CARTRIDGE KIT\" spanning columns SCREW–OUTLET SUPPORT PLATE plus the ✳-marked callouts 154095 (p. 2), 588507, 154078 and 419673 (p. 3)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-12-l",
+    "partNo": "416439-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "12"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ12A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING: \"KITS ARE ASSEMBLED AND TESTED FOR EITHER RIGHT OR LEFT HAND ROTATION. IF LEFT HAND ROTATION IS REQUIRED, IT SHOULD BE SPECIFIED ON PARTS ORDER BY ADDING SUFFIX \"L\" TO KIT NUMBER. FOR EXAMPLE, 416439-L.\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-12-f3",
+    "partNo": "421570",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "12"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ12A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-12-f3-l",
+    "partNo": "421570-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "12"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ12A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING: \"IF LEFT HAND ROTATION IS REQUIRED, IT SHOULD BE SPECIFIED ON PARTS ORDER BY ADDING SUFFIX \"L\" TO KIT NUMBER. FOR EXAMPLE, 416439-L.\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-14",
+    "partNo": "416440",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "14"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ14A, column CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-14-l",
+    "partNo": "416440-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "14"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ14A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING: \"IF LEFT HAND ROTATION IS REQUIRED, IT SHOULD BE SPECIFIED ON PARTS ORDER BY ADDING SUFFIX \"L\" TO KIT NUMBER. FOR EXAMPLE, 416439-L.\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-14-f3",
+    "partNo": "421571",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "14"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ14A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-14-f3-l",
+    "partNo": "421571-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "14"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ14A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-17",
+    "partNo": "416441",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "17"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ17A, column CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-17-l",
+    "partNo": "416441-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "17"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ17A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-17-f3",
+    "partNo": "421572",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "17"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ17A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-17-f3-l",
+    "partNo": "421572-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "17"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ17A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-19",
+    "partNo": "421232",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "19"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ19A, column CART. KIT — printed 421232, breaking the 4164xx run of the adjacent rows; transcribed as printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-19-l",
+    "partNo": "421232-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "19"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ19A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-19-f3",
+    "partNo": "421573",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "19"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ19A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-19-f3-l",
+    "partNo": "421573-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "19"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ19A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-21",
+    "partNo": "416442",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "21"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ21A, column CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-21-l",
+    "partNo": "416442-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "21"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ21A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-21-f3",
+    "partNo": "421574",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "21"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ21A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-21-f3-l",
+    "partNo": "421574-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "21"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ21A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-24",
+    "partNo": "417052",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "24"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ24A, column CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-24-l",
+    "partNo": "417052-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "24"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ24A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-24-f3",
+    "partNo": "421645",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "24"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ24A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-24-f3-l",
+    "partNo": "421645-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "24"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ24A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-28",
+    "partNo": "416452",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "28"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ28A, column CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-28-l",
+    "partNo": "416452-L",
+    "name": "CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "28"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ28A, column CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-28-f3",
+    "partNo": "421646",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "28"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "right"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ28A, column F3 CART. KIT",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "cart-kit-28-f3-l",
+    "partNo": "421646-L",
+    "name": "F3 CART. KIT",
+    "includes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "capacity",
+            "28"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        },
+        {
+          "attr": [
+            "rot",
+            "rotation",
+            "eq",
+            "left"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ28A, column F3 CART. KIT, with the left-hand suffix per p. 4, PARTS ORDERING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "single-shaft-seal-kit",
+    "partNo": "920021",
+    "name": "SINGLE SHAFT SEAL KIT",
+    "includes": [
+      "4",
+      "16",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "mounting",
+            "shaftSeals",
+            "eq",
+            "single"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, legend box \"▲ INCLUDED IN SINGLE SHAFT SEAL KIT 920021 / F3 EQUIVALENT 920023\"; contents taken from the ▲-marked callouts — SEAL PACK 433764 (p. 2 capacity table header), 154095 (p. 2), 588507, 154078, 419673 (p. 3) — plus SHAFT SEAL 394976 (p. 3), the only shaft seal without the \"S\" FLANGE MOUNTED MODELS ONLY restriction",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "single-shaft-seal-kit-f3",
+    "partNo": "920023",
+    "name": "SINGLE SHAFT SEAL KIT F3 EQUIVALENT",
+    "includes": [
+      "4",
+      "16",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "mounting",
+            "shaftSeals",
+            "eq",
+            "single"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, legend box \"▲ INCLUDED IN SINGLE SHAFT SEAL KIT 920021 / F3 EQUIVALENT 920023\", F3 EQUIVALENT line",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "double-shaft-seal-kit",
+    "partNo": "920022",
+    "name": "DOUBLE SHAFT SEAL KIT",
+    "includes": [
+      "4",
+      "15",
+      "16",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "mounting",
+            "shaftSeals",
+            "eq",
+            "double"
+          ]
+        },
+        {
+          "not": {
+            "eq": [
+              "viton",
+              "F3-"
+            ]
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, legend box \"▲ △ INCLUDED IN DOUBLE SHAFT SEAL KIT 920022 / F3 EQUIVALENT 920024\"; contents are the ▲-marked parts plus the △-marked SHAFT SEAL 429283 (p. 3)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "double-shaft-seal-kit-f3",
+    "partNo": "920024",
+    "name": "DOUBLE SHAFT SEAL KIT F3 EQUIVALENT",
+    "includes": [
+      "4",
+      "15",
+      "16",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "appliesWhen": {
+      "and": [
+        {
+          "attr": [
+            "mounting",
+            "shaftSeals",
+            "eq",
+            "double"
+          ]
+        },
+        {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, legend box \"▲ △ INCLUDED IN DOUBLE SHAFT SEAL KIT 920022 / F3 EQUIVALENT 920024\", F3 EQUIVALENT line",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "kitId": "mounting-kit-fb-b-10",
+    "partNo": "FB-B-10",
+    "name": "MOUNTING KIT FB-B-10",
+    "includes": [
+      "24",
+      "25"
+    ],
+    "appliesWhen": {
+      "eq": [
+        "mounting",
+        "F"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table, column INCLUDED IN MOUNTING KIT FB-B-10, which spans the SCREW (2 REQ'D) 205533 and MOUNTING BRACKET 199491 columns",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

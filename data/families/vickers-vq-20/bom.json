@@ -1,0 +1,1055 @@
+[
+  {
+    "itemNo": "1",
+    "partNo": "41384",
+    "desc": "SCREW",
+    "qty": 2,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "25",
+          "26"
+        ]
+      ]
+    },
+    "notes": "2 REQ'D",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column SCREW (2 REQ'D), merged value spanning rows 2*VQ12A–2*VQ21A (the whole 2* series group, hence keyed on series); note: the p. 2 note box prints \"REMOVE THE TWO (2) 413834 SCREWS\" — the table column value 41384 is carried as printed and the discrepancy is unconfirmed elsewhere in this document",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "1",
+    "partNo": "41654",
+    "desc": "SCREW",
+    "qty": 2,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "30",
+          "31"
+        ]
+      ]
+    },
+    "notes": "2 REQ'D",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column SCREW (2 REQ'D), merged value spanning rows 3*VQ24A–3*VQ28A (the whole 3* series group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "2",
+    "partNo": "422207",
+    "desc": "PIN",
+    "qty": 2,
+    "appliesWhen": {
+      "always": true
+    },
+    "notes": "2 REQ'D",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column PIN (2 REQ'D), single merged value spanning rows 2*VQ12A–3*VQ28A",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "3",
+    "partNo": "430805",
+    "desc": "INLET SUPPORT PLATE (INCLUDES BUSHING)",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column INLET SUPPORT PLATE, single merged value \"430805 (INCLUDES BUSHING)\" spanning rows 2*VQ12A–3*VQ28A; confirmed by p. 2 note box \"REVERSE THE LOCATION OF THE INLET SUPPORT PLATE 430805\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "4",
+    "partNo": "433764",
+    "desc": "SEAL PACK S/A",
+    "qty": 4,
+    "appliesWhen": {
+      "always": true
+    },
+    "notes": "4 REQ'D",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column ▲SEAL PACK (4 REQ'D), single merged value \"433764 S/A\" spanning rows 2*VQ12A–3*VQ28A",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "5",
+    "partNo": "923956",
+    "desc": "FLEX-SIDE PLATE KIT",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column FLEX-SIDE PLATE KIT, single merged value spanning rows 2*VQ12A–3*VQ28A",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "6",
+    "partNo": "270597",
+    "desc": "ROTOR",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "25",
+          "26"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column ROTOR, merged value spanning rows 2*VQ12A–2*VQ21A (the whole 2* series group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "6",
+    "partNo": "262152",
+    "desc": "ROTOR",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "30",
+          "31"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column ROTOR, merged value spanning rows 3*VQ24A–3*VQ28A (the whole 3* series group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "7",
+    "partNo": "922710",
+    "desc": "VANE KIT (10 VANES & 10 INSERTS)",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "25",
+          "26"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column VANE KIT (10 VANES & 10 INSERTS), merged value spanning rows 2*VQ12A–2*VQ21A (the whole 2* series group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "10 VANES & 10 INSERTS"
+  },
+  {
+    "itemNo": "7",
+    "partNo": "922648",
+    "desc": "VANE KIT (10 VANES & 10 INSERTS)",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "30",
+          "31"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column VANE KIT (10 VANES & 10 INSERTS), merged value spanning rows 3*VQ24A–3*VQ28A (the whole 3* series group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    },
+    "notes": "10 VANES & 10 INSERTS"
+  },
+  {
+    "itemNo": "8",
+    "partNo": "326984",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "12"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ12A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "8",
+    "partNo": "326985",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "14"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ14A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "8",
+    "partNo": "326986",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "17"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ17A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "8",
+    "partNo": "326987",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "19"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ19A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "8",
+    "partNo": "326988",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "21"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 2*VQ21A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "8",
+    "partNo": "234470",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "24"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ24A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "8",
+    "partNo": "224525",
+    "desc": "RING",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "capacity",
+        "28"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, row 3*VQ28A, column RING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "9",
+    "partNo": "419079",
+    "desc": "OUTLET SUPPORT PLATE",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, capacity table, column OUTLET SUPPORT PLATE, single merged value spanning rows 2*VQ12A–3*VQ28A; confirmed by p. 2 note box \"REVERSE THE LOCATION OF THE ... OUTLET SUPPORT PLATE 419079\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "942353",
+    "desc": "BODY S/A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "25",
+              "26"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "A",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, BODY S/A table, row MODEL 2*VQA/D-**-20, column BODY S/A",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "942378",
+    "desc": "BODY S/A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "25",
+              "26"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "B",
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, BODY S/A table, row MODEL 2*VQB/C-**-20, column BODY S/A",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "942354",
+    "desc": "BODY S/A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "30",
+              "31"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "A",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, BODY S/A table, row MODEL 3*VQA/D-**-20, column BODY S/A",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "942378",
+    "desc": "BODY S/A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "30",
+              "31"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "B",
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, BODY S/A table, row MODEL 3*VQB/C-**-20, column BODY S/A — printed as 942378, identical to the 2*VQB/C-**-20 row, although the A/D rows differ by series (942353 vs 942354); suspected misprint, carried as printed because no other table in this document confirms a different value",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "11",
+    "partNo": "1705",
+    "desc": "BEARING",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "25",
+          "30"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, MODEL / TYPE DUTY / BEARING table, rows 25VQ and 30VQ (TYPE DUTY STANDARD), column BEARING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "11",
+    "partNo": "232750",
+    "desc": "BEARING",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "26",
+          "31"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, MODEL / TYPE DUTY / BEARING table, rows 26VQ and 31VQ (TYPE DUTY HEAVY DUTY), column BEARING",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "238755",
+    "desc": "SHAFT",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "1"
+      ]
+    },
+    "notes": "STRAIGHT, KEYED",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row SHAFT NO. 1, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "242747",
+    "desc": "SHAFT",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "3"
+      ]
+    },
+    "notes": "KEYED WITH NUT",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row SHAFT NO. 3, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "242767",
+    "desc": "SHAFT",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "6"
+      ]
+    },
+    "notes": "KEYED SHAFT",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row SHAFT NO. 6, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "238929",
+    "desc": "SHAFT",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "11"
+      ]
+    },
+    "notes": "SPLINE",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row SHAFT NO. 11, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "478826",
+    "desc": "SHAFT",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "86"
+      ]
+    },
+    "notes": "STRAIGHT, KEYED, HEAVY DUTY",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row SHAFT NO. 86, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "13",
+    "partNo": "9955",
+    "desc": "KEY",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "1"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row 1, column KEY",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "13",
+    "partNo": "1617",
+    "desc": "KEY",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "3"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row 3, column KEY",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "13",
+    "partNo": "1617",
+    "desc": "KEY",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "6"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row 6, column KEY",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "13",
+    "partNo": "3418",
+    "desc": "KEY",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "86"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row 86, column KEY (row 11 / SPLINE prints \"——\" in this column, so no key line is emitted for shaft 11)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "14",
+    "partNo": "18755",
+    "desc": "NUT",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "shaft",
+        "3"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, row 3 (KEYED WITH NUT), column NUT — the only row with a printed value; rows 1, 6, 11 and 86 print \"——\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "15",
+    "partNo": "429283",
+    "desc": "SHAFT SEAL",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "mounting",
+        "S"
+      ]
+    },
+    "notes": "USE ON \"S\" FLANGE MOUNTED MODELS ONLY",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"△□● 429283 SHAFT SEAL (USE ON \"S\" FLANGE MOUNTED MODELS ONLY)\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "16",
+    "partNo": "394976",
+    "desc": "SHAFT SEAL",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"394976 SHAFT SEAL\" (no model restriction printed, unlike the 429283 callout)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "17",
+    "partNo": "190362",
+    "desc": "WASHER",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"190362 WASHER\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "18",
+    "partNo": "120128",
+    "desc": "SNAP RING",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"120128 SNAP RING\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "19",
+    "partNo": "191400",
+    "desc": "SNAP RING",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"191400 SNAP RING\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "20",
+    "partNo": "588507",
+    "desc": "BACK-IP RING",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"✳▲ 588507 BACK-IP RING\" — description transcribed as printed; \"BACK-IP\" is a suspected misprint for \"BACK-UP\" and is not confirmed anywhere else in this document",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "21",
+    "partNo": "154078",
+    "desc": "\"O\" RING",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"✳▲ 154078 \"O\" RING\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "22",
+    "partNo": "154095",
+    "desc": "\"O-RING\"",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, exploded-view callout \"✳▲ 154095 \"O-RING\"\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "23",
+    "partNo": "419673",
+    "desc": "RING SEALING",
+    "qty": 1,
+    "appliesWhen": {
+      "always": true
+    },
+    "notes": "ASSEMBLY NOTE: INSTALL IN BODY BEFORE INSTALLATION OF CARTRIDGE KIT.",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, exploded-view callout \"✳▲ 419673 RING SEALING (ASSEMBLY NOTE: INSTALL IN BODY BEFORE INSTALLATION OF CARTRIDGE KIT.)\"",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "24",
+    "partNo": "199491",
+    "desc": "MOUNTING BRACKET",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "mounting",
+        "F"
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table, column MOUNTING BRACKET",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "25",
+    "partNo": "205533",
+    "desc": "SCREW",
+    "qty": 2,
+    "appliesWhen": {
+      "eq": [
+        "mounting",
+        "F"
+      ]
+    },
+    "notes": "2 REQ'D",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table, column SCREW (2 REQ'D)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "26",
+    "partNo": "96168",
+    "desc": "SCREW",
+    "qty": 4,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "25",
+          "26"
+        ]
+      ]
+    },
+    "notes": "4 REQ'D — TORQUE TO 65-75 LB. FT",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table, column SCREW (4 REQ'D) (TORQUE TO 65-75 LB. FT), merged value spanning rows 2*VQ*A/C-(*)***-20(*) and 2*VQ*B/D-(*)***-20(*) (the whole 2* group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "26",
+    "partNo": "119805",
+    "desc": "SCREW",
+    "qty": 4,
+    "appliesWhen": {
+      "in": [
+        "series",
+        [
+          "30",
+          "31"
+        ]
+      ]
+    },
+    "notes": "4 REQ'D — TORQUE TO 65-75 LB. FT",
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table, column SCREW (4 REQ'D) (TORQUE TO 65-75 LB. FT), merged value spanning rows 3*VQ*A/C-(*)***-20(*) and 3*VQ*B/D-(*)***-20(*) (the whole 3* group, hence keyed on series)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "27",
+    "partNo": "224309",
+    "desc": "COVER",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "25",
+              "26"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "A",
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table, row MODEL DESIGNATION 2*VQ*A/C-(*)***-20(*), column COVER",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "27",
+    "partNo": "242215",
+    "desc": "COVER",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "25",
+              "26"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "B",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table, row MODEL DESIGNATION 2*VQ*B/D-(*)***-20(*), column COVER",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "27",
+    "partNo": "224526",
+    "desc": "COVER",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "30",
+              "31"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "A",
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table, row MODEL DESIGNATION 3*VQ*A/C-(*)***-20(*), column COVER",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "27",
+    "partNo": "242214",
+    "desc": "COVER",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "series",
+            [
+              "30",
+              "31"
+            ]
+          ]
+        },
+        {
+          "in": [
+            "ports",
+            [
+              "B",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 2, cover table, row MODEL DESIGNATION 3*VQ*B/D-(*)***-20(*), column COVER",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  }
+]

@@ -55,6 +55,22 @@ the teardown procedure is a reference with a locator, never reproduced.
   character, `(x)` for an optional box and `A/C` for a choice. They tell you the printed shape and
   which box sits where; none of them is a code, and none may become an example.
 
+## The vane-kit quantity: a hint bug, and how it surfaced
+
+Two of the three BOM runs gave the vane kit `qty: 10`. They were not independently wrong — they were
+following `bom-hints.md`, which said `qty` comes from "the parenthesised counts the manual prints" and
+then listed **"10 VANES & 10 INSERTS"** among the examples. That is a hint bug, mine: it told the model
+to read a description as a count, and ordering qty 10 of kit 922710 would be a hundred vanes.
+
+The manual is consistent and run 3 read it correctly: **"(n REQ'D)" is a quantity** — "SCREW (2 REQ'D)",
+"SEAL PACK (4 REQ'D)" — and a parenthetical that does *not* say REQ'D describes the part. "VANE KIT
+(10 VANES & 10 INSERTS)" is one kit holding ten of each. The hint now says exactly that, and the two
+vane-kit lines were adjudicated to run 3's value.
+
+Worth recording because it inverts the usual reading of agreement: two runs agreeing does **not**
+corroborate a fact when both are following the same hint. Self-consistency measures independence, and
+a hint is shared context. The run that disagreed was the one that had read the page.
+
 ## Open: the capacity × series restriction is not yet a constraint
 
 Both runs emitted **zero constraints**, though the hints asked for `capacity-<value>-requires-series`.
@@ -77,3 +93,7 @@ instead of "no kit found". Settle it on the next run with sharper hints, or by a
 | 05:15 | Three concurrent grammar runs launched (`claude -p`, hermetic, pp. 1–4, `--allow-no-examples`) |
 | 05:47 | Runs 1 and 2 valid (3 and 2 attempts): both 10 positions, 33 tokens, 0 constraints, 0 examples. **Diff run 1 vs run 2: 6 blocking, 25 prose — not one disagreement on a token value, a separator or a position.** Both blocking items adjudicated to run 2 and promoted: `bearing` is a part number, so a string, not a JSON number; and the cover-position chart prints the degree sign detached (`90 ° CLOCKWISE FROM OUTLET`), confirmed on the rendered page at 200 dpi — run 1 had normalized it to `90°` |
 | 05:50 | Run 3 still running past the 30-minute per-attempt cap (the same way 4WE's run 1 was lost); promotion did not wait for it. Constructed codes round-trip and resolve to one candidate |
+| 06:15 | Discriminators (8) and procedures (8) hand-authored against the promoted grammar |
+| 06:2x | Three concurrent BOM runs; all three returned. **Runs 1 and 2: 0 blocking on the BOM and 0 on the kits** — identical down to the seal-kit `includes` and the item numbering. All 28 cartridge-kit predicates select identically on all 26 880 units. Run 1 promoted |
+| 06:3x | Two adjudications. (1) **Seal-kit contents**: runs 1 and 2 list them, run 3 left `includes` empty. The manual marks membership with symbols in a legend — ▲ single shaft seal kit, ▲△ double, ✳ cartridge kit — so the contents *are* enumerated; runs 1/2 right, and their double kit is the single kit plus item 15 (429283, the flange-only second seal), which is coherent. (2) **Vane-kit quantity**: runs 1 and 2 said 10, run 3 said 1 — and run 3 is right. See below |
+| 06:3x | `pnpm validate`: 10 positions, 51 BOM lines, 33 kits, 773 facts, **0 placeholders**. Engine suite `tests/paradigm-vane.test.ts` green |

@@ -59,8 +59,15 @@ kit's `includes` lists — it does not change those parts' own BOM lines.
 
 ## Quantities
 
-`qty` comes from the parenthesised counts the manual prints ("(2 REQ'D)", "(4 REQ'D)", "10 VANES &
-10 INSERTS", "SCREW (4 REQ'D)"). Where no count is printed, `qty` is 1.
+The manual distinguishes two kinds of parenthetical, and only one is a quantity:
+
+- **"(n REQ'D)"** is how many of that part the pump takes — "SCREW (2 REQ'D)", "SEAL PACK (4 REQ'D)",
+  "SCREW (4 REQ'D)" on the cover table. That number is `qty`.
+- **Anything else in parentheses describes the part**, and `qty` is 1. "VANE KIT (10 VANES & 10
+  INSERTS)" is *one* kit whose contents are ten vanes and ten inserts — ordering qty 10 would be a
+  hundred vanes. Keep the description in `desc` or `notes`; never let it become the quantity.
+
+Where no parenthetical is printed, `qty` is 1.
 
 ## Provenance
 

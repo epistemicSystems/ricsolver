@@ -1,0 +1,409 @@
+[
+  {
+    "id": "vq-rotation",
+    "targets": [
+      "rot"
+    ],
+    "question": "Which way does the shaft turn, viewed from the shaft end?",
+    "howTo": "Read the rotation arrow on the name plate or body. If the pump is already open, the vanes settle it: the sharp edge of each vane must lead the direction of rotation. Get this wrong and the cartridge destroys itself on start-up, so never infer it from anything else.",
+    "answers": [
+      {
+        "label": "Left hand (counter-clockwise)",
+        "implies": {
+          "eq": [
+            "rot",
+            "L"
+          ]
+        }
+      },
+      {
+        "label": "Right hand (clockwise)",
+        "implies": {
+          "eq": [
+            "rot",
+            ""
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, vane orientation note: “SHARP EDGE OF VANE MUST LEAD DIRECTION OF ROTATION”, with the COVER END L.H./R.H. ROTATION drawings; p. 4, model code, box 10 Rotation",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-capacity",
+    "targets": [
+      "capacity"
+    ],
+    "question": "What SAE rated capacity does the pump carry?",
+    "howTo": "The two digits after VQ in the model code. With the pump open, the cam ring carries a part number of its own that is unique to the capacity (p. 2, RING column).",
+    "answers": [
+      {
+        "label": "12 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "12"
+          ]
+        }
+      },
+      {
+        "label": "14 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "14"
+          ]
+        }
+      },
+      {
+        "label": "17 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "17"
+          ]
+        }
+      },
+      {
+        "label": "19 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "19"
+          ]
+        }
+      },
+      {
+        "label": "21 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "21"
+          ]
+        }
+      },
+      {
+        "label": "24 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "24"
+          ]
+        }
+      },
+      {
+        "label": "28 USgpm",
+        "implies": {
+          "eq": [
+            "capacity",
+            "28"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, model code, box 4 SAE Rated Capacity; p. 2, capacity table, RING column",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-series",
+    "targets": [
+      "series"
+    ],
+    "question": "Which series is it — frame size and bearing duty?",
+    "howTo": "The two digits before VQ. If the plate is unreadable, 25/26 is the smaller frame and 30/31 the larger; within a frame the heavy-duty series carries bearing 232750 where the standard carries 1705.",
+    "answers": [
+      {
+        "label": "25VQ — standard duty",
+        "implies": {
+          "eq": [
+            "series",
+            "25"
+          ]
+        }
+      },
+      {
+        "label": "26VQ — heavy duty",
+        "implies": {
+          "eq": [
+            "series",
+            "26"
+          ]
+        }
+      },
+      {
+        "label": "30VQ — standard duty",
+        "implies": {
+          "eq": [
+            "series",
+            "30"
+          ]
+        }
+      },
+      {
+        "label": "31VQ — heavy duty",
+        "implies": {
+          "eq": [
+            "series",
+            "31"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, MODEL / TYPE DUTY / BEARING / BODY S/A table; p. 4, model code, box 2 Series",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-port-connections",
+    "targets": [
+      "ports"
+    ],
+    "question": "How are the inlet and the outlet connected?",
+    "howTo": "Look at the two ports. A 4-bolt flange has a machined face with four tapped holes; an SAE straight-thread boss is a threaded port with an O-ring seat. Read the inlet first, then the outlet.",
+    "answers": [
+      {
+        "label": "Both SAE 4-bolt flange",
+        "implies": {
+          "eq": [
+            "ports",
+            "A"
+          ]
+        }
+      },
+      {
+        "label": "Both SAE straight thread",
+        "implies": {
+          "eq": [
+            "ports",
+            "B"
+          ]
+        }
+      },
+      {
+        "label": "4-bolt inlet, straight-thread outlet",
+        "implies": {
+          "eq": [
+            "ports",
+            "C"
+          ]
+        }
+      },
+      {
+        "label": "Straight-thread inlet, 4-bolt outlet",
+        "implies": {
+          "eq": [
+            "ports",
+            "D"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, model code, box 5 Port Connections",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-mounting",
+    "targets": [
+      "mounting"
+    ],
+    "question": "How is the pump mounted, and how many shaft seals does it have?",
+    "howTo": "A bracket bolted under the body is the foot mount. Otherwise it pilots on a flange; the double-seal build carries a second seal behind the first with a drain between them.",
+    "answers": [
+      {
+        "label": "Foot mount, single shaft seal",
+        "implies": {
+          "eq": [
+            "mounting",
+            "F"
+          ]
+        }
+      },
+      {
+        "label": "Flange mount, double shaft seal",
+        "implies": {
+          "eq": [
+            "mounting",
+            "S"
+          ]
+        }
+      },
+      {
+        "label": "Flange mount, single shaft seal",
+        "implies": {
+          "eq": [
+            "mounting",
+            ""
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly; p. 3, MOUNTING ASSEMBLY and the 429283 shaft seal note (“USE ON ‘S’ FLANGE MOUNTED MODELS ONLY”)",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-shaft-end",
+    "targets": [
+      "shaft"
+    ],
+    "question": "What is the drive end of the shaft?",
+    "howTo": "Straight-sided teeth around the shaft are the spline. Otherwise it is keyed: plain, keyed with a retaining nut, or the heavy-duty keyed shaft, which is visibly larger. The manual's own type names are on the answers; where two keyed types look alike, the shaft part number stamped on it decides (p. 3, SHAFTS table).",
+    "answers": [
+      {
+        "label": "1 — straight, keyed",
+        "implies": {
+          "eq": [
+            "shaft",
+            "1"
+          ]
+        }
+      },
+      {
+        "label": "3 — keyed with nut",
+        "implies": {
+          "eq": [
+            "shaft",
+            "3"
+          ]
+        }
+      },
+      {
+        "label": "6 — keyed shaft",
+        "implies": {
+          "eq": [
+            "shaft",
+            "6"
+          ]
+        }
+      },
+      {
+        "label": "11 — spline",
+        "implies": {
+          "eq": [
+            "shaft",
+            "11"
+          ]
+        }
+      },
+      {
+        "label": "86 — straight, keyed, heavy duty",
+        "implies": {
+          "eq": [
+            "shaft",
+            "86"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 3, SHAFTS table, SHAFT NO. and TYPE columns",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-cover-position",
+    "targets": [
+      "portPosition"
+    ],
+    "question": "Where does the inlet cover port sit relative to the outlet, viewed from the cover end?",
+    "howTo": "Stand at the cover end — the end away from the shaft — and compare the inlet port with the outlet: opposite it, in line with it, or ninety degrees either way.",
+    "answers": [
+      {
+        "label": "Opposite the outlet",
+        "implies": {
+          "eq": [
+            "portPosition",
+            "A"
+          ]
+        }
+      },
+      {
+        "label": "90° clockwise from the outlet",
+        "implies": {
+          "eq": [
+            "portPosition",
+            "B"
+          ]
+        }
+      },
+      {
+        "label": "In line with the outlet",
+        "implies": {
+          "eq": [
+            "portPosition",
+            "C"
+          ]
+        }
+      },
+      {
+        "label": "90° counter-clockwise from the outlet",
+        "implies": {
+          "eq": [
+            "portPosition",
+            "D"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, INLET COVER POSITIONS chart (VIEWED FROM COVER END)",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "vq-viton",
+    "targets": [
+      "viton"
+    ],
+    "question": "Does the pump carry Viton seals?",
+    "howTo": "The F3 prefix ahead of the model code says so. On a stripped pump, FKM seals are usually brown or green where nitrile is black — confirm against the code before ordering, because the kit number differs.",
+    "answers": [
+      {
+        "label": "Yes — F3 prefix",
+        "implies": {
+          "eq": [
+            "viton",
+            "F3-"
+          ]
+        }
+      },
+      {
+        "label": "No prefix",
+        "implies": {
+          "eq": [
+            "viton",
+            ""
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "AX438768117869en-000101",
+      "locator": "p. 4, model code, box 1 Viton Seals; p. 2, F3 CART. KIT column",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  }
+]

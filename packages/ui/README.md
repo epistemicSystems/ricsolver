@@ -12,9 +12,9 @@ import { BenchShell, DecodeStrip, DiscriminatorCard, Diagram, buildDiagramSvg } 
 
 - **Primitives**: Alert, Badge, Button, Card, Dialog, Input, Label, Popover, SectionHeading, Separator, Table,
   Tabs, Tooltip.
-- **Resolver**: AppShell, BenchShell, BomTable, CandidateCounter, CodeInput, DecodeStrip, Diagram,
-  DiagramThreeView, DiscriminatorCard, EvidenceTrail, FamilyChip, KitList, NameplateCapture, PacketStatus,
-  ProcedureList, ProvenanceBadge, ReplacementCode, SessionLog, SpecList.
+- **Resolver**: AppShell, AskTheManual, BenchShell, BomTable, CandidateCounter, CodeInput, DecodeStrip,
+  Diagram, DiagramThreeView, DiscriminatorCard, EvidenceTrail, FamilyChip, FreeformEvidence, KitList,
+  NameplateCapture, PacketStatus, ProcedureList, ProvenanceBadge, ReplacementCode, SessionLog, SpecList.
 
 Domain components take plain view-model props (see each `*Props` interface) — never core types — so the
 app maps a `RepairPacket` onto them and the library has no dependency on `@resolver/core`.
@@ -64,7 +64,11 @@ uppercase tracking-wide text-muted-foreground`); page content sits in `container
 `BenchShell` is the iPad-landscape frame: diagram or capture on the left, the evidence-driven stack on the
 right, each pane scrolling on its own. It adds `.rs-bench`: every button at least 56px tall, inputs 56px and
 16px type, table rows padded for a gloved tap. `NameplateCapture` is the entry pane's photo flow — shutter,
-then confirm or correct every character before it becomes evidence. The `Resolver/BenchShell` stories show the
+then confirm or correct every character before it becomes evidence. The other two model-assisted cards
+follow the same shape: `FreeformEvidence` turns a spoken description into one chip per box of the code,
+each quoting the technician's own words and applying only on a tap, and `AskTheManual` answers a question
+about a resolved unit with the section it came from. All three have an explicit `phase` and a state for
+having failed, because the bench has to keep working when the model is not there. The `Resolver/BenchShell` stories show the
 entry, resolving, and resolved (piece-part and cartridge-kit) states composed from the catalog.
 
 ```

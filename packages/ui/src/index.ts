@@ -28,6 +28,7 @@ export * from "./components/Tooltip";
 
 // Resolver
 export * from "./components/AppShell";
+export * from "./components/AskTheManual";
 export * from "./components/BenchShell";
 export * from "./components/BomTable";
 export * from "./components/CandidateCounter";
@@ -38,6 +39,7 @@ export * from "./components/DiagramThreeView";
 export * from "./components/DiscriminatorCard";
 export * from "./components/EvidenceTrail";
 export * from "./components/FamilyChip";
+export * from "./components/FreeformEvidence";
 export * from "./components/KitList";
 export * from "./components/NameplateCapture";
 export * from "./components/PacketStatus";

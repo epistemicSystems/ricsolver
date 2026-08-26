@@ -85,3 +85,15 @@ Repo-specific facts a re-sync needs. Config lives in `config.json`; anything tha
 - `Resolver/SessionLog` (stories `Default`, `ReadOnly`, `Empty`) is the bench log: one row per session with its
   time to repair-resolved, rows reopen a session. 32 components. Not yet synced to claude.ai/design — rebuild
   `dist/` + the reference storybook and run the driver; expect 1 added, everything else verified-by-upload.
+
+## Sprint 6.2 (2026-08-26): FreeformEvidence + AskTheManual added — re-sync still pending
+
+- `Resolver/FreeformEvidence` (stories `Idle`, `Asking`, `Suggested`, `Uncertain`, `Applied`, `NothingMatched`,
+  `Failed`) and `Resolver/AskTheManual` (`Idle`, `Asking`, `Answered`, `NotCovered`, `Failed`) are the two
+  model-assisted cards of plan Sprint 6.2. Both follow `NameplateCapture`'s shape: an explicit `phase`, a
+  failure state that leaves the deterministic path standing, and copy that says what the card will never do.
+- **34 components now, and the queue has three sprints in it.** Nothing has been uploaded since the evening of
+  2026-08-25: `SessionLog` (Sprint 4.4), `PacketStatus`'s `unaccounted` branch and `NameplateCapture`'s
+  completeness checkbox (Sprint 6.1, now 7 stories), and these two. Rebuild `dist/` **and** the reference
+  storybook, then run the driver with `--max-stories 7`; expect 3 added, the rest verified-by-upload.
+- Uploading goes to an external service, so it waits for the owner to ask for it.

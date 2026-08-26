@@ -1,0 +1,61 @@
+# Sources — Bosch Rexroth WE 6, series 6X (3WE 6 / 4WE 6)
+
+| sourceId | Document | Used for |
+|---|---|---|
+| RE23178-2019-01 | Data sheet **RE 23178, edition 2019-01** "Directional spool valves, direct operated, with solenoid actuation — Type WE, size 6, component series 6X" (replaces 2013-06, 23183, 23208 and 23178-00), Bosch Rexroth AG, 28 pp. Retrieved by the owner 2026-08-26; media-ID URL on boschrexroth.com: _to be recorded_ | ordering code (pp. 2–4, 21 boxes), electrical connections and voltages (pp. 5–8), symbols (p. 9), function (p. 10), technical data (pp. 11–13), electrical connection assignment (pp. 24–26), accessories with material numbers (p. 27), project planning / further information (p. 28) |
+
+The PDF is not committed (`sources/*.pdf` is gitignored); it lives here as `RE23178-2019-01.pdf`.
+The source audit (`docs/sources.md`) recorded edition 2013-06; this directory is curated from 2019-01,
+which folds in the former data sheets 23183 (smooth-shift ".73…A12") and 23208.
+
+Layers (docs/sources.md): grammar **public** (this document); parts list **gated** — p. 28 points spare
+parts at www.boschrexroth.com/spc. What the data sheet itself prints with material numbers is the
+accessories table on p. 27 (mating connectors, PWM connector amplifiers) and the manual-override
+special tool (p. 2, footnote 1): those are the only part numbers this family carries as values.
+The detachable solenoid coil (p. 2, box 07) is a real service part with no public number and is
+entered as `placeholder` with the spc locator; no seal kit is entered because the document never
+names one.
+
+## Findings while curating
+
+- **The data sheet prints no complete type code.** The only designations are the box header
+  (`WE 6 6X / E /`, pp. 2–4) and `Type .WE 6 E6X/.E...` (p. 10). `grammar.examples` can therefore hold
+  no data-sheet goldens; the first golden is the bench unit's nameplate, recorded here when it is read.
+- **Printed form follows p. 10:** a space after `WE` and after the size (`4WE 6 D6X/…`), everything
+  else contiguous; the parser also accepts the unspaced nameplate form `4WE6D6X/…`.
+- **Group separators.** The header row prints one `/` before box 06 (spring return) and one before
+  box 13 (switching time increase) — five cells sit between `E` and the second `/`, so spool position
+  monitoring (box 12) attaches straight after the connector, `…K4QMAG24` — and boxes 06 and 09–20 all
+  have a "no code" row. So `/` is printed before whichever box of the run prints first (`…6X/EG24…`,
+  `…K4/V`), and a token that
+  carries its own separator (`/62`, `=UR`, ` SO407`) replaces it. `print` in `packages/core` carries an
+  absent token's separator forward for this reason (test: "a separator before a run of no-code
+  boxes…" in `tests/core.test.ts`).
+- **Box 21 (`*`, "further details in the plain text") is not a position:** it is free text, not a code.
+- **The symbol table (p. 9) is notation, not a list.** `.A` / `.B` (and `.73A` / `.73B`) are suffixes on any
+  three-position symbol (footnote 1: symbol E with spool position "a" is ordered `..EA..`); `…/O..` and
+  `…/OF..` are box 06 variants drawn next to the two-position symbols. The extraction hints say how to
+  read that notation; the review adjudicates which symbols the suffixes were applied to.
+
+- **`E1-` has no `.A`/`.B` version here.** The suffix rule was applied to every other three-position
+  symbol (`EA`, `E73B`, `W73A`, …); `E1-A`/`E1-B` are not attested and were left out (run 3 proposed them,
+  run 2 did not). Add them if a nameplate ever shows one.
+- **Solenoid count is not a symbol attribute for A, C, D:** the standard drawing has one solenoid and a
+  spring, the …/O.. and …/OF.. drawings two. The `solenoids` discriminator and the coil/plug BOM
+  predicates branch on `symbol × spring`; only `C46`/`D46` (OF only) carry `solenoids: 2`.
+- **The BOM is what the sheet prints:** mating connectors and PWM amplifiers (p. 27), mounting screws and
+  the locking pin (p. 23), the manual-override tool (p. 2, footnote 1), and three `placeholder` lines —
+  coil a, coil b, seal rings — attested by box 07 and the p. 23 legend but numbered only on the spc portal.
+
+## Curation log
+
+| When (local) | Step |
+|---|---|
+| 2026-08-26 00:35 | RE 23178/2019-01 on disk; sprint 5.1 starts |
+| 00:45 | Family scaffold, hints, discriminators, procedures, diagram authored; `print` group-separator change in the engine |
+| 00:56 | Grammar runs 1 and 2 launched (`claude -p`, hermetic, pp. 1–11) |
+| 01:14 | Run 2 valid on attempt 2: 20 positions, 204 tokens, 53 constraints. Run 1 timed out at the 30-minute cap; run 3 launched 01:18 with the corrected box-13 separator |
+| 01:23 | BOM run valid on attempt 1: 29 lines (pp. 2, 23, 27), 0 kits; three predicates adjudicated (rectifier plugs, M12 plug, PWM item) |
+| 01:24 | `pnpm validate` green for the family; engine tests (12 code shapes, constraints, safety) and bench tests green |
+| 01:39 | Run 3 valid on attempt 1; vs run 2: 16 blocking, 228 prose, no value/separator/availability disagreement; adjudicated (`docs/pipeline-acceptance.md`, third family); run 2 + C46/D46 attr promoted |
+| — | **Open:** review pass (`/review/rexroth-4we-6x`), first golden from a bench nameplate, one real valve resolved on the bench (plan 5.1 exit) |

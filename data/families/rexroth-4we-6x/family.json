@@ -1,0 +1,14 @@
+{
+  "familyId": "rexroth-4we-6x",
+  "manufacturer": "Bosch Rexroth",
+  "series": "4WE 6",
+  "revision": "6X",
+  "displayName": "Bosch Rexroth WE 6 series 6X directional spool valve (3WE/4WE)",
+  "repairParadigm": "valveService",
+  "provenance": {
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 1, title \"Directional spool valves, direct operated, with solenoid actuation\", Type WE, size 6, component series 6X; p. 2, ordering code boxes 01–05",
+    "extractedBy": "human",
+    "status": "draft"
+  }
+}

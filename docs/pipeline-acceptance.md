@@ -119,3 +119,53 @@ through `pnpm review:apply` on 2026-08-26 after the adjudication above; the fami
    which printed properties they carry; each variation is schema-valid and only the diff sees it.
 3. **Separators come from the printed example, not from how people space the code**; the parser was already
    whitespace-tolerant, so only `print` cared.
+
+# Third family — Rexroth WE 6 /6X (4WE): a valve, 21 boxes, no printed code
+
+**What this is:** the second paradigm (`valveService`, plan Sprint 5.1) through the same no-baseline protocol
+as A10VSO, on a code shape the engine had not met: 21 boxes, thirteen of them "no code" rows, two group
+separators, a symbol page that is notation rather than a list, and a data sheet that prints **no complete
+type code** — so `examples[]` is empty by rule (`--allow-no-examples`) and the goldens wait for the bench.
+
+**Date:** 2026-08-26 · **Source:** RE 23178/2019-01 (pp. 1–11 for the grammar; pp. 2, 9–10, 23–28 for the
+BOM), retrieved by the owner · **Transport:** `claude -p` (cli), hermetic · **Instruments:** `pipeline:diff`
+draft-vs-draft, the rendered pages (pp. 2, 5–9, 27 at 110–220 dpi) against the text layer.
+
+## Run log
+
+| Run | Hints | Result | Adjudication → what changed |
+|---|---|---|---|
+| 1 | v1 | **timed out** at the 30-minute per-attempt cap, no draft | — (a second independent run was relaunched as run 3) |
+| 2 | v1 — group `/` placed before box 12 | valid on attempt 2 (attempt 1: prose around the JSON): 20 positions, 204 tokens, 53 constraints | **The model corrected the hints:** it put the second `/` before box 13, not 12. A 220-dpi crop of the header row shows five cells between `E` and the `/` (boxes 08–12), so spool position monitoring attaches straight after the connector (`…K4QMAG24`) — the text layer's column spacing had misled the hint. Hints v2 |
+| BOM | v1 | valid on attempt 1: 29 lines, 0 kits (p. 27 accessories, p. 23 screws and locking pin, p. 2 special tool, three `placeholder` lines for the gated coils and seal rings that pp. 2/23 attest) | Three predicates adjudicated: the "with rectifier" plugs keyed on the voltages p. 7 marks "Rectifier required" (G96, G110, G180, G205 with K4) instead of an attr only G180 carries; item 13's "K24, K35, K72" read as the M12 connectors DK24L/DK24L1, DK35L, K72L; the PWM rows' `a/b` side column is not an item number |
+| 3 | v2 (concurrent with the BOM run) | valid on attempt 1: 20 positions, 206 tokens, 53 constraints | **vs run 2: 16 blocking, 228 prose — none on a token value, a separator, or an availability list.** (1) `E1-A`/`E1-B`: run 3 applied the `.A/.B` suffix to the hyphenated pre-opening symbol; not attested → kept out, noted in the README. (2) `solenoids` on A/A73/C/D/D73: run 3 says 1, run 2 says nothing — true only for the standard version (p. 9 draws one solenoid and a spring; the …/O.. and …/OF.. drawings have two), so it is a box-06 fact, not a token fact → run 2; `solenoids: 2` on C46/D46, which exist only with OF → taken from run 3. (3) N6 `lockable: false` and the empty locating token's `locatingHole: false`: printed ("not lockable", "Without locating hole") → run 2. (4) DL/DL1/DJL connector text: run 2 keeps the sheet's `…` glyph → run 2. (5) Two constraints equivalent in form (or-of-ands vs `in`; list order) → run 2 |
+
+**Promoted:** run 2 with the C46/D46 attr. `pnpm validate`: 20 positions, 29 BOM lines, 953 facts, 12 placeholder
+facts. Engine tests: twelve code shapes round-trip (`4WE 6 D6X/EG24N9K4`, `…/OFEG24…`, `…K4/V`, `…K4/62`,
+`…K4=UR`, `…K4 SO407`, `…K4QMAG24`, `E1-6X`, …), the availability tables and footnotes block illegal codes,
+knowing the voltage prunes the connectors, and an undetermined spool never issues a packet.
+
+## What held
+
+- **The protocol's prediction held a second time, on a much larger grammar:** two independent runs agreed on
+  every one of 204 token values, every separator, and all 18 connection × voltage lists; the disagreement list was
+  attr-set variance and one notation edge case, and adjudicating it took minutes.
+- **The model out-read the hints once** (the box-13 separator). Because hints are naming-only and the run is
+  hermetic, a wrong hint shows up as a run-vs-hint disagreement rather than a silently wrong grammar.
+- **"Solenoid count" is not a symbol attribute** for the two-position A/C/D symbols — it depends on box 06.
+  Run 2 left it out, run 3 filled it in; the discriminator and the coil/plug predicates branch on
+  `symbol × spring` explicitly, and the diff is what surfaced the difference.
+- **A placeholder needs an attesting line, not just a gate:** the coils and seal rings are `placeholder` because
+  p. 2 (box 07, "detachable coil") and the p. 23 legend (items 1, 2, 19, 23) print them; no seal *kit* is entered
+  because the sheet never names one.
+
+## Lessons now encoded
+
+1. **Group separators** (engine): `print` carries an absent token's separator to the next printed token
+   (`data/families/CLAUDE.md`; test in `tests/core.test.ts`).
+2. **A sheet with no printed code** gets `examples: []` and `--allow-no-examples`, never a composed code; the
+   first golden is a nameplate (`data/families/CLAUDE.md`).
+3. **Hints may explain notation** (a suffix rule, which variants a footnote covers) — it is structure, and the
+   diff adjudicates what it produced.
+4. **Per-attempt time cap:** the 30-minute cap lost a run outright; with two concurrent runs the protocol still
+   completed, but a 21-box sheet should be launched with three runs from the start.

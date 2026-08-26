@@ -1,0 +1,4732 @@
+{
+  "familyId": "rexroth-4we-6x",
+  "version": "1",
+  "provenance": {
+    "sourceId": "RE23178-2019-01",
+    "locator": "pp. 2–4 Ordering code (boxes 01–21); pp. 5–8 Ordering code: electrical connections and available voltages; p. 9 Symbols; p. 10 Function, section; p. 11 Technical data",
+    "extractedBy": "model",
+    "status": "draft"
+  },
+  "normalize": {
+    "uppercase": true,
+    "collapseWhitespace": true
+  },
+  "positions": [
+    {
+      "id": "ports",
+      "label": "Main ports",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "3",
+          "meaning": "3 main ports",
+          "attrs": {
+            "mainPorts": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 01, row '3 main ports', code column 3",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "4",
+          "meaning": "4 main ports",
+          "attrs": {
+            "mainPorts": 4
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 01, row '4 main ports', code column 4",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "label": "Directional valve",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "WE",
+          "meaning": "Directional valve",
+          "attrs": {
+            "valveType": "directional"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 02, row 'Directional valve', code column WE",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "label": "Size",
+      "separatorBefore": " ",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "6",
+          "meaning": "Size 6",
+          "attrs": {
+            "nominalSize": 6
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 03, row 'Size 6', code column 6",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbol",
+      "label": "Symbol",
+      "separatorBefore": " ",
+      "optional": false,
+      "safetyCritical": true,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "A",
+          "meaning": "Symbol A: two spool positions; one solenoid with spring return (standard), or two solenoids with version 'O' / 'OF'",
+          "attrs": {
+            "spoolPositions": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code A",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "A73",
+          "meaning": "Symbol A73: two spool positions, smooth switching version of symbol A; one solenoid with spring return (standard), or two solenoids with version 'O' / 'OF'",
+          "attrs": {
+            "spoolPositions": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code A73; p. 10, Function, section, 'Version \".73…A12\" (smooth switching behavior)'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "C",
+          "meaning": "Symbol C: two spool positions; one solenoid with spring return (standard), or two solenoids with version 'O' / 'OF'",
+          "attrs": {
+            "spoolPositions": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code C",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "C46",
+          "meaning": "Symbol C46: two spool positions; footnote 3: Only with version 'SO407' and 'OF'",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code C46 with footnote 3; solenoids: 2 from the …/OF.. drawing, the only version footnote 3 allows (adjudicated run 3 vs run 2)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "D",
+          "meaning": "Symbol D: two spool positions; one solenoid with spring return (standard), or two solenoids with version 'O' / 'OF'",
+          "attrs": {
+            "spoolPositions": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code D",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "D46",
+          "meaning": "Symbol D46: two spool positions; footnote 3: Only with version 'SO407' and 'OF'",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code D46 with footnote 3; solenoids: 2 from the …/OF.. drawing, the only version footnote 3 allows (adjudicated run 3 vs run 2)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "D73",
+          "meaning": "Symbol D73: two spool positions, smooth switching version of symbol D; one solenoid with spring return (standard), or two solenoids with version 'O' / 'OF'",
+          "attrs": {
+            "spoolPositions": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position group (left column), code D73; p. 10, Function, section, 'Version \".73…A12\" (smooth switching behavior)'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B",
+          "meaning": "Symbol B: two spool positions, single solenoid with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code B",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B73",
+          "meaning": "Symbol B73: two spool positions, single solenoid with spring return, smooth switching version of symbol B",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code B73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "Y",
+          "meaning": "Symbol Y: two spool positions, single solenoid with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code Y",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "Y73",
+          "meaning": "Symbol Y73: two spool positions, single solenoid with spring return, smooth switching version of symbol Y",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, two-position single-solenoid group (left column, lower), code Y73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "E",
+          "meaning": "Symbol E: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code E (footnote 1 gives it as the example)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "E73",
+          "meaning": "Symbol E73: three spool positions, two solenoids with spring return, smooth switching version of symbol E",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code E73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "E1-",
+          "meaning": "Symbol E1-: P – A/B pre-opening. Caution in conjunction with differential cylinders due to pressure intensification (footnote 2); three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "preOpening": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code E1- with footnote 2",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "F",
+          "meaning": "Symbol F: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code F",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G",
+          "meaning": "Symbol G: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code G",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G73",
+          "meaning": "Symbol G73: three spool positions, two solenoids with spring return, smooth switching version of symbol G",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code G73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H",
+          "meaning": "Symbol H: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code H",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H73",
+          "meaning": "Symbol H73: three spool positions, two solenoids with spring return, smooth switching version of symbol H",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code H73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "J",
+          "meaning": "Symbol J: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code J",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "J73",
+          "meaning": "Symbol J73: three spool positions, two solenoids with spring return, smooth switching version of symbol J",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code J73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "L",
+          "meaning": "Symbol L: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code L",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "M",
+          "meaning": "Symbol M: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code M",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "P",
+          "meaning": "Symbol P: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code P",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "Q",
+          "meaning": "Symbol Q: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code Q",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R",
+          "meaning": "Symbol R: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code R",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R73",
+          "meaning": "Symbol R73: three spool positions, two solenoids with spring return, smooth switching version of symbol R",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code R73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "T",
+          "meaning": "Symbol T: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code T",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "U",
+          "meaning": "Symbol U: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code U",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "V",
+          "meaning": "Symbol V: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code V",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W",
+          "meaning": "Symbol W: three spool positions, two solenoids with spring return",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W73",
+          "meaning": "Symbol W73: three spool positions, two solenoids with spring return, smooth switching version of symbol W",
+          "attrs": {
+            "spoolPositions": 3,
+            "solenoids": 2,
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, three-position group (right column), code W73; p. 10, Function, section, 'Version \".73…A12\"'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "EA",
+          "meaning": "Symbol E with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return; ordering code ..EA..",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol E (footnote 1 example '..EA..')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "EB",
+          "meaning": "Symbol E with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol E",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "E73A",
+          "meaning": "Symbol E73 with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return, smooth switching; ordering code ..E73A..",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol E73 (footnote 1 example '..E73A..')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "E73B",
+          "meaning": "Symbol E73 with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol E73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "FA",
+          "meaning": "Symbol F with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol F",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "FB",
+          "meaning": "Symbol F with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol F",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "GA",
+          "meaning": "Symbol G with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol G",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "GB",
+          "meaning": "Symbol G with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol G",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G73A",
+          "meaning": "Symbol G73 with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol G73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G73B",
+          "meaning": "Symbol G73 with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol G73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "HA",
+          "meaning": "Symbol H with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol H",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "HB",
+          "meaning": "Symbol H with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol H",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H73A",
+          "meaning": "Symbol H73 with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol H73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H73B",
+          "meaning": "Symbol H73 with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol H73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "JA",
+          "meaning": "Symbol J with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol J",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "JB",
+          "meaning": "Symbol J with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol J",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "J73A",
+          "meaning": "Symbol J73 with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol J73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "J73B",
+          "meaning": "Symbol J73 with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol J73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "LA",
+          "meaning": "Symbol L with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol L",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "LB",
+          "meaning": "Symbol L with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol L",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "MA",
+          "meaning": "Symbol M with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol M",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "MB",
+          "meaning": "Symbol M with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol M",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "PA",
+          "meaning": "Symbol P with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol P",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "PB",
+          "meaning": "Symbol P with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol P",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QA",
+          "meaning": "Symbol Q with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol Q",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QB",
+          "meaning": "Symbol Q with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol Q",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "RA",
+          "meaning": "Symbol R with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol R",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "RB",
+          "meaning": "Symbol R with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol R",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R73A",
+          "meaning": "Symbol R73 with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol R73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R73B",
+          "meaning": "Symbol R73 with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol R73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "TA",
+          "meaning": "Symbol T with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol T",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "TB",
+          "meaning": "Symbol T with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol T",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "UA",
+          "meaning": "Symbol U with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol U",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "UB",
+          "meaning": "Symbol U with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol U",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "VA",
+          "meaning": "Symbol V with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol V",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "VB",
+          "meaning": "Symbol V with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol V",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "WA",
+          "meaning": "Symbol W with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.A' with footnote 1 applied to symbol W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "WB",
+          "meaning": "Symbol W with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.B' with footnote 1 applied to symbol W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W73A",
+          "meaning": "Symbol W73 with spool position 'a': two-position version (rest position 0 and position a), single solenoid a with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "a",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73A' with footnote 1 applied to symbol W73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W73B",
+          "meaning": "Symbol W73 with spool position 'b': two-position version (rest position 0 and position b), single solenoid b with spring return, smooth switching",
+          "attrs": {
+            "spoolPositions": 2,
+            "solenoids": 1,
+            "energized": "b",
+            "smoothSwitching": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 9, Symbols, notation '.73B' with footnote 1 applied to symbol W73",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "label": "Component series",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "6X",
+          "meaning": "Component series 60 … 69 (60 … 69: unchanged installation and connection dimensions)",
+          "attrs": {
+            "series": "6X"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 05, row 'Component series 60 … 69 (60 … 69: unchanged installation and connection dimensions)', code column 6X",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "label": "Spring return",
+      "separatorBefore": "/",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "With spring return",
+          "attrs": {
+            "springReturn": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 06, row 'With spring return', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "O",
+          "meaning": "Without spring return",
+          "attrs": {
+            "springReturn": false
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 06, row 'Without spring return', code column O; p. 10, Function, section, 'Without spring return \"O\" (only possible with symbols A, C and D)'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "OF",
+          "meaning": "Without spring return with detent",
+          "attrs": {
+            "springReturn": false,
+            "detent": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 06, row 'Without spring return with detent', code column OF; p. 10, Function, section, 'Without spring return with \"OF\" detent (only possible with symbols A, C and D)'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "solenoid",
+      "label": "Solenoid",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "E",
+          "meaning": "High-power wet-pin solenoid with detachable coil",
+          "attrs": {
+            "solenoid": "wet-pin",
+            "detachableCoil": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 07, row 'High-power wet-pin solenoid with detachable coil', code column E",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voltage",
+      "label": "Electrical voltage",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "G12",
+          "meaning": "Direct voltage 12 V",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 12,
+            "ratedA": 2.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, Electrical voltages column 12 V, ordering code G12, rows 'Nominal voltage U_Nom' 12, 'Rated current I_Nom' 2.5; also p. 6, Direct voltage – central connection, column 12 V, G12",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G24",
+          "meaning": "Direct voltage 24 V",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 24,
+            "ratedA": 1.25
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 24 V, ordering code G24, rows 'Nominal voltage U_Nom' 24, 'Rated current I_Nom' 1.25; also p. 6, Direct voltage – central connection, column 24 V, G24",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G26",
+          "meaning": "Direct voltage 26 V",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 26,
+            "ratedA": 1.17
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 26 V, ordering code G26, rows 'Nominal voltage U_Nom' 26, 'Rated current I_Nom' 1.17",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G48",
+          "meaning": "Direct voltage 48 V",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 48,
+            "ratedA": 0.66
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 48 V, ordering code G48, rows 'Nominal voltage U_Nom' 48, 'Rated current I_Nom' 0.66; also p. 6, Direct voltage – central connection, column 48 V, G48",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G96",
+          "meaning": "Direct voltage 96 V; also listed for alternating voltage 100 V 50/60 Hz and 110 V 50/60 Hz with 'Rectifier required' (p. 7)",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 96,
+            "ratedA": 0.33
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 96 V, ordering code G96, rows 'Nominal voltage U_Nom' 96, 'Rated current I_Nom' 0.33; also p. 6, Direct voltage – central connection, column 96 V, G96; p. 7, Alternating voltage – individual connection, columns 100 V 50/60 Hz and 110 V 50/60 Hz, ordering code G96, row 'Rectifier required' ✓",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G110",
+          "meaning": "Direct voltage 110 V; also listed for alternating voltage 120 V 60 Hz with 'Rectifier required' (p. 7)",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 110,
+            "ratedA": 0.25
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 110 V, ordering code G110, rows 'Nominal voltage U_Nom' 110, 'Rated current I_Nom' 0.25; also p. 6, Direct voltage – central connection, column 110 V, G110; p. 7, Alternating voltage – individual connection, column 120 V 60 Hz, ordering code G110, row 'Rectifier required' ✓",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G125",
+          "meaning": "Direct voltage 125 V",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 125,
+            "ratedA": 0.17
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 125 V, ordering code G125, rows 'Nominal voltage U_Nom' 125, 'Rated current I_Nom' 0.17; also p. 6, Direct voltage – central connection, column 125 V, G125",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G205",
+          "meaning": "Direct voltage 205 V; also listed for alternating voltage 230 V 50/60 Hz with 'Rectifier required' (p. 7)",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 205,
+            "ratedA": 0.16
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 205 V, ordering code G205, rows 'Nominal voltage U_Nom' 205, 'Rated current I_Nom' 0.16; p. 7, Alternating voltage – individual connection, column 230 V 50/60 Hz, ordering code G205, row 'Rectifier required' ✓",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G220",
+          "meaning": "Direct voltage 220 V",
+          "attrs": {
+            "current": "dc",
+            "nominalV": 220,
+            "ratedA": 0.14
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, column 220 V, ordering code G220, rows 'Nominal voltage U_Nom' 220, 'Rated current I_Nom' 0.14; also p. 6, Direct voltage – central connection, column 220 V, G220",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "G180",
+          "meaning": "Alternating voltage 200 V 50 Hz, 'Rectifier required' (DC solenoid coil code G180 fed through a rectifier)",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 200,
+            "frequencyHz": "50",
+            "ratedA": 0.18,
+            "rectifier": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 7, Alternating voltage – individual connection, column 200 V 50 Hz, ordering code G180, row 'Rectifier required' ✓, rows 'Nominal voltage U_Nom' 200, 'Rated current I_Nom 50 Hz' 0.18 (60 Hz –)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W100",
+          "meaning": "Alternating voltage 100 V 50/60 Hz",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 100,
+            "frequencyHz": "50/60",
+            "ratedA": 0.56
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 7, Alternating voltage – individual connection, column 100 V 50/60 Hz, ordering code W100, rows 'Nominal voltage U_Nom' 100, 'Rated current I_Nom 50 Hz' 0.56 (60 Hz 0.44); also p. 8, Alternating voltage – central connection, column 100 V 50/60 Hz, W100",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W110",
+          "meaning": "Alternating voltage 110 V 50/60 Hz; also listed for 120 V 60 Hz (rated current 60 Hz 0.45 A)",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 110,
+            "frequencyHz": "50/60",
+            "ratedA": 0.52
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 7, Alternating voltage – individual connection, column 110 V 50/60 Hz, ordering code W110, rows 'Nominal voltage U_Nom' 110, 'Rated current I_Nom 50 Hz' 0.52 (60 Hz 0.39); same table column 120 V 60 Hz, W110, 60 Hz 0.45; also p. 8, Alternating voltage – central connection, columns 110 V 50/60 Hz and 120 V 60 Hz, W110",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W110R",
+          "meaning": "Alternating voltage 110 V 50/60 Hz, central connection, with rectifier",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 110,
+            "frequencyHz": "50/60",
+            "ratedA": 0.34,
+            "rectifier": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 8, Alternating voltage – central connection, column 110 V 50/60 Hz, ordering code W110R, rows 'Nominal voltage U_Nom' 110, 'Rated current I_Nom 50 Hz' 0.34 (60 Hz 0.34)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W120R",
+          "meaning": "Alternating voltage 120 V 60 Hz, central connection, with rectifier",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 120,
+            "frequencyHz": "60",
+            "ratedA": 0.3,
+            "rectifier": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 8, Alternating voltage – central connection, column 120 V 60 Hz, ordering code W120R, rows 'Nominal voltage U_Nom' 120, 'Rated current I_Nom 60 Hz' 0.30 (50 Hz –)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W200",
+          "meaning": "Alternating voltage 200 V 50 Hz",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 200,
+            "frequencyHz": "50",
+            "ratedA": 0.29
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 7, Alternating voltage – individual connection, column 200 V 50 Hz, ordering code W200, rows 'Nominal voltage U_Nom' 200, 'Rated current I_Nom 50 Hz' 0.29 (60 Hz –); also p. 8, Alternating voltage – central connection, column 200 V 50 Hz, W200",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W230R",
+          "meaning": "Alternating voltage 230 V 50/60 Hz, central connection, with rectifier",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 230,
+            "frequencyHz": "50/60",
+            "ratedA": 0.16,
+            "rectifier": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 8, Alternating voltage – central connection, column 230 V 50/60 Hz, ordering code W230R, rows 'Nominal voltage U_Nom' 230, 'Rated current I_Nom 50 Hz' 0.16 (60 Hz 0.16)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "W230",
+          "meaning": "Alternating voltage 230 V 50/60 Hz",
+          "attrs": {
+            "current": "ac",
+            "nominalV": 230,
+            "frequencyHz": "50/60",
+            "ratedA": 0.23
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 7, Alternating voltage – individual connection, column 230 V 50/60 Hz, ordering code W230, row 'Nominal voltage U_Nom' 230; row 'Rated current I_Nom 50 Hz' printed '023' (60 Hz printed '017'), apparent misprint for 0.23 / 0.17, confirmed by p. 8, Alternating voltage – central connection, column 230 V 50/60 Hz, W230, 'Rated current I_Nom' 0.23 / 0.17",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "override",
+      "label": "Manual override",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Without manual override",
+          "attrs": {
+            "manualOverride": false
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'Without manual override', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N",
+          "meaning": "With manual override (footnote 3: Only direct voltage; not for version '= UR')",
+          "attrs": {
+            "manualOverride": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With manual override', code column N 3)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N2",
+          "meaning": "With manual override 'mushroom button' (small) (footnote 3: Only direct voltage; not for version '= UR')",
+          "attrs": {
+            "manualOverride": true,
+            "button": "mushroom-small"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With manual override \"mushroom button\" (small)', code column N2 3)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N4",
+          "meaning": "With lockable manual override 'mushroom button' (small) (footnotes 2, 3)",
+          "attrs": {
+            "manualOverride": true,
+            "lockable": true,
+            "button": "mushroom-small"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With lockable manual override \"mushroom button\" (small)', code column N4 2), 3)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N5",
+          "meaning": "With lockable manual override 'mushroom button' (large) (footnotes 2, 3, 4)",
+          "attrs": {
+            "manualOverride": true,
+            "lockable": true,
+            "button": "mushroom-large"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With lockable manual override \"mushroom button\" (large)', code column N5 2), 3), 4)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N6",
+          "meaning": "With manual override 'mushroom button' (large), not lockable (footnotes 3, 4)",
+          "attrs": {
+            "manualOverride": true,
+            "lockable": false,
+            "button": "mushroom-large"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With manual override \"mushroom button\" (large), not lockable', code column N6 3), 4)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N7",
+          "meaning": "With lockable manual override 'nut' (footnotes 2, 3)",
+          "attrs": {
+            "manualOverride": true,
+            "lockable": true,
+            "button": "nut"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With lockable manual override \"nut\"', code column N7 2), 3)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N9",
+          "meaning": "With concealed manual override (standard)",
+          "attrs": {
+            "manualOverride": true,
+            "concealed": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 09 Manual override, row 'With concealed manual override (standard)', code column N9",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "corrosion",
+      "label": "Corrosion resistance",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "None (valve housing primed)",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 10 Corrosion resistance (outside), row 'None (valve housing primed)', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "J3",
+          "meaning": "Improved corrosion protection (240 h salt spray test according to EN ISO 9227)",
+          "attrs": {
+            "saltSprayH": 240
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 10 Corrosion resistance (outside), row 'Improved corrosion protection (240 h salt spray test according to EN ISO 9227)', code column J3",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "J5",
+          "meaning": "High corrosion protection (720 h salt spray test according to EN ISO 9227)",
+          "attrs": {
+            "saltSprayH": 720
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 2, ordering code, box 10 Corrosion resistance (outside), row 'High corrosion protection (720 h salt spray test according to EN ISO 9227)', code column J5",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "connection",
+      "label": "Electrical connection",
+      "separatorBefore": "",
+      "optional": false,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "K4",
+          "meaning": "Individual connection: Connector 3-pole (2 + PE) according to DIN EN 175301-803 – Standard",
+          "attrs": {
+            "connection": "individual",
+            "connector": "3-pole (2 + PE) according to DIN EN 175301-803",
+            "poles": 3,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, row 'Connector 3-pole (2 + PE) according to DIN EN 175301-803 – Standard', ordering code K4, protection class IP65, protection class I; also p. 7, Alternating voltage – individual connection, row K4",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K4K",
+          "meaning": "Individual connection: Connector 3-pole (2 + PE) according to DIN EN 175301-803 – With potted-in plug base and sealing element",
+          "attrs": {
+            "connection": "individual",
+            "connector": "3-pole (2 + PE) according to DIN EN 175301-803",
+            "poles": 3,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, row 'Connector 3-pole (2 + PE) according to DIN EN 175301-803 – With potted-in plug base and sealing element', ordering code K4K, IP65, class I",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K40",
+          "meaning": "Individual connection: Connector 2-pole, DT04-2PA (Deutsch type)",
+          "attrs": {
+            "connection": "individual",
+            "connector": "2-pole, DT04-2PA (Deutsch type)",
+            "poles": 2,
+            "ipClass": "IP69K",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, row 'Connector 2-pole, DT04-2PA (Deutsch type)', ordering code K40, IP69K, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K72L",
+          "meaning": "Individual connection: Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A – Pin assignment according to DESINA",
+          "attrs": {
+            "connection": "individual",
+            "connector": "4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A",
+            "poles": 4,
+            "ipClass": "IP65",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A – Pin assignment according to DESINA', ordering code K72L, IP65, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "K73L",
+          "meaning": "Individual connection: Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A – Standard",
+          "attrs": {
+            "connection": "individual",
+            "connector": "4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A",
+            "poles": 4,
+            "ipClass": "IP65",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 with suppressor diode, coding A – Standard', ordering code K73L, IP65, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "C4",
+          "meaning": "Individual connection: Connector 2-pole (Junior-Timer type) – Connector parallel to the valve axis",
+          "attrs": {
+            "connection": "individual",
+            "connector": "2-pole (Junior-Timer type)",
+            "poles": 2,
+            "ipClass": "IP66",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 5, DC voltage – individual connection, row 'Connector 2-pole (Junior-Timer type) – Connector parallel to the valve axis', ordering code C4, IP66, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DL",
+          "meaning": "Central connection: Cable gland, terminal area 6 … 12 mm [0.23 … 0.47 inch] – With indicator light",
+          "attrs": {
+            "connection": "central",
+            "connector": "Cable gland, terminal area 6 … 12 mm [0.23 … 0.47 inch]",
+            "indicatorLight": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, terminal area 6 … 12 mm [0.23 … 0.47 inch] – With indicator light', ordering code DL, IP65, class I; also p. 8, Alternating voltage – central connection, row DL",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DL1",
+          "meaning": "Central connection: Cable gland, terminal area 6 … 12 mm [0.23 … 0.47 inch] – With indicator light and interference protection circuit",
+          "attrs": {
+            "connection": "central",
+            "connector": "Cable gland, terminal area 6 … 12 mm [0.23 … 0.47 inch]",
+            "indicatorLight": true,
+            "interferenceProtection": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, terminal area 6 … 12 mm – With indicator light and interference protection circuit', ordering code DL1, IP65, class I; also p. 8, Alternating voltage – central connection, row DL1",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DJL",
+          "meaning": "Central connection: Cable gland, terminal area 6 … 12 mm – With indicator light and interference protection circuit (footnote 3: Wire bridge between pin 2- and 4-)",
+          "attrs": {
+            "connection": "central",
+            "connector": "Cable gland, terminal area 6 … 12 mm",
+            "indicatorLight": true,
+            "interferenceProtection": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 8, Alternating voltage – central connection, row 'Cable gland, terminal area 6 … 12 mm – With indicator light and interference protection circuit 3)', ordering code DJL, IP65, class I; footnote 3 'Wire bridge between pin 2- and 4-'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DAL",
+          "meaning": "Central connection: Cable gland, threaded connection 1/2\"-14 NPT – With indicator light",
+          "attrs": {
+            "connection": "central",
+            "connector": "Cable gland, threaded connection 1/2\"-14 NPT",
+            "indicatorLight": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, threaded connection 1/2\"-14 NPT – With indicator light', ordering code DAL, IP65, class I; also p. 8, Alternating voltage – central connection, row DAL",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DAL1",
+          "meaning": "Central connection: Cable gland, threaded connection 1/2\"-14 NPT – With indicator light and interference protection circuit",
+          "attrs": {
+            "connection": "central",
+            "connector": "Cable gland, threaded connection 1/2\"-14 NPT",
+            "indicatorLight": true,
+            "interferenceProtection": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Cable gland, threaded connection 1/2\"-14 NPT – With indicator light and interference protection circuit', ordering code DAL1, IP65, class I; also p. 8, Alternating voltage – central connection, row DAL1",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK6L",
+          "meaning": "Central connection: Connector 7-pole (6 + PE) according to DIN EN 175201-804 – With indicator light",
+          "attrs": {
+            "connection": "central",
+            "connector": "7-pole (6 + PE) according to DIN EN 175201-804",
+            "poles": 7,
+            "indicatorLight": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector 7-pole (6 + PE) according to DIN EN 175201-804 – With indicator light', ordering code DK6L, IP65, class I; also p. 8, Alternating voltage – central connection, row DK6L",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK6L1",
+          "meaning": "Central connection: Connector 7-pole (6 + PE) according to DIN EN 175201-804 – With indicator light and interference protection circuit",
+          "attrs": {
+            "connection": "central",
+            "connector": "7-pole (6 + PE) according to DIN EN 175201-804",
+            "poles": 7,
+            "indicatorLight": true,
+            "interferenceProtection": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector 7-pole (6 + PE) according to DIN EN 175201-804 – With indicator light and interference protection circuit', ordering code DK6L1, IP65, class I; also p. 8, Alternating voltage – central connection, row DK6L1",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK23L",
+          "meaning": "Central connection: Connector according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change) – With indicator light, 3-pole",
+          "attrs": {
+            "connection": "central",
+            "connector": "according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change)",
+            "poles": 3,
+            "indicatorLight": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change) – With indicator light, 3-pole', ordering code DK23L, IP65, class I; also p. 8, Alternating voltage – central connection, row DK23L",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK25L",
+          "meaning": "Central connection: Connector according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change) – With indicator light, 5-pole",
+          "attrs": {
+            "connection": "central",
+            "connector": "according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change)",
+            "poles": 5,
+            "indicatorLight": true,
+            "ipClass": "IP65",
+            "protectionClass": "I"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector according to ANSI/B93.55M-1981 (Brad Harrison Mini-Change) – With indicator light, 5-pole', ordering code DK25L, IP65, class I; also p. 8, Alternating voltage – central connection, row DK25L",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK24L",
+          "meaning": "Central connection: Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light",
+          "attrs": {
+            "connection": "central",
+            "connector": "4-pole, M12x1 according to DIN EN 61076-2-101",
+            "poles": 4,
+            "indicatorLight": true,
+            "ipClass": "IP65",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light', ordering code DK24L, IP65, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK24L1",
+          "meaning": "Central connection: Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light and interference protection circuit",
+          "attrs": {
+            "connection": "central",
+            "connector": "4-pole, M12x1 according to DIN EN 61076-2-101",
+            "poles": 4,
+            "indicatorLight": true,
+            "interferenceProtection": true,
+            "ipClass": "IP65",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light and interference protection circuit', ordering code DK24L1, IP65, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "DK35L",
+          "meaning": "Central connection: Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light and interference protection circuit (second row with this text, as printed)",
+          "attrs": {
+            "connection": "central",
+            "connector": "4-pole, M12x1 according to DIN EN 61076-2-101",
+            "poles": 4,
+            "indicatorLight": true,
+            "interferenceProtection": true,
+            "ipClass": "IP65",
+            "protectionClass": "III"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 6, Direct voltage – central connection, row 'Connector, 4-pole, M12x1 according to DIN EN 61076-2-101 – With indicator light and interference protection circuit', ordering code DK35L, IP65, class III",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitoring",
+      "label": "Spool position monitoring",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Without position switch",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, row 'Without position switch', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QMAG24",
+          "meaning": "Inductive position switch type QM (valves with 2 spool positions) – Monitored spool position 'a'",
+          "attrs": {
+            "switchType": "QM",
+            "monitored": "a",
+            "spoolPositions": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group 'Inductive position switch type QM (valves with 2 spool positions)', row 'Monitored spool position \"a\"', code column QMAG24",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QMBG24",
+          "meaning": "Inductive position switch type QM (valves with 2 spool positions) – Monitored spool position 'b'",
+          "attrs": {
+            "switchType": "QM",
+            "monitored": "b",
+            "spoolPositions": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QM, row 'Monitored spool position \"b\"', code column QMBG24",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QM0G24",
+          "meaning": "Inductive position switch type QM (valves with 2 spool positions) – Monitored rest position",
+          "attrs": {
+            "switchType": "QM",
+            "monitored": "rest position",
+            "spoolPositions": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QM, row 'Monitored rest position', code column QM0G24",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QR0G24S",
+          "meaning": "Inductive position switch type QR (valves with 3 spool positions) – Monitored rest position",
+          "attrs": {
+            "switchType": "QR",
+            "monitored": "rest position",
+            "spoolPositions": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group 'Inductive position switch type QR (valves with 3 spool positions)', row 'Monitored rest position', code column QR0G24S",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QRABG24E",
+          "meaning": "Inductive position switch type QR (valves with 3 spool positions) – Monitored spool position 'a' and 'b'",
+          "attrs": {
+            "switchType": "QR",
+            "monitored": "a and b",
+            "spoolPositions": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QR, row 'Monitored spool position \"a\" and \"b\"', code column QRABG24E",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QSAG24W",
+          "meaning": "Inductive position switch type QS – Monitored spool position 'a'",
+          "attrs": {
+            "switchType": "QS",
+            "monitored": "a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group 'Inductive position switch type QS', row 'Monitored spool position \"a\"', code column QSAG24W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QSBG24W",
+          "meaning": "Inductive position switch type QS – Monitored spool position 'b'",
+          "attrs": {
+            "switchType": "QS",
+            "monitored": "b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"b\"', code column QSBG24W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QS0G24W",
+          "meaning": "Inductive position switch type QS – Monitored spool position '0'",
+          "attrs": {
+            "switchType": "QS",
+            "monitored": "0"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"0\"', code column QS0G24W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QS0AG24W",
+          "meaning": "Inductive position switch type QS – Monitored spool position '0' and 'a'",
+          "attrs": {
+            "switchType": "QS",
+            "monitored": "0 and a"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"0\" and \"a\"', code column QS0AG24W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QS0BG24W",
+          "meaning": "Inductive position switch type QS – Monitored spool position '0' and 'b'",
+          "attrs": {
+            "switchType": "QS",
+            "monitored": "0 and b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"0\" and \"b\"', code column QS0BG24W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "QSABG24W",
+          "meaning": "Inductive position switch type QS – Monitored spool position 'a' and 'b'",
+          "attrs": {
+            "switchType": "QS",
+            "monitored": "a and b"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 12 Spool position monitoring, group QS, row 'Monitored spool position \"a\" and \"b\"', code column QSABG24W",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "switching",
+      "label": "Switching time increase",
+      "separatorBefore": "/",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Without switching time increase",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 13 Switching time increase, row 'Without switching time increase', code column 'no code'; the '/' printed in the header row between boxes 12 and 13 is this position's separator",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "A12",
+          "meaning": "With switching time increase (only with direct voltage and only with version 'N9' and symbol '73')",
+          "attrs": {
+            "switchingTimeIncrease": true
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 13 Switching time increase, row 'With switching time increase (only with direct voltage and only with version \"N9\" and symbol \"73\")', code column A12",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "throttle",
+      "label": "Throttle insert",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Without throttle insert (standard)",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'Without throttle insert (standard)', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B06",
+          "meaning": "With throttle insert Ø 0.6 mm [0.024 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 0.6
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 0.6 [0.024] (printed '= B06')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B08",
+          "meaning": "With throttle insert Ø 0.8 mm [0.031 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 0.8
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 0.8 [0.031] (printed '= B08')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B10",
+          "meaning": "With throttle insert Ø 1.0 mm [0.039 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 1.0 [0.039] (printed '= B10')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B12",
+          "meaning": "With throttle insert Ø 1.2 mm [0.047 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 1.2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 1.2 [0.047] (printed '= B12')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B15",
+          "meaning": "With throttle insert Ø 1.5 mm [0.059 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 1.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 1.5 [0.059] (printed '= B15')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B20",
+          "meaning": "With throttle insert Ø 2.0 mm [0.079 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 2.0 [0.079] (printed '= B20')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B25",
+          "meaning": "With throttle insert Ø 2.5 mm [0.098 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 2.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 2.5 [0.098] (printed '= B25')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B30",
+          "meaning": "With throttle insert Ø 3.0 mm [0.120 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 3.0 [0.120] (printed '= B30')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "B40",
+          "meaning": "With throttle insert Ø 4.0 mm [0.160 inch] in port P",
+          "attrs": {
+            "port": "P",
+            "throttleMm": 4
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row P, column 4.0 [0.160] (printed '= B40')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H06",
+          "meaning": "With throttle insert Ø 0.6 mm [0.024 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 0.6
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 0.6 [0.024] (printed '= H06')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H08",
+          "meaning": "With throttle insert Ø 0.8 mm [0.031 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 0.8
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 0.8 [0.031] (printed '= H08')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H10",
+          "meaning": "With throttle insert Ø 1.0 mm [0.039 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 1.0 [0.039] (printed '= H10')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H12",
+          "meaning": "With throttle insert Ø 1.2 mm [0.047 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 1.2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 1.2 [0.047] (printed '= H12')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H15",
+          "meaning": "With throttle insert Ø 1.5 mm [0.059 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 1.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 1.5 [0.059] (printed '= H15')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H20",
+          "meaning": "With throttle insert Ø 2.0 mm [0.079 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 2.0 [0.079] (printed '= H20')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H25",
+          "meaning": "With throttle insert Ø 2.5 mm [0.098 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 2.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 2.5 [0.098] (printed '= H25')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H30",
+          "meaning": "With throttle insert Ø 3.0 mm [0.120 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 3.0 [0.120] (printed '= H30')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "H40",
+          "meaning": "With throttle insert Ø 4.0 mm [0.160 inch] in port A",
+          "attrs": {
+            "port": "A",
+            "throttleMm": 4
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row A, column 4.0 [0.160] (printed '= H40')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R06",
+          "meaning": "With throttle insert Ø 0.6 mm [0.024 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 0.6
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 0.6 [0.024] (printed '= R06')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R08",
+          "meaning": "With throttle insert Ø 0.8 mm [0.031 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 0.8
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 0.8 [0.031] (printed '= R08')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R10",
+          "meaning": "With throttle insert Ø 1.0 mm [0.039 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 1.0 [0.039] (printed '= R10')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R12",
+          "meaning": "With throttle insert Ø 1.2 mm [0.047 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 1.2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 1.2 [0.047] (printed '= R12')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R15",
+          "meaning": "With throttle insert Ø 1.5 mm [0.059 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 1.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 1.5 [0.059] (printed '= R15')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R20",
+          "meaning": "With throttle insert Ø 2.0 mm [0.079 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 2.0 [0.079] (printed '= R20')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R25",
+          "meaning": "With throttle insert Ø 2.5 mm [0.098 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 2.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 2.5 [0.098] (printed '= R25')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R30",
+          "meaning": "With throttle insert Ø 3.0 mm [0.120 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 3.0 [0.120] (printed '= R30')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "R40",
+          "meaning": "With throttle insert Ø 4.0 mm [0.160 inch] in port B",
+          "attrs": {
+            "port": "B",
+            "throttleMm": 4
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row B, column 4.0 [0.160] (printed '= R40')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N06",
+          "meaning": "With throttle insert Ø 0.6 mm [0.024 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 0.6
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 0.6 [0.024] (printed '= N06')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N08",
+          "meaning": "With throttle insert Ø 0.8 mm [0.031 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 0.8
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 0.8 [0.031] (printed '= N08')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N10",
+          "meaning": "With throttle insert Ø 1.0 mm [0.039 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 1.0 [0.039] (printed '= N10')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N12",
+          "meaning": "With throttle insert Ø 1.2 mm [0.047 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 1.2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 1.2 [0.047] (printed '= N12')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N15",
+          "meaning": "With throttle insert Ø 1.5 mm [0.059 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 1.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 1.5 [0.059] (printed '= N15')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N20",
+          "meaning": "With throttle insert Ø 2.0 mm [0.079 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 2.0 [0.079] (printed '= N20')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N25",
+          "meaning": "With throttle insert Ø 2.5 mm [0.098 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 2.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 2.5 [0.098] (printed '= N25')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N30",
+          "meaning": "With throttle insert Ø 3.0 mm [0.120 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 3.0 [0.120] (printed '= N30')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "N40",
+          "meaning": "With throttle insert Ø 4.0 mm [0.160 inch] in ports A and B",
+          "attrs": {
+            "port": "A and B",
+            "throttleMm": 4
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row 'A and B', column 4.0 [0.160] (printed '= N40')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X06",
+          "meaning": "With throttle insert Ø 0.6 mm [0.024 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 0.6
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 0.6 [0.024] (printed '= X06')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X08",
+          "meaning": "With throttle insert Ø 0.8 mm [0.031 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 0.8
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 0.8 [0.031] (printed '= X08')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X10",
+          "meaning": "With throttle insert Ø 1.0 mm [0.039 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 1
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 1.0 [0.039] (printed '= X10')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X12",
+          "meaning": "With throttle insert Ø 1.2 mm [0.047 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 1.2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 1.2 [0.047] (printed '= X12')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X15",
+          "meaning": "With throttle insert Ø 1.5 mm [0.059 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 1.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 1.5 [0.059] (printed '= X15')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X20",
+          "meaning": "With throttle insert Ø 2.0 mm [0.079 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 2
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 2.0 [0.079] (printed '= X20')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X25",
+          "meaning": "With throttle insert Ø 2.5 mm [0.098 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 2.5
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 2.5 [0.098] (printed '= X25')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X30",
+          "meaning": "With throttle insert Ø 3.0 mm [0.120 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 3
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 3.0 [0.120] (printed '= X30')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "X40",
+          "meaning": "With throttle insert Ø 4.0 mm [0.160 inch] in port T",
+          "attrs": {
+            "port": "T",
+            "throttleMm": 4
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 14 Throttle insert, row T, column 4.0 [0.160] (printed '= X40')",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "clamping",
+      "label": "Clamping length",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "42 mm [1.65 inch] (standard)",
+          "attrs": {
+            "clampingMm": 42
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 15 Clamping length, row '42 mm [1.65 inch] (standard)', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "Z",
+          "meaning": "22 mm [0.87 inch]",
+          "attrs": {
+            "clampingMm": 22
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 15 Clamping length, row '22 mm [0.87 inch]', code column Z",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "label": "Control spool play",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Standard (recommended)",
+          "attrs": {
+            "spoolPlay": "standard"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 16 Control spool play, row 'Standard (recommended)', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "T06",
+          "meaning": "Minimum (selection for reduced leakage values; higher oil cleanliness required)",
+          "attrs": {
+            "spoolPlay": "minimum"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 16 Control spool play, row 'Minimum (selection for reduced leakage values; higher oil cleanliness required)', code column T06",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "T12",
+          "meaning": "Increased (selection with high temperature difference hydraulic fluid/environment; leads to higher internal leakage values)",
+          "attrs": {
+            "spoolPlay": "increased"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 16 Control spool play, row 'Increased (selection with high temperature difference hydraulic fluid/environment; leads to higher internal leakage values)', code column T12",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seals",
+      "label": "Seal material",
+      "separatorBefore": "",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "NBR seals",
+          "attrs": {
+            "sealMaterial": "NBR"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 17 Seal material, row 'NBR seals', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "V",
+          "meaning": "FKM seals",
+          "attrs": {
+            "sealMaterial": "FKM"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 17 Seal material, row 'FKM seals', code column V",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "MH",
+          "meaning": "Recommended for operation with HFC hydraulic fluids together with high temperatures",
+          "attrs": {
+            "sealMaterial": "HFC"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 17 Seal material, row 'Recommended for operation with HFC hydraulic fluids together with high temperatures', code column MH",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "MT",
+          "meaning": "Low-temperature version (only with version 'Without manual override')",
+          "attrs": {
+            "sealMaterial": "low-temperature"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 3, ordering code, box 17 Seal material, row 'Low-temperature version (only with version \"Without manual override\")', code column MT",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "approval",
+      "label": "Approval / porting pattern",
+      "separatorBefore": "=",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Standard",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 18, row 'Standard', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "UR",
+          "meaning": "Solenoid coil as approved component with UR marking according to UL 906, edition 1982 (footnote 5: Only for version 'K4' with 'G12', 'G24' and 'W110')",
+          "attrs": {
+            "approval": "UR"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 18, row 'Solenoid coil as approved component with UR marking according to UL 906, edition 1982 5)', code column printed '= UR' (separator '=' plus value UR)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "CSA",
+          "meaning": "Approval according to CSA C22.2 No. 139-1982",
+          "attrs": {
+            "approval": "CSA"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 18, row 'Approval according to CSA C22.2 No. 139-1982', code column printed '= CSA' (separator '=' plus value CSA)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "AN",
+          "meaning": "Porting pattern according to ANSI B93.9 (footnote 6: With power supply to solenoid 'a', channel P is connected to A; solenoid 'b', channel P is connected to B)",
+          "attrs": {
+            "portingPattern": "ANSI B93.9"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 18, row 'Porting pattern according to ANSI B93.9 6)', code column printed '= AN' (separator '=' plus value AN)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "locating",
+      "label": "Locating hole",
+      "separatorBefore": "/",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Without locating hole",
+          "attrs": {
+            "locatingHole": false
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 19, row 'Without locating hole', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "62",
+          "meaning": "With locating hole and locking pin ISO 8752-3x8-St",
+          "attrs": {
+            "locatingHole": true,
+            "lockingPin": "ISO 8752-3x8-St"
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 19, row 'With locating hole and locking pin ISO 8752-3x8-St', code column printed '/62' (separator '/' plus value 62)",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "label": "Special version",
+      "separatorBefore": " ",
+      "optional": true,
+      "safetyCritical": false,
+      "matching": "longest",
+      "tokens": [
+        {
+          "value": "",
+          "meaning": "Standard",
+          "attrs": {},
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 20, row 'Standard', code column 'no code'",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        },
+        {
+          "value": "SO407",
+          "meaning": "With reduced electric power consumption (only versions 'G24' as well as 'K4', 'DL' and 'DKL'); maximum operating pressure ports A, B, P 315 bar [4550 psi], maximum flow DC 60 l/min [15.8 US gpm] (p. 11)",
+          "attrs": {
+            "reducedPower": true,
+            "maxPressureBar": 315
+          },
+          "provenance": {
+            "sourceId": "RE23178-2019-01",
+            "locator": "p. 4, ordering code, box 20, row 'With reduced electric power consumption (only versions \"G24\" as well as \"K4\", \"DL\" and \"DKL\")', code column SO407; p. 11, Technical data, hydraulic, 'Maximum operating pressure – Port A, B, P – Version \"SO407\"' 315 bar [4550 psi], 'Maximum flow – Direct voltage DC – Version \"SO407\"' 60 l/min",
+            "extractedBy": "model",
+            "status": "draft"
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "connection-K4-voltages",
+      "description": "Connection K4 is available with the voltages whose cell is ✓ on p. 5 (DC) and p. 7 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "K4"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220",
+            "W100",
+            "W110",
+            "G180",
+            "W200",
+            "W230"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 5, DC voltage – individual connection, row K4 (✓ G12, G24, G48, G96, G110, G125, G205, G220; – G26); p. 7, Alternating voltage – individual connection, row K4 (✓ in every column: G96, W100, G96, W110, G110, W110, G180, W200, G205, W230)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-K4K-voltages",
+      "description": "Connection K4K is available with the voltages whose cell is ✓ on p. 5.",
+      "when": {
+        "eq": [
+          "connection",
+          "K4K"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 5, DC voltage – individual connection, row K4K, columns G12 ✓, G24 ✓, G26 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-K40-voltages",
+      "description": "Connection K40 is available with the voltages whose cell is ✓ on p. 5.",
+      "when": {
+        "eq": [
+          "connection",
+          "K40"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 5, DC voltage – individual connection, row K40, columns G12 ✓, G24 ✓, G26 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-K72L-voltages",
+      "description": "Connection K72L is available only with G24 (p. 5).",
+      "when": {
+        "eq": [
+          "connection",
+          "K72L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 5, DC voltage – individual connection, row K72L, column G24 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-K73L-voltages",
+      "description": "Connection K73L is available only with G24 (p. 5).",
+      "when": {
+        "eq": [
+          "connection",
+          "K73L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 5, DC voltage – individual connection, row K73L, column G24 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-C4-voltages",
+      "description": "Connection C4 is available with the voltages whose cell is ✓ on p. 5.",
+      "when": {
+        "eq": [
+          "connection",
+          "C4"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 5, DC voltage – individual connection, row C4, columns G12 ✓, G24 ✓, G26 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DL-voltages",
+      "description": "Connection DL is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DL"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G220",
+            "W100",
+            "W110R",
+            "W110",
+            "W120R",
+            "W200",
+            "W230R",
+            "W230"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DL (✓ all columns G12 … G220); p. 8, Alternating voltage – central connection, row DL (✓ all columns W100 … W230)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DL1-voltages",
+      "description": "Connection DL1 is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DL1"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G220",
+            "W100",
+            "W110R",
+            "W110",
+            "W120R",
+            "W200",
+            "W230R",
+            "W230"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DL1 (✓ all columns); p. 8, Alternating voltage – central connection, row DL1 (✓ all columns)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DJL-voltages",
+      "description": "Connection DJL is available only with W100 and W200 (p. 8).",
+      "when": {
+        "eq": [
+          "connection",
+          "DJL"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "W100",
+            "W200"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 8, Alternating voltage – central connection, row DJL, columns W100 ✓, W200 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DAL-voltages",
+      "description": "Connection DAL is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DAL"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G125",
+            "W100",
+            "W110R",
+            "W110",
+            "W120R",
+            "W230R",
+            "W230"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DAL (✓ G12, G24, G125; – G48, G96, G110, G220); p. 8, Alternating voltage – central connection, row DAL (✓ W100, W110R, W110, W120R, W110, W230R, W230; – W200)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DAL1-voltages",
+      "description": "Connection DAL1 is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DAL1"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G125",
+            "W110R",
+            "W110",
+            "W120R",
+            "W230R",
+            "W230"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DAL1 (✓ G12, G24, G125); p. 8, Alternating voltage – central connection, row DAL1 (✓ W110R, W110, W120R, W110, W230R, W230; – W100, W200)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK6L-voltages",
+      "description": "Connection DK6L is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DK6L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24",
+            "G48",
+            "G110",
+            "G125",
+            "G220",
+            "W110R",
+            "W110",
+            "W120R"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK6L (✓ G24, G48, G110, G125, G220; – G12, G96); p. 8, Alternating voltage – central connection, row DK6L (✓ W110R, W110, W120R, W110; – W100, W200, W230R, W230)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK6L1-voltages",
+      "description": "Connection DK6L1 is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DK6L1"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24",
+            "G48",
+            "G110",
+            "G125",
+            "G220",
+            "W110R",
+            "W110",
+            "W120R"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK6L1 (✓ G24, G48, G110, G125, G220); p. 8, Alternating voltage – central connection, row DK6L1 (✓ W110R, W110, W120R, W110)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK23L-voltages",
+      "description": "Connection DK23L is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DK23L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24",
+            "W110R",
+            "W110",
+            "W120R"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK23L (✓ G24 only); p. 8, Alternating voltage – central connection, row DK23L (✓ W110R, W110, W120R, W110)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK25L-voltages",
+      "description": "Connection DK25L is available with the voltages whose cell is ✓ on p. 6 (DC) and p. 8 (AC); union of both tables.",
+      "when": {
+        "eq": [
+          "connection",
+          "DK25L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24",
+            "W110R",
+            "W110",
+            "W120R"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK25L (✓ G24 only); p. 8, Alternating voltage – central connection, row DK25L (✓ W110R, W110, W120R, W110)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK24L-voltages",
+      "description": "Connection DK24L is available only with G24 (p. 6).",
+      "when": {
+        "eq": [
+          "connection",
+          "DK24L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK24L, column G24 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK24L1-voltages",
+      "description": "Connection DK24L1 is available only with G24 (p. 6).",
+      "when": {
+        "eq": [
+          "connection",
+          "DK24L1"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK24L1, column G24 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "connection-DK35L-voltages",
+      "description": "Connection DK35L is available only with G24 (p. 6).",
+      "when": {
+        "eq": [
+          "connection",
+          "DK35L"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G24"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 6, Direct voltage – central connection, row DK35L, column G24 ✓ (all others –)",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "corrosion-J3-availability",
+      "description": "Corrosion resistance J3 is available only with connection K4 (G12, G24) or DL (G24, G48), and only without manual override or with manual override N (table 'Available corrosion resistance', p. 2).",
+      "when": {
+        "eq": [
+          "corrosion",
+          "J3"
+        ]
+      },
+      "require": {
+        "and": [
+          {
+            "or": [
+              {
+                "and": [
+                  {
+                    "eq": [
+                      "connection",
+                      "K4"
+                    ]
+                  },
+                  {
+                    "in": [
+                      "voltage",
+                      [
+                        "G12",
+                        "G24"
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "and": [
+                  {
+                    "eq": [
+                      "connection",
+                      "DL"
+                    ]
+                  },
+                  {
+                    "in": [
+                      "voltage",
+                      [
+                        "G24",
+                        "G48"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "in": [
+              "override",
+              [
+                "",
+                "N"
+              ]
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, Available corrosion resistance, row 'J3': Electrical connection 'K4' G12 ✓ G24 ✓; 'DL' G24 ✓ G48 ✓; 'K40', 'C4' G12 – G24 – G26 –; Manual override Without ✓, 'N' ✓",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "corrosion-J5-availability",
+      "description": "Corrosion resistance J5 is available only with connection K40 or C4 (G12, G24, G26), and only without manual override or with manual override N (table 'Available corrosion resistance', p. 2).",
+      "when": {
+        "eq": [
+          "corrosion",
+          "J5"
+        ]
+      },
+      "require": {
+        "and": [
+          {
+            "or": [
+              {
+                "and": [
+                  {
+                    "eq": [
+                      "connection",
+                      "K40"
+                    ]
+                  },
+                  {
+                    "in": [
+                      "voltage",
+                      [
+                        "G12",
+                        "G24",
+                        "G26"
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "and": [
+                  {
+                    "eq": [
+                      "connection",
+                      "C4"
+                    ]
+                  },
+                  {
+                    "in": [
+                      "voltage",
+                      [
+                        "G12",
+                        "G24",
+                        "G26"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "in": [
+              "override",
+              [
+                "",
+                "N"
+              ]
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, Available corrosion resistance, row 'J5': 'K4' G12 – G24 –; 'DL' G24 – G48 –; 'K40', 'C4' G12 ✓ G24 ✓ G26 ✓; Manual override Without ✓, 'N' ✓",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N-requires-voltage",
+      "description": "Manual override N: footnote 3 'Only direct voltage' — voltage must be a direct-voltage token (current dc: the codes of the DC tables pp. 5–6).",
+      "when": {
+        "eq": [
+          "override",
+          "N"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N, footnote 3 'Only direct voltage; not for version \"= UR\"'; DC codes from p. 5 and p. 6",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N-excludes-approval",
+      "description": "Manual override N: footnote 3 'not for version \"= UR\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "approval",
+            "UR"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N2-requires-voltage",
+      "description": "Manual override N2: footnote 3 'Only direct voltage' — voltage must be a direct-voltage token (current dc).",
+      "when": {
+        "eq": [
+          "override",
+          "N2"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N2, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N2-excludes-approval",
+      "description": "Manual override N2: footnote 3 'not for version \"= UR\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N2"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "approval",
+            "UR"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N2, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N4-requires-voltage",
+      "description": "Manual override N4: footnote 3 'Only direct voltage' — voltage must be a direct-voltage token (current dc).",
+      "when": {
+        "eq": [
+          "override",
+          "N4"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N4, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N4-excludes-approval",
+      "description": "Manual override N4: footnote 3 'not for version \"= UR\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N4"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "approval",
+            "UR"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N4, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N5-requires-voltage",
+      "description": "Manual override N5: footnotes 3 and 4 'Only direct voltage' — voltage must be a direct-voltage token (current dc).",
+      "when": {
+        "eq": [
+          "override",
+          "N5"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N5, footnotes 3 and 4",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N5-excludes-approval",
+      "description": "Manual override N5: footnote 3 'not for version \"= UR\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N5"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "approval",
+            "UR"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N5, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N5-excludes-special",
+      "description": "Manual override N5: footnote 4 'not for version \"SO407\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N5"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "special",
+            "SO407"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N5, footnote 4 'Only direct voltage; not for version \"SO407\"'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N6-requires-voltage",
+      "description": "Manual override N6: footnotes 3 and 4 'Only direct voltage' — voltage must be a direct-voltage token (current dc).",
+      "when": {
+        "eq": [
+          "override",
+          "N6"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N6, footnotes 3 and 4",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N6-excludes-approval",
+      "description": "Manual override N6: footnote 3 'not for version \"= UR\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N6"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "approval",
+            "UR"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N6, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N6-excludes-special",
+      "description": "Manual override N6: footnote 4 'not for version \"SO407\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N6"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "special",
+            "SO407"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N6, footnote 4",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N7-requires-voltage",
+      "description": "Manual override N7: footnote 3 'Only direct voltage' — voltage must be a direct-voltage token (current dc).",
+      "when": {
+        "eq": [
+          "override",
+          "N7"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N7, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "override-N7-excludes-approval",
+      "description": "Manual override N7: footnote 3 'not for version \"= UR\"'.",
+      "when": {
+        "eq": [
+          "override",
+          "N7"
+        ]
+      },
+      "require": {
+        "not": {
+          "eq": [
+            "approval",
+            "UR"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 2, ordering code, box 09 Manual override, row N7, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "switching-A12-requires-voltage",
+      "description": "Switching time increase A12 'only with direct voltage' — voltage must be a direct-voltage token (current dc).",
+      "when": {
+        "eq": [
+          "switching",
+          "A12"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "G26",
+            "G48",
+            "G96",
+            "G110",
+            "G125",
+            "G205",
+            "G220"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 13 Switching time increase, row A12 'only with direct voltage and only with version \"N9\" and symbol \"73\"'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "switching-A12-requires-override",
+      "description": "Switching time increase A12 'only with version \"N9\"'.",
+      "when": {
+        "eq": [
+          "switching",
+          "A12"
+        ]
+      },
+      "require": {
+        "eq": [
+          "override",
+          "N9"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 13 Switching time increase, row A12",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "switching-A12-requires-symbol",
+      "description": "Switching time increase A12 'only with symbol \"73\"' — the symbol family '73' covers every printed 73 variant (A73, D73, B73, Y73, E73, G73, H73, J73, R73, W73) and their footnote-1 two-position derivations (E73A, E73B, G73A, G73B, H73A, H73B, J73A, J73B, R73A, R73B, W73A, W73B); p. 10 names this 'Version \".73…A12\"'.",
+      "when": {
+        "eq": [
+          "switching",
+          "A12"
+        ]
+      },
+      "require": {
+        "in": [
+          "symbol",
+          [
+            "A73",
+            "D73",
+            "B73",
+            "Y73",
+            "E73",
+            "G73",
+            "H73",
+            "J73",
+            "R73",
+            "W73",
+            "E73A",
+            "E73B",
+            "G73A",
+            "G73B",
+            "H73A",
+            "H73B",
+            "J73A",
+            "J73B",
+            "R73A",
+            "R73B",
+            "W73A",
+            "W73B"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 13 Switching time increase, row A12; p. 10, Function, section, 'Version \".73…A12\" (smooth switching behavior)'; p. 9, Symbols, all codes ending in 73 and notation '.73A' / '.73B'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "seals-MT-requires-override",
+      "description": "Seal material MT (low-temperature version) 'only with version \"Without manual override\"'.",
+      "when": {
+        "eq": [
+          "seals",
+          "MT"
+        ]
+      },
+      "require": {
+        "eq": [
+          "override",
+          ""
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 17 Seal material, row MT 'Low-temperature version (only with version \"Without manual override\")'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "approval-UR-requires-connection",
+      "description": "UR marking: footnote 5 'Only for version \"K4\"'.",
+      "when": {
+        "eq": [
+          "approval",
+          "UR"
+        ]
+      },
+      "require": {
+        "eq": [
+          "connection",
+          "K4"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 4, ordering code, box 18, row '= UR', footnote 5 'Only for version \"K4\" with \"G12\", \"G24\" and \"W110\"'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "approval-UR-requires-voltage",
+      "description": "UR marking: footnote 5 'with \"G12\", \"G24\" and \"W110\"'.",
+      "when": {
+        "eq": [
+          "approval",
+          "UR"
+        ]
+      },
+      "require": {
+        "in": [
+          "voltage",
+          [
+            "G12",
+            "G24",
+            "W110"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 4, ordering code, box 18, row '= UR', footnote 5",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "special-SO407-requires-voltage",
+      "description": "SO407 'only versions \"G24\"'.",
+      "when": {
+        "eq": [
+          "special",
+          "SO407"
+        ]
+      },
+      "require": {
+        "eq": [
+          "voltage",
+          "G24"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 4, ordering code, box 20, row SO407 'With reduced electric power consumption (only versions \"G24\" as well as \"K4\", \"DL\" and \"DKL\")'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "special-SO407-requires-connection",
+      "description": "SO407 'only versions … \"K4\", \"DL\" and \"DKL\"' (row text verbatim). 'DKL' is not a printed connection code; it is read as abbreviating the central-connection DK…L connector family of pp. 6 and 8 (DK6L, DK6L1, DK23L, DK25L, DK24L, DK24L1, DK35L). 'K4' and 'DL' are carried as printed.",
+      "when": {
+        "eq": [
+          "special",
+          "SO407"
+        ]
+      },
+      "require": {
+        "in": [
+          "connection",
+          [
+            "K4",
+            "DL",
+            "DK6L",
+            "DK6L1",
+            "DK23L",
+            "DK25L",
+            "DK24L",
+            "DK24L1",
+            "DK35L"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 4, ordering code, box 20, row SO407; 'DKL' expanded to the DK…L ordering codes of p. 6 (Direct voltage – central connection) and p. 8 (Alternating voltage – central connection) — model reading, not printed",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "symbol-C46-requires-special",
+      "description": "Symbol C46: footnote 3 'Only with version \"SO407\" and \"OF\"' — requires special version SO407.",
+      "when": {
+        "eq": [
+          "symbol",
+          "C46"
+        ]
+      },
+      "require": {
+        "eq": [
+          "special",
+          "SO407"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 9, Symbols, code C46, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "symbol-C46-requires-spring",
+      "description": "Symbol C46: footnote 3 'Only with version \"SO407\" and \"OF\"' — requires spring-return code OF.",
+      "when": {
+        "eq": [
+          "symbol",
+          "C46"
+        ]
+      },
+      "require": {
+        "eq": [
+          "spring",
+          "OF"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 9, Symbols, code C46, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "symbol-D46-requires-special",
+      "description": "Symbol D46: footnote 3 'Only with version \"SO407\" and \"OF\"' — requires special version SO407.",
+      "when": {
+        "eq": [
+          "symbol",
+          "D46"
+        ]
+      },
+      "require": {
+        "eq": [
+          "special",
+          "SO407"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 9, Symbols, code D46, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "symbol-D46-requires-spring",
+      "description": "Symbol D46: footnote 3 'Only with version \"SO407\" and \"OF\"' — requires spring-return code OF.",
+      "when": {
+        "eq": [
+          "symbol",
+          "D46"
+        ]
+      },
+      "require": {
+        "eq": [
+          "spring",
+          "OF"
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 9, Symbols, code D46, footnote 3",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "spring-O-requires-symbol",
+      "description": "Without spring return 'O' is 'only possible with symbols A, C and D' (p. 10); the symbol family covers the printed variants A73, C46, D46, D73 (C46/D46 additionally require OF per p. 9 footnote 3, so O is excluded for them by their own constraints).",
+      "when": {
+        "eq": [
+          "spring",
+          "O"
+        ]
+      },
+      "require": {
+        "in": [
+          "symbol",
+          [
+            "A",
+            "A73",
+            "C",
+            "C46",
+            "D",
+            "D46",
+            "D73"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 10, Function, section, 'Without spring return \"O\" (only possible with symbols A, C and D)'; p. 9, Symbols, drawing '…/O..' in the two-position group",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "spring-OF-requires-symbol",
+      "description": "Without spring return with 'OF' detent is 'only possible with symbols A, C and D' (p. 10); the symbol family covers the printed variants A73, C46, D46, D73.",
+      "when": {
+        "eq": [
+          "spring",
+          "OF"
+        ]
+      },
+      "require": {
+        "in": [
+          "symbol",
+          [
+            "A",
+            "A73",
+            "C",
+            "C46",
+            "D",
+            "D46",
+            "D73"
+          ]
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 10, Function, section, 'Without spring return with \"OF\" detent (only possible with symbols A, C and D)'; p. 9, Symbols, drawing '…/OF..' in the two-position group",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "monitoring-QMAG24-requires-symbol",
+      "description": "Inductive position switch type QM is for 'valves with 2 spool positions'.",
+      "when": {
+        "eq": [
+          "monitoring",
+          "QMAG24"
+        ]
+      },
+      "require": {
+        "attr": [
+          "symbol",
+          "spoolPositions",
+          "eq",
+          2
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QM (valves with 2 spool positions)'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "monitoring-QMBG24-requires-symbol",
+      "description": "Inductive position switch type QM is for 'valves with 2 spool positions'.",
+      "when": {
+        "eq": [
+          "monitoring",
+          "QMBG24"
+        ]
+      },
+      "require": {
+        "attr": [
+          "symbol",
+          "spoolPositions",
+          "eq",
+          2
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QM (valves with 2 spool positions)'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "monitoring-QM0G24-requires-symbol",
+      "description": "Inductive position switch type QM is for 'valves with 2 spool positions'.",
+      "when": {
+        "eq": [
+          "monitoring",
+          "QM0G24"
+        ]
+      },
+      "require": {
+        "attr": [
+          "symbol",
+          "spoolPositions",
+          "eq",
+          2
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QM (valves with 2 spool positions)'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "monitoring-QR0G24S-requires-symbol",
+      "description": "Inductive position switch type QR is for 'valves with 3 spool positions'.",
+      "when": {
+        "eq": [
+          "monitoring",
+          "QR0G24S"
+        ]
+      },
+      "require": {
+        "attr": [
+          "symbol",
+          "spoolPositions",
+          "eq",
+          3
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QR (valves with 3 spool positions)'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "monitoring-QRABG24E-requires-symbol",
+      "description": "Inductive position switch type QR is for 'valves with 3 spool positions'.",
+      "when": {
+        "eq": [
+          "monitoring",
+          "QRABG24E"
+        ]
+      },
+      "require": {
+        "attr": [
+          "symbol",
+          "spoolPositions",
+          "eq",
+          3
+        ]
+      },
+      "provenance": {
+        "sourceId": "RE23178-2019-01",
+        "locator": "p. 3, ordering code, box 12 Spool position monitoring, heading 'Inductive position switch type QR (valves with 3 spool positions)'",
+        "extractedBy": "model",
+        "status": "draft"
+      }
+    }
+  ],
+  "examples": [],
+  "canonical": {
+    "size": "nominalSize",
+    "seals": "sealMaterial",
+    "voltage": "nominalV",
+    "connection": "connection"
+  }
+}

@@ -13,11 +13,10 @@ export interface BenchFamily {
   paradigm: RepairParadigm;
 }
 
-/** Library families not yet loaded on the bench, one per repair paradigm; they sync from the library later. */
+/** Library families not yet loaded on the bench, one per repair paradigm still missing (valveService arrived with rexroth-4we-6x); they sync from the library later. */
 const library: BenchFamily[] = [
   { key: "lib-vx", familyId: null, displayName: "Fixture VX /1", manufacturer: "Fixture", series: "VX", revision: "1", paradigm: "cartridgeKit" },
   { key: "lib-gx", familyId: null, displayName: "Fixture GX /2", manufacturer: "Fixture", series: "GX", revision: "2", paradigm: "replaceUnit" },
-  { key: "lib-dx", familyId: null, displayName: "Fixture DX 6X", manufacturer: "Fixture", series: "DX", revision: "6X", paradigm: "valveService" },
 ];
 
 export const benchFamilies: BenchFamily[] = [

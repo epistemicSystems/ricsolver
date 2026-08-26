@@ -58,8 +58,14 @@ export function optionalDiscriminator(bundle: FamilyBundle, packet: RepairPacket
   return open.size ? nextDiscriminator(bundle, packet.ast, open) : null;
 }
 
-/** Repair paradigms whose packet leads with kits rather than a piece-part BOM (PRD §5.3, F14). */
-export const kitLed = (paradigm: RepairParadigm): boolean => paradigm === "cartridgeKit" || paradigm === "valveService";
+/** The paradigm whose packet is one kit number and its contents rather than a piece-part BOM (PRD §5.3, F14). */
+export const kitLed = (paradigm: RepairParadigm): boolean => paradigm === "cartridgeKit";
+
+/** The paradigm whose packet leads with the spool — the safety-critical positions — then coil, seals, and kits (PRD §5.3). */
+export const spoolLed = (paradigm: RepairParadigm): boolean => paradigm === "valveService";
+
+/** The safety-critical rows of the spec: what a valve packet leads with. */
+export const toSafetySpec = (bundle: FamilyBundle, packet: RepairPacket): SpecRow[] => toSpec(bundle, packet).filter((r) => r.safetyCritical);
 
 // ---------------------------------------------------------------------------
 // Diagram: which callouts apply, which are still undetermined, which parts a question is about.

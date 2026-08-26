@@ -1,0 +1,493 @@
+[
+  {
+    "id": "solenoids",
+    "targets": [
+      "symbol",
+      "spring"
+    ],
+    "question": "How many solenoids are on the valve?",
+    "howTo": "Count the solenoid cans on the two ends of the housing. The function section (p. 10) describes one or two electronic solenoids (2); the dimension legend (p. 23) names them item 1, solenoid \"a\", and item 2, solenoid \"b\". A one-solenoid valve has a plug screw (item 20 or 21) where the second solenoid would be. Per the symbol page (p. 9): B and Y and the A/B-suffix symbols have one solenoid; the three-position symbols have two; A, C and D have one solenoid with spring return, and two solenoids in the O and OF versions.",
+    "diagramAnchor": "anchor-solenoid-b",
+    "answers": [
+      {
+        "label": "One solenoid",
+        "implies": {
+          "or": [
+            {
+              "attr": [
+                "symbol",
+                "solenoids",
+                "eq",
+                1
+              ]
+            },
+            {
+              "and": [
+                {
+                  "in": [
+                    "symbol",
+                    [
+                      "A",
+                      "A73",
+                      "C",
+                      "C46",
+                      "D",
+                      "D46",
+                      "D73"
+                    ]
+                  ]
+                },
+                {
+                  "eq": [
+                    "spring",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "label": "Two solenoids",
+        "implies": {
+          "or": [
+            {
+              "attr": [
+                "symbol",
+                "solenoids",
+                "eq",
+                2
+              ]
+            },
+            {
+              "and": [
+                {
+                  "in": [
+                    "symbol",
+                    [
+                      "A",
+                      "A73",
+                      "C",
+                      "C46",
+                      "D",
+                      "D46",
+                      "D73"
+                    ]
+                  ]
+                },
+                {
+                  "in": [
+                    "spring",
+                    [
+                      "O",
+                      "OF"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 9, Symbols: two-position group (A, C, D with the …/O.. and …/OF.. drawings), single-solenoid group (B, Y), three-position group and the .A/.B notation; p. 10, Function, section; p. 23, legend items 1, 2, 20, 21",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "spring-return",
+    "targets": [
+      "spring"
+    ],
+    "question": "With the solenoids de-energized, what does the spool do?",
+    "howTo": "Switch the valve by hand (manual override) or by power and let go. Spring return (no code): the return springs (4) push the spool back to its central or initial position. Detent \"OF\": the spool stays in the position it was switched into and clicks over. \"O\": no spring and no detent, so the spool has no defined position (p. 10). O and OF exist only with symbols A, C and D.",
+    "diagramAnchor": "anchor-spring",
+    "answers": [
+      {
+        "label": "Returns to its rest position (spring return)",
+        "implies": {
+          "eq": [
+            "spring",
+            ""
+          ]
+        }
+      },
+      {
+        "label": "Stays in the switched position — clicks into a detent (OF)",
+        "implies": {
+          "eq": [
+            "spring",
+            "OF"
+          ]
+        }
+      },
+      {
+        "label": "No defined position: no spring, no detent (O)",
+        "implies": {
+          "eq": [
+            "spring",
+            "O"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 10, Function, section: return springs (4); \"Without spring return O\"; \"Without spring return with OF detent\"; p. 2, ordering code box 06",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "coil-voltage",
+    "targets": [
+      "voltage"
+    ],
+    "question": "What voltage is printed on the coil?",
+    "howTo": "Read the rating on the detachable coil (p. 2, box 07). DC coils carry a G code (24 V DC = G24); AC coils a W code (230 V 50/60 Hz = W230). A DC coil fed from AC through a rectifier plug is still a G code (p. 7: 100 V → G96, 110 V → G96, 120 V 60 Hz → G110, 200 V → G180, 230 V → G205); the R codes are AC coils with a rectifier for central connection (p. 8).",
+    "diagramAnchor": "anchor-coil",
+    "answers": [
+      {
+        "label": "12 V DC — G12",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G12"
+          ]
+        }
+      },
+      {
+        "label": "24 V DC — G24",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G24"
+          ]
+        }
+      },
+      {
+        "label": "26 V DC — G26",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G26"
+          ]
+        }
+      },
+      {
+        "label": "48 V DC — G48",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G48"
+          ]
+        }
+      },
+      {
+        "label": "96 V DC — G96",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G96"
+          ]
+        }
+      },
+      {
+        "label": "110 V DC — G110",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G110"
+          ]
+        }
+      },
+      {
+        "label": "125 V DC — G125",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G125"
+          ]
+        }
+      },
+      {
+        "label": "180 V DC — G180 (200 V AC with rectifier)",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G180"
+          ]
+        }
+      },
+      {
+        "label": "205 V DC — G205",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G205"
+          ]
+        }
+      },
+      {
+        "label": "220 V DC — G220",
+        "implies": {
+          "eq": [
+            "voltage",
+            "G220"
+          ]
+        }
+      },
+      {
+        "label": "100 V AC 50/60 Hz — W100",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W100"
+          ]
+        }
+      },
+      {
+        "label": "110 V AC 50/60 Hz (or 120 V 60 Hz) — W110",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W110"
+          ]
+        }
+      },
+      {
+        "label": "110 V AC with rectifier — W110R",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W110R"
+          ]
+        }
+      },
+      {
+        "label": "120 V 60 Hz with rectifier — W120R",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W120R"
+          ]
+        }
+      },
+      {
+        "label": "200 V 50 Hz — W200",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W200"
+          ]
+        }
+      },
+      {
+        "label": "230 V AC 50/60 Hz — W230",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W230"
+          ]
+        }
+      },
+      {
+        "label": "230 V AC with rectifier — W230R",
+        "implies": {
+          "eq": [
+            "voltage",
+            "W230R"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "pp. 5–8, Electrical connections and available voltages, Ordering code rows; p. 7, Rectifier required",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "connector",
+    "targets": [
+      "connection"
+    ],
+    "question": "Which electrical connection is on the valve?",
+    "howTo": "Look at the solenoid plug or terminal box. Individual connection: each solenoid has its own plug — 3-pole DIN EN 175301-803 (form A, K4/K4K), 2-pole Deutsch DT04-2P (K40), 4-pole M12x1 (K72L/K73L), 2-pole Junior-Timer (C4). Central connection: one terminal box over the valve — with cable gland (DL, DL1, DJL, DAL, DAL1), 7-pole DIN EN 175201-804 plug (DK6L, DK6L1), Brad Harrison Mini-Change or M12 (DK23L, DK25L, DK24L, DK24L1, DK35L). Pin assignment: pp. 24–26.",
+    "diagramAnchor": "anchor-connector",
+    "answers": [
+      {
+        "label": "3-pole plug DIN EN 175301-803 on each solenoid (K4, K4K)",
+        "implies": {
+          "in": [
+            "connection",
+            [
+              "K4",
+              "K4K"
+            ]
+          ]
+        }
+      },
+      {
+        "label": "2-pole Deutsch DT04-2P plug (K40)",
+        "implies": {
+          "eq": [
+            "connection",
+            "K40"
+          ]
+        }
+      },
+      {
+        "label": "4-pole M12x1 plug (K72L, K73L)",
+        "implies": {
+          "in": [
+            "connection",
+            [
+              "K72L",
+              "K73L"
+            ]
+          ]
+        }
+      },
+      {
+        "label": "2-pole Junior-Timer plug (C4)",
+        "implies": {
+          "eq": [
+            "connection",
+            "C4"
+          ]
+        }
+      },
+      {
+        "label": "Central terminal box with cable gland (DL, DL1, DJL, DAL, DAL1)",
+        "implies": {
+          "in": [
+            "connection",
+            [
+              "DL",
+              "DL1",
+              "DJL",
+              "DAL",
+              "DAL1"
+            ]
+          ]
+        }
+      },
+      {
+        "label": "Central 7-pole plug DIN EN 175201-804 (DK6L, DK6L1)",
+        "implies": {
+          "in": [
+            "connection",
+            [
+              "DK6L",
+              "DK6L1"
+            ]
+          ]
+        }
+      },
+      {
+        "label": "Central Brad Harrison or M12 plug (DK23L, DK25L, DK24L, DK24L1, DK35L)",
+        "implies": {
+          "in": [
+            "connection",
+            [
+              "DK23L",
+              "DK25L",
+              "DK24L",
+              "DK24L1",
+              "DK35L"
+            ]
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "pp. 5–8, Electrical connections and available voltages, Connector column; pp. 24–26, Electrical connections, assignment",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "manual-override",
+    "targets": [
+      "override"
+    ],
+    "question": "What manual override is fitted to the solenoid ends?",
+    "howTo": "Look at the outer end of each solenoid (p. 20, dimensions: manual overrides; p. 23 legend items 3–9). Standard is a pin concealed in the end (N9). N is a plain pin, N2/N4 a small mushroom button (N4 lockable), N5/N6 a large mushroom button (N5 lockable), N7 a lockable nut. No override: a plain end (item 3).",
+    "diagramAnchor": "anchor-override",
+    "answers": [
+      {
+        "label": "None — plain solenoid end",
+        "implies": {
+          "eq": [
+            "override",
+            ""
+          ]
+        }
+      },
+      {
+        "label": "Concealed pin (standard, N9)",
+        "implies": {
+          "eq": [
+            "override",
+            "N9"
+          ]
+        }
+      },
+      {
+        "label": "Pin (N)",
+        "implies": {
+          "eq": [
+            "override",
+            "N"
+          ]
+        }
+      },
+      {
+        "label": "Small mushroom button (N2, N4)",
+        "implies": {
+          "in": [
+            "override",
+            [
+              "N2",
+              "N4"
+            ]
+          ]
+        }
+      },
+      {
+        "label": "Large mushroom button (N5, N6)",
+        "implies": {
+          "in": [
+            "override",
+            [
+              "N5",
+              "N6"
+            ]
+          ]
+        }
+      },
+      {
+        "label": "Lockable nut (N7)",
+        "implies": {
+          "eq": [
+            "override",
+            "N7"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 2, ordering code box 09 Manual override; p. 20, Dimensions: Direct voltage – manual overrides; p. 23, legend items 3–9",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  }
+]

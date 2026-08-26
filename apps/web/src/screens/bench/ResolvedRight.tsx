@@ -2,7 +2,7 @@ import type { FamilyBundle } from "@resolver/schemas";
 import type { RepairPacket } from "@resolver/core/browser";
 import { BomTable, Button, KitList, PacketStatus, ProcedureList, ReplacementCode, SectionHeading, SpecList } from "@resolver/ui";
 import type { Session } from "../../store/types";
-import { kitLed, printHoles, requiredOpenLabels, toBomRows, toKitRows, toProcedureRows, toSpec, toUndeterminedBomRows } from "../../lib/view";
+import { kitLed, printHoles, requiredOpenLabels, spoolLed, toBomRows, toKitRows, toProcedureRows, toSafetySpec, toSpec, toUndeterminedBomRows } from "../../lib/view";
 
 export interface ResolvedRightProps {
   bundle: FamilyBundle;
@@ -18,7 +18,11 @@ export interface ResolvedRightProps {
   onNewSession: () => void;
 }
 
-/** Resolved, right pane: the packet, led by what the family's repair paradigm needs (PRD §5.3, F14). */
+/**
+ * Resolved, right pane: the packet, led by what the family's repair paradigm needs (PRD §5.3, F14):
+ * piecePart leads with the BOM, cartridgeKit with the kit number, valveService with the spool —
+ * the safety-critical positions and their note — then the service parts (coil, seals) and kits.
+ */
 export function ResolvedRight({ bundle, packet, session, selectedItem, onSelect, markMode, onToggleFailed, onExport, exportedLine, onNewSession }: ResolvedRightProps) {
   const rows = toBomRows(packet.selection.bom);
   const undetermined = toUndeterminedBomRows(bundle, packet, packet.selection.undetermined.bom);
@@ -34,9 +38,31 @@ export function ResolvedRight({ bundle, packet, session, selectedItem, onSelect,
         violations={packet.violations}
         revision={`${bundle.family.familyId} v${bundle.grammar.version}`}
       />
+      {spoolLed(bundle.family.repairParadigm) && (
+        <>
+          <SectionHeading>Spool</SectionHeading>
+          <SpecList rows={toSafetySpec(bundle, packet)} />
+          <p className="text-xs text-safety">
+            Safety-critical: the spool symbol and spring return decide what the valve does when it is switched and when power is lost. Confirm them
+            against the name plate before ordering; the resolver never fills them in from other evidence.
+          </p>
+          <SectionHeading>Service parts</SectionHeading>
+          <BomTable
+            rows={rows}
+            undetermined={undetermined}
+            selectedItem={selectedItem}
+            failedItems={session.failedItems}
+            markFailedMode={markMode}
+            onRowClick={(item) => onSelect(selectedItem === item ? null : item)}
+            onToggleFailed={onToggleFailed}
+          />
+          <SectionHeading>Kits</SectionHeading>
+          <KitList kits={kits} undetermined={kitsUndetermined} lead />
+        </>
+      )}
       <SectionHeading>Specification</SectionHeading>
       <SpecList rows={toSpec(bundle, packet)} />
-      {kitLed(bundle.family.repairParadigm) ? (
+      {spoolLed(bundle.family.repairParadigm) ? null : kitLed(bundle.family.repairParadigm) ? (
         <>
           <SectionHeading>Order these kits</SectionHeading>
           <KitList kits={kits} undetermined={kitsUndetermined} lead />

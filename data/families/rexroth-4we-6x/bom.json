@@ -1,0 +1,1056 @@
+[
+  {
+    "itemNo": "10",
+    "partNo": "R901017010",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — Without circuitry, M16 x 1.5, 12 … 240 V, \"a\"",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "not": {
+            "attr": [
+              "symbol",
+              "energized",
+              "eq",
+              "b"
+            ]
+          }
+        },
+        {
+          "not": {
+            "in": [
+              "symbol",
+              [
+                "B",
+                "B73",
+                "Y",
+                "Y73"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "notes": "Short designation Z4; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z4 \"a\" (Without circuitry, M16 x 1.5, 12 … 240 V, \"a\"), column Material number; quantity not printed (one connector per solenoid \"a\"); solenoid \"a\" presence from p. 9 Symbols",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R901017011",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — Without circuitry, M16 x 1.5, 12 … 240 V, \"b\"",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "or": [
+            {
+              "attr": [
+                "symbol",
+                "solenoids",
+                "eq",
+                2
+              ]
+            },
+            {
+              "attr": [
+                "symbol",
+                "energized",
+                "eq",
+                "b"
+              ]
+            },
+            {
+              "in": [
+                "symbol",
+                [
+                  "B",
+                  "B73",
+                  "Y",
+                  "Y73"
+                ]
+              ]
+            },
+            {
+              "and": [
+                {
+                  "in": [
+                    "symbol",
+                    [
+                      "A",
+                      "A73",
+                      "C",
+                      "C46",
+                      "D",
+                      "D46",
+                      "D73"
+                    ]
+                  ]
+                },
+                {
+                  "in": [
+                    "spring",
+                    [
+                      "O",
+                      "OF"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation Z4; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z4 \"b\" (Without circuitry, M16 x 1.5, 12 … 240 V, \"b\"), column Material number; quantity not printed (one connector per solenoid \"b\"); solenoid \"b\" presence from p. 9 Symbols (…/O.. and …/OF.. drawings have two solenoids)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R900004823",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — Without circuitry, NPT 1/2\", 12 … 240 V, \"a\"",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "not": {
+            "attr": [
+              "symbol",
+              "energized",
+              "eq",
+              "b"
+            ]
+          }
+        },
+        {
+          "not": {
+            "in": [
+              "symbol",
+              [
+                "B",
+                "B73",
+                "Y",
+                "Y73"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "notes": "Short designation Z45; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z45 \"a\" (Without circuitry, NPT 1/2\", 12 … 240 V, \"a\"), column Material number; quantity not printed; solenoid \"a\" presence from p. 9 Symbols",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R900011039",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — Without circuitry, NPT 1/2\", 12 … 240 V, \"b\"",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "or": [
+            {
+              "attr": [
+                "symbol",
+                "solenoids",
+                "eq",
+                2
+              ]
+            },
+            {
+              "attr": [
+                "symbol",
+                "energized",
+                "eq",
+                "b"
+              ]
+            },
+            {
+              "in": [
+                "symbol",
+                [
+                  "B",
+                  "B73",
+                  "Y",
+                  "Y73"
+                ]
+              ]
+            },
+            {
+              "and": [
+                {
+                  "in": [
+                    "symbol",
+                    [
+                      "A",
+                      "A73",
+                      "C",
+                      "C46",
+                      "D",
+                      "D46",
+                      "D73"
+                    ]
+                  ]
+                },
+                {
+                  "in": [
+                    "spring",
+                    [
+                      "O",
+                      "OF"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation Z45; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z45 \"b\" (Without circuitry, NPT 1/2\", 12 … 240 V, \"b\"), column Material number; quantity not printed; solenoid \"b\" presence from p. 9 Symbols",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R901017022",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With indicator light, M16 x 1.5, 12 … 240 V",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "connection",
+        "K4"
+      ]
+    },
+    "notes": "Short designation Z5L; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z5L (With indicator light, M16 x 1.5, 12 … 240 V), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R900057453",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With indicator light, NPT 1/2\", 12 … 240 V",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "connection",
+        "K4"
+      ]
+    },
+    "notes": "Short designation Z55L; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z55L (With indicator light, NPT 1/2\", 12 … 240 V), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R901017025",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With rectifier, M16 x 1.5, 80 … 240 V",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "in": [
+            "voltage",
+            [
+              "G96",
+              "G110",
+              "G180",
+              "G205"
+            ]
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation RZ5; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ5 (With rectifier, M16 x 1.5, 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R900842566",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With rectifier, NPT 1/2\", 80 … 240 V",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "in": [
+            "voltage",
+            [
+              "G96",
+              "G110",
+              "G180",
+              "G205"
+            ]
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation RZ55; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ55 (With rectifier, NPT 1/2\", 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R901017026",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With indicator light and Z-diode-suppressor, M16 x 1.5, 24 V",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "eq": [
+            "voltage",
+            "G24"
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation Z5L1; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row Z5L1 (With indicator light and Z-diode-suppressor, M16 x 1.5, 24 V), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R901017029",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With indicator light and rectifier, M16 x 1.5, 80 … 240 V",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "in": [
+            "voltage",
+            [
+              "G96",
+              "G110",
+              "G180",
+              "G205"
+            ]
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation RZ5L; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ5L (With indicator light and rectifier, M16 x 1.5, 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "10",
+    "partNo": "R900057455",
+    "desc": "Mating connector; for valves with \"K4\" connector, 2-pole + PE, design A — With indicator light and rectifier, NPT 1/2\", 80 … 240 V",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        },
+        {
+          "in": [
+            "voltage",
+            [
+              "G96",
+              "G110",
+              "G180",
+              "G205"
+            ]
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation RZ55L; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 10, 14, row RZ55L (With indicator light and rectifier, NPT 1/2\", 80 … 240 V), column Material number; quantity not printed; rectifier applicability via grammar attr rectifier (p. 7 \"Rectifier required\"); applicability adjudicated to the voltages p. 7 marks \"Rectifier required\" with K4 (G96, G110, G180, G205)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "11",
+    "partNo": "R901022127",
+    "desc": "Mating connectors; for directional valves with \"C4\" connector (AMP Junior-Timer) — 10 … 32 V, 5 A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "C4"
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "gte",
+            10
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "lte",
+            32
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation 2P JUNIOR D2 2; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 11, row 2P JUNIOR D2 2 (10 … 32 V, 5 A), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "11",
+    "partNo": "R900313533",
+    "desc": "Mating connectors; for directional valves with \"C4\" connector (AMP Junior-Timer) — 10 … 32 V, 5 A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "C4"
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "gte",
+            10
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "lte",
+            32
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation 2P D1.2 JUNIOR; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 11, row 2P D1.2 JUNIOR (10 … 32 V, 5 A), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "R900733451",
+    "desc": "Mating connectors; for directional valves with \"K40\" connector (Deutsch plug) — 10 … 32 V, 5 A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K40"
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "gte",
+            10
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "lte",
+            32
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation 2P DT06 K40AWG14; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 12, row 2P DT06 K40AWG14 (10 … 32 V, 5 A), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "12",
+    "partNo": "R901017847",
+    "desc": "Mating connectors; for directional valves with \"K40\" connector (Deutsch plug) — 10 … 32 V, 5 A",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "eq": [
+            "connection",
+            "K40"
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "gte",
+            10
+          ]
+        },
+        {
+          "attr": [
+            "voltage",
+            "nominalV",
+            "lte",
+            32
+          ]
+        }
+      ]
+    },
+    "notes": "Short designation 2P DT06 K40AWG16; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 12, row 2P DT06 K40AWG16 (10 … 32 V, 5 A), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "13",
+    "partNo": "R900779509",
+    "desc": "Mating connectors; for sensors and valves with \"K24\", \"K35\" and \"K72\" connectors, 4-pole — M12 x 1, angled, PG 7",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "connection",
+        [
+          "K72L",
+          "DK24L",
+          "DK24L1",
+          "DK35L"
+        ]
+      ]
+    },
+    "notes": "Short designation 4PZ24; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 13, row 4PZ24 (M12 x 1, angled, PG 7, first row), column Material number; quantity not printed; the row's \"K24\", \"K35\", \"K72\" read as the M12 x 1 connectors DK24L/DK24L1, DK35L, K72L (pp. 5–6)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "13",
+    "partNo": "R900082899",
+    "desc": "Mating connectors; for sensors and valves with \"K24\", \"K35\" and \"K72\" connectors, 4-pole — M12 x 1, angled, PG 7",
+    "qty": 1,
+    "appliesWhen": {
+      "in": [
+        "connection",
+        [
+          "K72L",
+          "DK24L",
+          "DK24L1",
+          "DK35L"
+        ]
+      ]
+    },
+    "notes": "Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 13, second row (M12 x 1, angled, PG 7, no short designation printed), column Material number; quantity not printed; the row's \"K24\", \"K35\", \"K72\" read as the M12 x 1 connectors DK24L/DK24L1, DK35L, K72L (pp. 5–6)",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "17",
+    "partNo": "R900002803",
+    "desc": "Mating connectors; for valves with central connection with \"DK6L\" connector — 250 V, 10 A, PG 11",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "connection",
+        "DK6L"
+      ]
+    },
+    "notes": "Short designation 7PZ6; Data sheet 08006",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Mating connectors and cable sets, item 17, row 7PZ6 (250 V, 10 A, PG 11), column Material number; quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "pwm",
+    "partNo": "R901265633",
+    "desc": "Cartridge with PWM connector according to data sheet 30362 — Type VT-SSBA1-PWM-1X/V001/5 as fast switching amplifier (switching time reduction by approx. 50%), a/b, black",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "symbol",
+            [
+              "C",
+              "C46",
+              "D",
+              "D46",
+              "D73",
+              "E",
+              "E73",
+              "E1-",
+              "EA",
+              "EB",
+              "E73A",
+              "E73B",
+              "J",
+              "J73",
+              "JA",
+              "JB",
+              "J73A",
+              "J73B",
+              "G",
+              "G73",
+              "GA",
+              "GB",
+              "G73A",
+              "G73B",
+              "L",
+              "LA",
+              "LB",
+              "M",
+              "MA",
+              "MB"
+            ]
+          ]
+        },
+        {
+          "eq": [
+            "voltage",
+            "G12"
+          ]
+        },
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        }
+      ]
+    },
+    "notes": "Solenoid side a/b, colour black; Only with symbols C, D, E, J, G, L and M; Only for version \"G12\" and \"K4\"; Details see data sheet 30362; Depending on the control spool, increasing the performance limit is possible.",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Energy savings and fast switching, row a/b black, column Material number / Type VT-SSBA1-PWM-1X/V001/5 (footnotes 1, 2); quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "pwm",
+    "partNo": "R901290194",
+    "desc": "Cartridge with PWM connector according to data sheet 30362 — Type VT-SSBA1-PWM-1X/V002/5 for energy reduction (energy savings of approx. 40%), a/b, black",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "in": [
+            "symbol",
+            [
+              "C",
+              "C46",
+              "D",
+              "D46",
+              "D73",
+              "E",
+              "E73",
+              "E1-",
+              "EA",
+              "EB",
+              "E73A",
+              "E73B",
+              "J",
+              "J73",
+              "JA",
+              "JB",
+              "J73A",
+              "J73B",
+              "G",
+              "G73",
+              "GA",
+              "GB",
+              "G73A",
+              "G73B",
+              "L",
+              "LA",
+              "LB",
+              "M",
+              "MA",
+              "MB"
+            ]
+          ]
+        },
+        {
+          "eq": [
+            "voltage",
+            "G24"
+          ]
+        },
+        {
+          "eq": [
+            "connection",
+            "K4"
+          ]
+        }
+      ]
+    },
+    "notes": "Solenoid side a/b, colour black; Only with symbols C, D, E, J, G, L and M; Only for version \"G24\" and \"K4\"; Details see data sheet 30362; With version \"G24\" (energy saving), the coil temperature is reduced by ≥ 30 °C for 100% duty cycle.",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order), Energy savings and fast switching, row a/b black, column Material number / Type VT-SSBA1-PWM-1X/V002/5 (footnotes 1, 3); quantity not printed",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "screws",
+    "partNo": "R913043758",
+    "desc": "Valve mounting screws (separate order), clamping length 42 mm [1.65 inch]: hexagon socket head cap screws ISO 4762 - M5 x 50 - 10.9-flZn-240h-L",
+    "qty": 4,
+    "appliesWhen": {
+      "eq": [
+        "clamping",
+        ""
+      ]
+    },
+    "notes": "Friction coefficient µtotal = 0.09 … 0.14; tightening torque MA = 7 Nm [5.2 ft-lbs] ±10 %",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Valve mounting screws (separate order), clamping length 42 mm, row ISO 4762 - M5 x 50 - 10.9-flZn-240h-L, columns Quantity and Material number",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "screws",
+    "partNo": "R978800693",
+    "desc": "Valve mounting screws (separate order), clamping length 42 mm [1.65 inch]: hexagon socket head cap screws UNC 10-24 UNC x 2\" ASTM-A574",
+    "qty": 4,
+    "appliesWhen": {
+      "eq": [
+        "clamping",
+        ""
+      ]
+    },
+    "notes": "Friction coefficient µtotal = 0.19 … 0.24; tightening torque MA = 11 Nm [8.2 ft-lbs] ±15 %; Friction coefficient µtotal = 0.12 … 0.17; tightening torque MA = 8 Nm [5.9 ft-lbs] ±10 %",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Valve mounting screws (separate order), clamping length 42 mm, row UNC 10-24 UNC x 2\" ASTM-A574 (alternative \"or\" row), columns Quantity and Material number",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "screws",
+    "partNo": "R913048086",
+    "desc": "Valve mounting screws (separate order), clamping length 22 mm [0.87 inch]: hexagon socket head cap screws ISO 4762 - M5 x 30 - 10.9-flZn-240h-L",
+    "qty": 4,
+    "appliesWhen": {
+      "eq": [
+        "clamping",
+        "Z"
+      ]
+    },
+    "notes": "Friction coefficient µtotal = 0.09 … 0.14; tightening torque MA = 7 Nm [5.2 ft-lbs] ±10 %",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Valve mounting screws (separate order), clamping length 22 mm, row ISO 4762 - M5 x 30 - 10.9-flZn-240h-L, columns Quantity and Material number",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "screws",
+    "partNo": "R978802879",
+    "desc": "Valve mounting screws (separate order), clamping length 22 mm [0.87 inch]: hexagon socket head cap screws UNC 10-24 UNC x 1 1/4\"",
+    "qty": 4,
+    "appliesWhen": {
+      "eq": [
+        "clamping",
+        "Z"
+      ]
+    },
+    "notes": "Friction coefficient µtotal = 0.19 … 0.24; tightening torque MA = 11 Nm [8.2 ft-lbs] ±15 %; Friction coefficient µtotal = 0.12 … 0.17; tightening torque MA = 8 Nm [5.9 ft-lbs] ±10 %",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Valve mounting screws (separate order), clamping length 22 mm, row UNC 10-24 UNC x 1 1/4\" (alternative \"or\" row), columns Quantity and Material number",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "25",
+    "partNo": "R900005694",
+    "desc": "Locking pin ISO 8752-3x8-St for the locating hole (porting pattern according to ISO 4401-03-02-0-05 with locating hole and NFPA T3.5.1 R2-2002 D03), separate order",
+    "qty": 1,
+    "appliesWhen": {
+      "eq": [
+        "locating",
+        "62"
+      ]
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Dimensions legend, item 25 (Porting pattern … with locating hole for locking pin ISO 8752-3x8-St, material no. R900005694, separate order); quantity not printed, one locating hole → qty 1",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "tool",
+    "partNo": "R900024943",
+    "desc": "Special tool for the operation of the manual override (separate order)",
+    "qty": 1,
+    "appliesWhen": {
+      "not": {
+        "eq": [
+          "override",
+          ""
+        ]
+      }
+    },
+    "notes": "Operation of the manual override only possible up to 50 bar [725 psi] tank pressure. Avoid damage to the bore of the manual override. (Special tool for the operation, separate order, material no. R900024943). If the manual override is blocked, operation of the opposite solenoid is to be excluded. The manual override cannot be allocated a safety function.",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 2, Ordering code, box 09 Manual override, footnote 1 (material no. R900024943); quantity not printed → qty 1",
+      "extractedBy": "model",
+      "status": "draft"
+    }
+  },
+  {
+    "itemNo": "1",
+    "partNo": "gated — boschrexroth.com/spc",
+    "desc": "Solenoid \"a\" — high-power wet-pin solenoid with detachable coil (ordering code box 07 \"E\"); coil voltage per ordering-code position \"voltage\" (box 08 Electrical voltages, e.g. G24)",
+    "qty": 1,
+    "appliesWhen": {
+      "and": [
+        {
+          "not": {
+            "attr": [
+              "symbol",
+              "energized",
+              "eq",
+              "b"
+            ]
+          }
+        },
+        {
+          "not": {
+            "in": [
+              "symbol",
+              [
+                "B",
+                "B73",
+                "Y",
+                "Y73"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "notes": "Spare-part number not printed in the data sheet; p. 28: Information on available spare parts — www.boschrexroth.com/spc",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Dimensions legend, item 1 (Solenoid \"a\") and item 23 (Space required to remove the coil); p. 2, Ordering code, box 07 (High-power wet-pin solenoid with detachable coil, E); p. 28, Further information, row \"Information on available spare parts\" → www.boschrexroth.com/spc (part number gated); solenoid \"a\" presence from p. 9 Symbols",
+      "extractedBy": "model",
+      "status": "placeholder"
+    }
+  },
+  {
+    "itemNo": "2",
+    "partNo": "gated — boschrexroth.com/spc",
+    "desc": "Solenoid \"b\" — high-power wet-pin solenoid with detachable coil (ordering code box 07 \"E\"); coil voltage per ordering-code position \"voltage\" (box 08 Electrical voltages, e.g. G24)",
+    "qty": 1,
+    "appliesWhen": {
+      "or": [
+        {
+          "attr": [
+            "symbol",
+            "solenoids",
+            "eq",
+            2
+          ]
+        },
+        {
+          "attr": [
+            "symbol",
+            "energized",
+            "eq",
+            "b"
+          ]
+        },
+        {
+          "in": [
+            "symbol",
+            [
+              "B",
+              "B73",
+              "Y",
+              "Y73"
+            ]
+          ]
+        },
+        {
+          "and": [
+            {
+              "in": [
+                "symbol",
+                [
+                  "A",
+                  "A73",
+                  "C",
+                  "C46",
+                  "D",
+                  "D46",
+                  "D73"
+                ]
+              ]
+            },
+            {
+              "in": [
+                "spring",
+                [
+                  "O",
+                  "OF"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "notes": "Spare-part number not printed in the data sheet; p. 28: Information on available spare parts — www.boschrexroth.com/spc",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Dimensions legend, item 2 (Solenoid \"b\") and item 23 (Space required to remove the coil); p. 2, Ordering code, box 07 (High-power wet-pin solenoid with detachable coil, E); p. 28, Further information, row \"Information on available spare parts\" → www.boschrexroth.com/spc (part number gated); solenoid \"b\" presence from p. 9 Symbols (…/O.. and …/OF.. drawings have two solenoids) and p. 10 Function",
+      "extractedBy": "model",
+      "status": "placeholder"
+    }
+  },
+  {
+    "itemNo": "19",
+    "partNo": "gated — boschrexroth.com/spc",
+    "desc": "Identical seal rings for ports A, B, P, T (seal material follows ordering-code position \"seals\": NBR no code, FKM \"V\", HFC \"MH\", low-temperature \"MT\")",
+    "qty": 4,
+    "appliesWhen": {
+      "always": true
+    },
+    "notes": "Notice: The ports are clearly determined according to their tasks and must not be arbitrarily interchanged or closed. Spare-part number not printed in the data sheet; p. 28: Information on available spare parts — www.boschrexroth.com/spc",
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Dimensions legend, item 19 (Identical seal rings for ports A, B, P, T); p. 28, Further information, row \"Information on available spare parts\" → www.boschrexroth.com/spc (part number gated); qty 4 = one ring per port A, B, P, T",
+      "extractedBy": "model",
+      "status": "placeholder"
+    }
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "familyId": "rexroth-4we-6x",
+  "axis": "x",
+  "stamp": "WE",
+  "provenance": {
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 10, Function, section (1 housing, 2 solenoids, 3 control spool, 4 return springs, 5 manual override); pp. 18–23, Dimensions and legend (items 1, 2, 10, 18, 19, 25)",
+    "extractedBy": "human",
+    "status": "draft"
+  },
+  "parts": [
+    {
+      "id": "override-a",
+      "label": "Manual override, solenoid a",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.05,
+        "len": 0.14
+      },
+      "x": -1.42,
+      "ex": -2.12,
+      "anchor": "override",
+      "attachedTo": "solenoid-a",
+      "offset": [
+        -0.42,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "solenoid-a",
+      "label": "Solenoid \"a\" (1)",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.27,
+        "len": 0.7
+      },
+      "x": -1.0,
+      "ex": -1.7,
+      "anchor": "solenoid-a"
+    },
+    {
+      "id": "coil-a",
+      "itemNo": "1",
+      "label": "Coil, solenoid a",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.3,
+        "tube": 0.09
+      },
+      "x": -0.95,
+      "ex": -1.25,
+      "anchor": "coil",
+      "callout": {
+        "dx": -0.2,
+        "dy": -0.75
+      }
+    },
+    {
+      "id": "connector",
+      "itemNo": "10",
+      "label": "Mating connector (10)",
+      "primitive": {
+        "shape": "box",
+        "w": 0.26,
+        "h": 0.3,
+        "d": 0.26
+      },
+      "x": -1.0,
+      "ex": -1.7,
+      "anchor": "connector",
+      "attachedTo": "solenoid-a",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "callout": {
+        "dx": -0.1,
+        "dy": -0.55
+      }
+    },
+    {
+      "id": "spring-a",
+      "label": "Return spring a (4)",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.12,
+        "tube": 0.035
+      },
+      "x": -0.62,
+      "ex": -0.92,
+      "anchor": "spring"
+    },
+    {
+      "id": "housing",
+      "label": "Housing (1)",
+      "primitive": {
+        "shape": "box",
+        "w": 1.0,
+        "h": 0.52,
+        "d": 0.5
+      },
+      "x": 0,
+      "ex": -0.25,
+      "anchor": "nameplate"
+    },
+    {
+      "id": "nameplate",
+      "label": "Name plate (18)",
+      "primitive": {
+        "shape": "box",
+        "w": 0.34,
+        "h": 0.02,
+        "d": 0.16
+      },
+      "x": 0,
+      "ex": -0.25,
+      "attachedTo": "housing",
+      "offset": [
+        0,
+        0.28,
+        0
+      ]
+    },
+    {
+      "id": "seals",
+      "itemNo": "19",
+      "label": "Seal rings, ports A B P T (19)",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.09,
+        "tube": 0.02
+      },
+      "x": 0,
+      "ex": -0.25,
+      "anchor": "seals",
+      "attachedTo": "housing",
+      "offset": [
+        0,
+        -0.34,
+        0
+      ],
+      "callout": {
+        "dx": 0.15,
+        "dy": 0.7
+      }
+    },
+    {
+      "id": "locking-pin",
+      "itemNo": "25",
+      "label": "Locking pin ISO 8752-3x8 (25)",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.02,
+        "len": 0.1
+      },
+      "x": 0,
+      "ex": -0.25,
+      "attachedTo": "housing",
+      "offset": [
+        -0.38,
+        -0.34,
+        0.1
+      ],
+      "callout": {
+        "dx": -0.3,
+        "dy": 0.6
+      }
+    },
+    {
+      "id": "screws",
+      "itemNo": "screws",
+      "label": "Mounting screws, 4x",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.03,
+        "len": 0.5
+      },
+      "x": 0,
+      "ex": -0.25,
+      "attachedTo": "housing",
+      "offset": [
+        0.38,
+        -0.5,
+        -0.18
+      ],
+      "callout": {
+        "dx": 0.35,
+        "dy": 0.6
+      }
+    },
+    {
+      "id": "spool",
+      "label": "Control spool (3)",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.09,
+        "len": 1.3
+      },
+      "x": 0,
+      "ex": 0.45,
+      "anchor": "spool",
+      "safety": true,
+      "callout": {
+        "dx": 0.1,
+        "dy": -0.6
+      }
+    },
+    {
+      "id": "spring-b",
+      "label": "Return spring b (4)",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.12,
+        "tube": 0.035
+      },
+      "x": 0.62,
+      "ex": 1.05
+    },
+    {
+      "id": "coil-b",
+      "itemNo": "2",
+      "label": "Coil, solenoid b",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.3,
+        "tube": 0.09
+      },
+      "x": 0.95,
+      "ex": 1.4,
+      "callout": {
+        "dx": 0.2,
+        "dy": -0.75
+      }
+    },
+    {
+      "id": "solenoid-b",
+      "label": "Solenoid \"b\" (2)",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.27,
+        "len": 0.7
+      },
+      "x": 1.0,
+      "ex": 1.85,
+      "anchor": "solenoid-b"
+    },
+    {
+      "id": "override-b",
+      "label": "Manual override, solenoid b",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.05,
+        "len": 0.14
+      },
+      "x": 1.42,
+      "ex": 2.27,
+      "attachedTo": "solenoid-b",
+      "offset": [
+        0.42,
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -290,6 +290,30 @@ describe("absent-as-value optional positions", () => {
     expect(candidateCount(ast)).toBe(1);
     expect(resolve({ ...fx, family: { ...fx.family, familyId: "fixture-absent" }, grammar: absentGrammar, bom: [], kits: [], procedures: [], discriminators: [] }, [codeEvidence("e1", "FX 10/R")]).candidateCount).toBe(1);
   });
+  it("a separator before a run of no-code boxes is printed once, before the first box that prints", () => {
+    // The Rexroth WE shape: "/" before the spring-return box that usually has no code, and one "/"
+    // before the optional tail; a tail token with its own separator ("/62", " SO407") replaces it.
+    const group: Grammar = GrammarSchema.parse({
+      familyId: "fixture-group", version: "1", provenance: prov,
+      positions: [
+        { id: "unit", label: "Unit", tokens: [tok("WE", "Directional valve")] },
+        { id: "spring", label: "Spring return", separatorBefore: "/", optional: true, tokens: [tok("", "With spring return (no code)"), tok("OF", "Detent")] },
+        { id: "sol", label: "Solenoid", tokens: [tok("E", "Wet-pin solenoid")] },
+        { id: "seals", label: "Seals", separatorBefore: "/", optional: true, tokens: [tok("", "NBR (no code)"), tok("V", "FKM")] },
+        { id: "locating", label: "Locating hole", separatorBefore: "/", optional: true, tokens: [tok("", "Without (no code)"), tok("62", "With locating hole")] },
+        { id: "special", label: "Special version", separatorBefore: " ", optional: true, tokens: [tok("", "Standard (no code)"), tok("SO407", "Reduced power")] },
+      ],
+      examples: [],
+    });
+    for (const code of ["WE/E", "WE/OFE", "WE/E/V", "WE/E/62", "WE/E/V/62", "WE/OFE/V/62 SO407", "WE/E SO407"]) {
+      const r = parse(group, code);
+      expect(r.diagnostics, code).toEqual([]);
+      expect(print(group, r.ast), code).toEqual({ code });
+    }
+    // Spaces and a doubled separator on a nameplate transcription still parse to the same code.
+    expect(print(group, parse(group, "WE / E / V").ast)).toEqual({ code: "WE/E/V" });
+    expect(print(group, parse(group, "WE/E//62").ast)).toEqual({ code: "WE/E/62" });
+  });
   it("typographic dashes normalize to the nameplate's hyphen-minus", () => {
     const r = parse(fx.grammar, "FX 10 A/10R\u2013N");
     expect(r.diagnostics).toEqual([]);

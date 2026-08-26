@@ -1,0 +1,171 @@
+[
+  {
+    "id": "function",
+    "title": "Function and section — housing, solenoids, control spool, return springs, manual override; versions O, OF and .73…A12",
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 10, Function, section",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 10, Function, section",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "technical-data",
+    "title": "Technical data — pressures, flow, hydraulic fluids, seal compatibility, electrical data, switching times",
+    "sourceId": "RE23178-2019-01",
+    "locator": "pp. 11–13, Technical data",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "pp. 11–13, Technical data",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "performance-limits",
+    "title": "Performance limits by symbol and voltage — when a throttle insert is required",
+    "sourceId": "RE23178-2019-01",
+    "locator": "pp. 15–17, Performance limits (DC and AC voltage); p. 10, Throttle insert",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "pp. 15–17, Performance limits; p. 10, Throttle insert",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "electrical-assignment-individual",
+    "title": "Electrical connection assignment — individual connection (pin assignment per connector)",
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 24, Electrical connections, assignment – individual connection",
+    "appliesWhen": {
+      "in": [
+        "connection",
+        [
+          "K4",
+          "K4K",
+          "K40",
+          "K72L",
+          "K73L",
+          "C4"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 24, Electrical connections, assignment – individual connection",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "electrical-assignment-central",
+    "title": "Electrical connection assignment — central connection (terminal and plug assignment)",
+    "sourceId": "RE23178-2019-01",
+    "locator": "pp. 25–26, Electrical connections, assignment – central connection",
+    "appliesWhen": {
+      "in": [
+        "connection",
+        [
+          "DL",
+          "DL1",
+          "DJL",
+          "DAL",
+          "DAL1",
+          "DK6L",
+          "DK6L1",
+          "DK23L",
+          "DK25L",
+          "DK24L",
+          "DK24L1",
+          "DK35L"
+        ]
+      ]
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "pp. 25–26, Electrical connections, assignment – central connection",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "manual-override-operation",
+    "title": "Manual override — operate only up to 50 bar tank pressure; special tool R900024943; lockable versions do not hold above 50 bar tank pressure",
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 2, Manual override, footnotes 1 and 2; p. 20, Dimensions: manual overrides",
+    "appliesWhen": {
+      "not": {
+        "eq": [
+          "override",
+          ""
+        ]
+      }
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 2, Manual override, footnotes 1 and 2",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "mounting",
+    "title": "Mounting — porting pattern ISO 4401-03-02-0-05 / NFPA T3.5.1 R2-2002 D03, valve mounting screws and tightening torques, cover must be fitted",
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 23, Dimensions legend items 24–27 and Valve mounting screws table",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 23, Dimensions legend and Valve mounting screws",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "low-temperature",
+    "title": "Project planning — temperature range and maximum operating pressure at low temperatures (low-temperature version)",
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 28, Project planning information",
+    "appliesWhen": {
+      "eq": [
+        "seals",
+        "MT"
+      ]
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 28, Project planning information; p. 11, Technical data footnote 1",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "accessories",
+    "title": "Accessories (separate order) — mating connectors and cable sets, PWM connector amplifiers",
+    "sourceId": "RE23178-2019-01",
+    "locator": "p. 27, Accessories",
+    "appliesWhen": {
+      "always": true
+    },
+    "provenance": {
+      "sourceId": "RE23178-2019-01",
+      "locator": "p. 27, Accessories (separate order)",
+      "extractedBy": "human",
+      "status": "draft"
+    }
+  }
+]

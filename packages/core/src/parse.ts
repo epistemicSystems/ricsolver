@@ -92,11 +92,20 @@ export function print(grammar: Grammar, ast: Ast): { code: string } | { error: "
   const missing = grammar.positions.filter((p) => !p.optional && !isDetermined(ast[p.id])).map((p) => p.id);
   if (missing.length) return { error: "holes", holes: missing };
   let out = "";
+  // A separator printed before a run of optional boxes belongs to the first one that prints
+  // (Rexroth WE: "…6X/EG24…" when spring return has no code, "…K4/V", "…K4/62"). An absent
+  // token prints nothing, but its separator carries forward to the next printed token that
+  // has no separator of its own; a token with its own separator, or the end, drops it.
+  let pending = "";
   for (const p of grammar.positions) {
     const s = ast[p.id];
     if (!isDetermined(s)) continue;
-    if (s.token.value === "") continue; // absent: nothing is printed, not even the separator
-    out += p.separatorBefore + s.token.value;
+    if (s.token.value === "") {
+      pending = pending || p.separatorBefore;
+      continue;
+    }
+    out += (p.separatorBefore || pending) + s.token.value;
+    pending = "";
   }
   return { code: out };
 }

@@ -18,7 +18,7 @@ pnpm typecheck                     # root tsc + packages/ui + apps/web
 pnpm build                         # packages/ui/dist then apps/web/dist
 pnpm decode <familyId> "<code>"    # bench CLI: decode strip, diagnostics, candidate count
 pnpm pipeline:charlynn-2000        # regenerate data/families/danfoss-charlynn-2000-* (keeps validated provenance on unchanged rows)
-pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages][|role] …   # model draft → drafts/grammar.draft.json; --transport api (SDK, needs key) | cli (claude -p)
+pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages][|role] …   # model draft → drafts/grammar.draft.json; --transport api (SDK, needs key) | cli (claude -p); --allow-no-examples when the sheet prints no full code
 pnpm pipeline:extract-bom <familyId> --doc …    # parts tables → drafts/bom.draft.json + kits.draft.json, predicates over the committed grammar
 pnpm pipeline:diff <familyId>      # acceptance: drafts vs committed — blocking (values/attrs/qty/exprs) fails, prose (wording) reports
 pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev

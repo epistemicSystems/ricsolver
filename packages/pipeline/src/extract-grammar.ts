@@ -3,7 +3,10 @@
  *
  *   pnpm pipeline:extract-grammar <familyId> \
  *     --doc <sourceId>=<path>[#pages][|role] [--doc …] \
- *     [--hints <file>] [--transport api|cli] [--model <id>] [--max-attempts N]
+ *     [--hints <file>] [--transport api|cli] [--model <id>] [--max-attempts N] [--allow-no-examples]
+ *
+ * --allow-no-examples is for a data sheet that prints no complete code (Rexroth RE 23178):
+ * the cross-check otherwise rejects an empty examples[] as a skipped transcription.
  *
  * The draft is schema-validated on return (invalid output retried with the errors
  * appended), cross-checked by parsing its own examples, and logged to
@@ -29,7 +32,7 @@ export async function extractGrammar(argv: string[]): Promise<void> {
   const crossCheck = (g: Grammar): string[] => {
     const errors: string[] = [];
     if (g.familyId !== args.familyId) errors.push(`familyId must be "${args.familyId}", got "${g.familyId}"`);
-    if (g.examples.length === 0) errors.push("examples[] is empty — include the codes the documents attest");
+    if (g.examples.length === 0 && !args.allowNoExamples) errors.push("examples[] is empty — include the codes the documents attest");
     for (const e of g.examples) {
       const r = parse(g, e.code);
       for (const d of r.diagnostics) errors.push(`example "${e.code}" does not parse against the drafted grammar: ${d.message}`);

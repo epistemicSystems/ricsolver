@@ -46,4 +46,7 @@ conventions (position ids, attr spellings) — never values.
 - Position ids (`size`, `control`, `rot`, `seals`…) are the namespace every predicate references; renaming one is a migration.
 - Mark `safetyCritical` positions (rotation, spool symbol): the resolver refuses a packet while they are holes.
 - A type-code row printed "(without code)" is a token with `value: ""` on an `optional: true` position: absence is a determined value with its own meaning and provenance, never a hole. A position that is merely sometimes unprinted, meaning unknown, stays `optional` without an empty token.
+- `separatorBefore` is the literal the header row prints before a box. A separator before a run of no-code boxes (Rexroth WE: `/` before spring return, `/` before the optional tail) is printed once, before the first box of the run that prints; `print` carries an absent token's separator forward. A code printed with its own glyph (`/62`, `= UR`) is that glyph as the separator plus the value.
+- A data sheet that prints no complete code gets `examples: []` (`pipeline:extract-grammar … --allow-no-examples`) — never a code composed from the tables; the first golden is a bench unit's nameplate, recorded in `sources/README.md`.
+- `sources/extraction-hints.md` may also say how to read the document's *notation* (a `.A`/`.B` suffix rule, which symbol variants a footnote covers) — that is structure, not data, and the review adjudicates what it produced.
 - Token `attrs` hold physical values (`displacementCc: 71`) so `attr` predicates and the v2 transpile can read them.

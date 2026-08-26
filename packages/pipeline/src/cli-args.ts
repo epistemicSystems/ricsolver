@@ -15,6 +15,8 @@ export interface CommonArgs {
   transport: "api" | "cli";
   model?: string;
   maxAttempts: number;
+  /** The documents print no complete code: an empty examples[] is not a cross-check failure. */
+  allowNoExamples: boolean;
 }
 
 export function parseCommonArgs(argv: string[], usage: string): CommonArgs {
@@ -28,6 +30,7 @@ export function parseCommonArgs(argv: string[], usage: string): CommonArgs {
   let transport: "api" | "cli" = "api";
   let model: string | undefined;
   let maxAttempts = 3;
+  let allowNoExamples = false;
   for (let i = 1; i < argv.length; i++) {
     const arg = argv[i]!;
     const next = (): string => argv[++i] ?? fail(`${arg} needs a value`);
@@ -59,6 +62,8 @@ export function parseCommonArgs(argv: string[], usage: string): CommonArgs {
       transport = t;
     } else if (arg === "--model") {
       model = next();
+    } else if (arg === "--allow-no-examples") {
+      allowNoExamples = true;
     } else if (arg === "--max-attempts") {
       maxAttempts = Number(next());
       if (!Number.isInteger(maxAttempts) || maxAttempts < 1) return fail("--max-attempts must be a positive integer");
@@ -67,7 +72,7 @@ export function parseCommonArgs(argv: string[], usage: string): CommonArgs {
     }
   }
   if (documents.length === 0) return fail("at least one --doc is required");
-  return { familyId, documents, transport, maxAttempts, ...(hints !== undefined ? { hints } : {}), ...(model !== undefined ? { model } : {}) };
+  return { familyId, documents, transport, maxAttempts, allowNoExamples, ...(hints !== undefined ? { hints } : {}), ...(model !== undefined ? { model } : {}) };
 }
 
 /**

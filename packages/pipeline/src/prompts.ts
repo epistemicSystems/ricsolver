@@ -130,6 +130,7 @@ ${PROVENANCE_CONTRACT(sourceIds)}
 
 BOM-specific rules:
 - One BOM line per (item, applicable variant): when a table row lists different part numbers by variant or displacement column, emit one line per part number, each with the predicate that selects it. A line that applies to every unit gets {"always": true}.
+- Per-variant quantity columns: when the table gives one quantity column per variant (per mounting type, per configuration, …), an EMPTY cell means the item does not apply to that variant. The predicate must select exactly the variants whose cells are filled — check every row's empty cells before writing {"always": true} — and when variants print different quantities, emit one line per quantity with its variant predicate.
 - Transcribe only the column(s) that belong to this family's revision. A "-" or DNA cell means that item does not exist for this revision — omit it entirely.
 - Quantities exactly as printed for this revision's column.
 - kits[].includes lists item numbers only when the document enumerates the kit's contents; otherwise use [].

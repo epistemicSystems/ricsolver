@@ -17,7 +17,7 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 | danfoss-charlynn-4000 | Char-Lynn 4000 series | same guide | public | public | **public** AX439462038017en-000101 | — | piecePart | |
 | danfoss-series-90 | Danfoss Series 90 pumps | BC152886483413en-000912 (Jan 2026) | **public** | public | public (parts/service on assets.danfoss.com) | — | piecePart | |
 | vickers-v10-v20 | Vickers V10/V20 (Danfoss-hosted) | BC443078226453en-000101 (legacy Doc 698) | **public** | id-only (M-2005-S, M-2004-S) | id-only (in service data; PDFs off-domain) | — | cartridgeKit | |
-| vickers-vq | Vickers VQ vane pumps | BC440576379238en-000102 | **public** | **public** AX438768117869en-000101 (I-3165-S) | public (same doc) | — | cartridgeKit | |
+| vickers-vq-20 | Vickers VQ vane pumps, 25/26/30/31 series, design 20 | **AX438768117869en-000101 (I-3165-S, rev 07-01-97)** — the parts manual carries its own model code (p. 4); BC440576379238en-000102 (design guide) covers the *current* 25/26/35/36/45VQ range and is **not** a source for this family | **public** | **public** (same doc) | **public** (same doc) | — | cartridgeKit | **validated 2026-08-26** — curated through `pipeline:extract-grammar` + `pipeline:extract-bom` (three concurrent runs each); all 136 rows accepted through the review flow; **zero placeholders** — the first family that can issue a fully-validated packet with nothing gated |
 | vickers-v-series | Vickers 20V–45V | BC443076030451en-000101 (legacy #560) | **public** | id-only (I-3157-S, I-3195…3199-S) | id-only | — | cartridgeKit | |
 | vickers-pvb | Vickers PVB/PFB | BC448665407170en-000101 | **public** | id-only | public (catalog) | — | piecePart | |
 | vickers-pvq | Vickers PVQ | GB-C-2132 (legacy) | id-only | id-only (I-3230/3233/3234-S) | **public** AX444071091971en-000101 (PVQ40/45) | — | piecePart | |
@@ -33,7 +33,7 @@ Values: `public` (on manufacturer domain) · `id-only` (ID confirmed, on-domain 
 ## What the audit settles
 
 - **Rexroth gates parts.** Every Rexroth family: grammar ID confirmed, parts behind spc/distributor. A10VSO stays family one, but its BOM will be `placeholder` until curated from a catalog on the bench (`self`, validated by a human with a catalog locator). Datasheet "Replaces:" lines are the only public change record → store them as facts.
-- **Danfoss publishes.** Series 90, Char-Lynn 2000/4000, VQ, PVQ40/45: grammar *and* parts on assets.danfoss.com. These are the families that can produce fully-`validated` packets with no placeholders.
+- **Danfoss publishes.** Series 90, Char-Lynn 2000/4000, VQ, PVQ40/45: grammar *and* parts on assets.danfoss.com. These are the families that can produce fully-`validated` packets with no placeholders. **Confirmed on VQ 2026-08-26:** 136 rows, 51 BOM lines, 33 kits, no placeholder.
 - **Parker D3W** is the cleanest valve family end to end (parts data in on-domain bulletins).
 - **No standalone interchange bulletins exist** for any family; revision history lives in design codes, "Replaces" lines, and TI revision tables. `supersedes` + revision facts is the right model.
 - **Regional datasheet variants** (RE / RE-A / RE-E / RE-P) may differ (ports, units). Grammar provenance must record which one; the A10VSO prototype was built from RE-A.

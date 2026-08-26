@@ -6,9 +6,7 @@
     "sourceId": "RE23178-2019-01",
     "locator": "p. 10, Function, section (1 housing, 2 solenoids, 3 control spool, 4 return springs, 5 manual override); pp. 18–23, Dimensions and legend (items 1, 2, 10, 18, 19, 25)",
     "extractedBy": "human",
-    "status": "validated",
-    "validatedBy": "tlva.minato@gmail.com",
-    "validatedAt": "2026-08-26T09:42:22.303Z"
+    "status": "draft"
   },
   "parts": [
     {
@@ -55,7 +53,7 @@
       "anchor": "coil",
       "callout": {
         "dx": -0.2,
-        "dy": -0.75
+        "dy": -1.1
       }
     },
     {
@@ -79,7 +77,7 @@
       ],
       "callout": {
         "dx": -0.1,
-        "dy": -0.55
+        "dy": -0.2
       }
     },
     {

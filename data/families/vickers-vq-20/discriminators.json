@@ -6,6 +6,7 @@
     ],
     "question": "Which way does the shaft turn, viewed from the shaft end?",
     "howTo": "Read the rotation arrow on the name plate or body. If the pump is already open, the vanes settle it: the sharp edge of each vane must lead the direction of rotation. Get this wrong and the cartridge destroys itself on start-up, so never infer it from anything else.",
+    "diagramAnchor": "anchor-shaft",
     "answers": [
       {
         "label": "Left hand (counter-clockwise)",
@@ -30,7 +31,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, vane orientation note: “SHARP EDGE OF VANE MUST LEAD DIRECTION OF ROTATION”, with the COVER END L.H./R.H. ROTATION drawings; p. 4, model code, box 10 Rotation",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -40,6 +43,7 @@
     ],
     "question": "What SAE rated capacity does the pump carry?",
     "howTo": "The two digits after VQ in the model code. With the pump open, the cam ring carries a part number of its own that is unique to the capacity (p. 2, RING column).",
+    "diagramAnchor": "anchor-cartridge",
     "answers": [
       {
         "label": "12 USgpm",
@@ -109,7 +113,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 4, model code, box 4 SAE Rated Capacity; p. 2, capacity table, RING column",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -119,6 +125,7 @@
     ],
     "question": "Which series is it — frame size and bearing duty?",
     "howTo": "The two digits before VQ. If the plate is unreadable, 25/26 is the smaller frame and 30/31 the larger; within a frame the heavy-duty series carries bearing 232750 where the standard carries 1705.",
+    "diagramAnchor": "anchor-bearing",
     "answers": [
       {
         "label": "25VQ — standard duty",
@@ -161,7 +168,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, MODEL / TYPE DUTY / BEARING / BODY S/A table; p. 4, model code, box 2 Series",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -171,6 +180,7 @@
     ],
     "question": "How are the inlet and the outlet connected?",
     "howTo": "Look at the two ports. A 4-bolt flange has a machined face with four tapped holes; an SAE straight-thread boss is a threaded port with an O-ring seat. Read the inlet first, then the outlet.",
+    "diagramAnchor": "anchor-ports",
     "answers": [
       {
         "label": "Both SAE 4-bolt flange",
@@ -213,7 +223,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 4, model code, box 5 Port Connections",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -223,6 +235,7 @@
     ],
     "question": "How is the pump mounted, and how many shaft seals does it have?",
     "howTo": "A bracket bolted under the body is the foot mount. Otherwise it pilots on a flange; the double-seal build carries a second seal behind the first with a drain between them.",
+    "diagramAnchor": "anchor-mounting",
     "answers": [
       {
         "label": "Foot mount, single shaft seal",
@@ -256,7 +269,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly; p. 3, MOUNTING ASSEMBLY and the 429283 shaft seal note (“USE ON ‘S’ FLANGE MOUNTED MODELS ONLY”)",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -266,6 +281,7 @@
     ],
     "question": "What is the drive end of the shaft?",
     "howTo": "Straight-sided teeth around the shaft are the spline. Otherwise it is keyed: plain, keyed with a retaining nut, or the heavy-duty keyed shaft, which is visibly larger. The manual's own type names are on the answers; where two keyed types look alike, the shaft part number stamped on it decides (p. 3, SHAFTS table).",
+    "diagramAnchor": "anchor-shaft",
     "answers": [
       {
         "label": "1 — straight, keyed",
@@ -317,7 +333,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, SHAFT NO. and TYPE columns",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -327,6 +345,7 @@
     ],
     "question": "Where does the inlet cover port sit relative to the outlet, viewed from the cover end?",
     "howTo": "Stand at the cover end — the end away from the shaft — and compare the inlet port with the outlet: opposite it, in line with it, or ninety degrees either way.",
+    "diagramAnchor": "anchor-cover",
     "answers": [
       {
         "label": "Opposite the outlet",
@@ -369,7 +388,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 4, INLET COVER POSITIONS chart (VIEWED FROM COVER END)",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -379,6 +400,7 @@
     ],
     "question": "Does the pump carry Viton seals?",
     "howTo": "The F3 prefix ahead of the model code says so. On a stripped pump, FKM seals are usually brown or green where nitrile is black — confirm against the code before ordering, because the kit number differs.",
+    "diagramAnchor": "anchor-seal",
     "answers": [
       {
         "label": "Yes — F3 prefix",
@@ -403,7 +425,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 4, model code, box 1 Viton Seals; p. 2, F3 CART. KIT column",
       "extractedBy": "human",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   }
 ]

@@ -5,7 +5,9 @@
     "sourceId": "AX438768117869en-000101",
     "locator": "p. 4, \"Model Code\", the ten numbered boxes of the printed template \"(F3) - **VQ**A*-***20(*)\"; box 4 tokens from the capacity table on p. 2, box 7 tokens from the SHAFTS table on p. 3, box 8 tokens from the inlet cover positions chart at the bottom of p. 4 (boxes 4 and 7 print \"See Table Inside\", box 8 prints \"See Chart Below\"). Family scope from the cover title, p. 1: \"Vane Type Single Pump / 25/26/30/31 VQ Series - 20 Design\" (Service and Parts Manual I-3165-S, Revised 07-01-97).",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T11:05:12.398Z"
   },
   "normalize": {
     "uppercase": true,
@@ -30,7 +32,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 1 Viton Seals; the template at the top of p. 4 prints \"(F3) -\" ahead of box 2. Material word \"Viton\" is the manual's own heading for this box; the manual prints no elastomer designation (FKM/NBR) on pp. 1-4. F3 variants of the seal kits and cartridge kits are listed on p. 2 (\"F3 EQUIVALENT 920023\", \"F3 EQUIVALENT 920024\", column \"F3 CART. KIT\").",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -41,7 +45,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 1 Viton Seals, row \"(Omit if not required.)\"; the row is silent about the seal material, so no sealMaterial attr is carried.",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -66,7 +72,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 25VQ, columns TYPE DUTY (\"STANDARD\") and BEARING (\"1705\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -81,7 +89,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 26VQ, columns TYPE DUTY (\"HEAVY DUTY\") and BEARING (\"232750\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -96,7 +106,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 30VQ, columns TYPE DUTY (\"STANDARD\") and BEARING (\"1705\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -111,7 +123,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 2 Series, list \"25, 26, 30, 31\"; duty and bearing from p. 3, MODEL / TYPE DUTY / BEARING table, row 31VQ, columns TYPE DUTY (\"HEAVY DUTY\") and BEARING (\"232750\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -134,7 +148,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 3 Vane Type; the literal \"VQ\" stands in this box's position in the template at the top of p. 4, and in every model designation on pp. 2-4",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -157,7 +173,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ12A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -170,7 +188,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ14A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -183,7 +203,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ17A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -196,7 +218,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ19A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -209,7 +233,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"2*VQ21A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -222,7 +248,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"3*VQ24A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -235,7 +263,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 2, parts table, column CAPACITY (USGPM), row \"3*VQ28A\"; rating conditions from p. 4, model code, box 4 SAE Rated Capacity, \"(Rating @ 1200 RPM - 100 psi) See Capacity (USgpm)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -259,7 +289,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 5 Port Connections, row A, columns Inlet Connection (\"SAE 4-Bolt\") and Outlet Connection (\"SAE 4-Bolt\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -273,7 +305,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 5 Port Connections, row B, columns Inlet Connection (\"SAE Str. Thd.\") and Outlet Connection (\"SAE Str. Thd.\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -287,7 +321,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 5 Port Connections, row C, columns Inlet Connection (\"SAE 4-Bolt\") and Outlet Connection (\"SAE Str. Thd.\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -301,7 +337,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 5 Port Connections, row D, columns Inlet Connection (\"SAE Str. Thd.\") and Outlet Connection (\"SAE 4-Bolt\")",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -325,7 +363,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly, row \"F - Foot (Single Shaft Seal Assy.)\"; the foot-mounting kit is listed on p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table (kit FB-B-10, bracket 199491)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -339,7 +379,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly, row \"S - Flange (Double Shaft Seal Assy.)\"; p. 3 note \"429283 SHAFT SEAL (USE ON \\\"S\\\" FLANGE MOUNTED MODELS ONLY)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -353,7 +395,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 6 Mounting & Shaft Seals Assembly, row \"Omitted- Flange (Single Shaft Seal Assy.)\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -376,7 +420,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 1 (PART NO. 238755), column TYPE (\"STRAIGHT, KEYED\"); KEY 9955; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -389,7 +435,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 3 (PART NO. 242747), column TYPE (\"KEYED WITH NUT\"); KEY 1617, NUT 18755; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -402,7 +450,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 6 (PART NO. 242767), column TYPE (\"KEYED SHAFT\"); KEY 1617; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -416,7 +466,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 11 (PART NO. 238929), column TYPE (\"SPLINE\"); KEY and NUT columns print a dash, as do the DOUBLE SEAL MODELS SHAFT and PART NO. columns",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -430,7 +482,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 3, SHAFTS table, row with SINGLE SEAL MODELS SHAFT NO. 86 (PART NO. 478826), column TYPE (\"STRAIGHT, KEYED, HEAVY DUTY\"); KEY 3418; the DOUBLE SEAL MODELS SHAFT and PART NO. columns print a dash",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -453,7 +507,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***A-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -466,7 +522,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***B-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -479,7 +537,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***C-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -492,7 +552,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, inlet cover positions chart (box 8 \"See Chart Below\"), row \"**VQ**A-***D-20(L)\", column INLET COVER POSITIONS (VIEWED FROM COVER END)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -515,7 +577,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 9 Design; the literal \"20\" stands in this box's position in the template at the top of p. 4 and in every model designation on pp. 2-4 (e.g. p. 2, cover table, row \"2*VQ*A/C-(*)***-20(*)\"; p. 3, BODY S/A table, row \"2*VQA/D-**-20\"); confirmed by the cover title, p. 1: \"25/26/30/31 VQ Series - 20 Design\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]
@@ -538,7 +602,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 10 Rotation, heading \"(Viewed from Shaft End)\", row \"L - Left Hand (CCW Rotation)\"; p. 4 PARTS ORDERING note: \"IF LEFT HAND ROTATION IS REQUIRED, IT SHOULD BE SPECIFIED ON PARTS ORDER BY ADDING SUFFIX \\\"L\\\" TO KIT NUMBER. FOR EXAMPLE, 416439-L.\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         },
         {
@@ -551,7 +617,9 @@
             "sourceId": "AX438768117869en-000101",
             "locator": "p. 4, model code, box 10 Rotation, heading \"(Viewed from Shaft End)\", row \"Omitted - Right Hand Rotation\"",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T11:05:12.398Z"
           }
         }
       ]

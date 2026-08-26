@@ -1,0 +1,536 @@
+{
+  "familyId": "vickers-vq-20",
+  "axis": "x",
+  "stamp": "VQ",
+  "provenance": {
+    "sourceId": "AX438768117869en-000101",
+    "locator": "p. 2, exploded view of the body and cartridge stack with the cover table; p. 3, section views of the seal stack, the SHAFTS table and the MOUNTING ASSEMBLY",
+    "extractedBy": "human",
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T11:05:12.398Z"
+  },
+  "parts": [
+    {
+      "id": "shaft",
+      "itemNo": "12",
+      "label": "Drive shaft",
+      "primitive": {
+        "shape": "spline",
+        "r": 0.12,
+        "len": 1.5,
+        "teeth": 13
+      },
+      "x": -0.85,
+      "ex": -1.649,
+      "anchor": "shaft",
+      "callout": {
+        "dx": 0.16,
+        "dy": -1.94
+      }
+    },
+    {
+      "id": "shaft-key",
+      "itemNo": "13",
+      "label": "Key",
+      "primitive": {
+        "shape": "box",
+        "w": 0.24,
+        "h": 0.05,
+        "d": 0.06
+      },
+      "x": -1.35,
+      "ex": -1.973,
+      "attachedTo": "shaft",
+      "offset": [
+        -0.5,
+        0.13,
+        0
+      ],
+      "callout": {
+        "dx": 0,
+        "dy": 0.72
+      }
+    },
+    {
+      "id": "shaft-nut",
+      "itemNo": "14",
+      "label": "Shaft nut",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.13,
+        "tube": 0.05
+      },
+      "x": -1.5,
+      "ex": -2.11,
+      "callout": {
+        "dx": -0.16,
+        "dy": -0.72
+      }
+    },
+    {
+      "id": "rotation-arc",
+      "label": "Rotation",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.26,
+        "tube": 0.02
+      },
+      "x": -1.2,
+      "ex": -1.851,
+      "safety": true,
+      "attachedTo": "shaft",
+      "offset": [
+        -0.35,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "snap-ring-outer",
+      "itemNo": "18",
+      "label": "Snap ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.21,
+        "tube": 0.02
+      },
+      "x": -0.66,
+      "ex": -1.302,
+      "callout": {
+        "dx": -0.16,
+        "dy": 1.06
+      }
+    },
+    {
+      "id": "shaft-seal-outer",
+      "itemNo": "15",
+      "label": "Shaft seal — flange double-seal models only",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.21,
+        "tube": 0.05
+      },
+      "x": -0.56,
+      "ex": -1.14,
+      "anchor": "seal",
+      "callout": {
+        "dx": 0,
+        "dy": -0.5
+      }
+    },
+    {
+      "id": "shaft-seal-inner",
+      "itemNo": "16",
+      "label": "Shaft seal",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.21,
+        "tube": 0.05
+      },
+      "x": -0.44,
+      "ex": -0.962,
+      "callout": {
+        "dx": 0.16,
+        "dy": 0.665
+      }
+    },
+    {
+      "id": "seal-washer",
+      "itemNo": "17",
+      "label": "Washer",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.21,
+        "len": 0.03
+      },
+      "x": -0.36,
+      "ex": -0.817,
+      "callout": {
+        "dx": -0.16,
+        "dy": -0.4
+      }
+    },
+    {
+      "id": "snap-ring-inner",
+      "itemNo": "19",
+      "label": "Snap ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.21,
+        "tube": 0.02
+      },
+      "x": -0.3,
+      "ex": -0.704,
+      "callout": {
+        "dx": 0,
+        "dy": 1.06
+      }
+    },
+    {
+      "id": "backup-ring",
+      "itemNo": "20",
+      "label": "Back-up ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.22,
+        "tube": 0.03
+      },
+      "x": -0.25,
+      "ex": -0.59,
+      "callout": {
+        "dx": 0.16,
+        "dy": -0.665
+      }
+    },
+    {
+      "id": "body-o-ring",
+      "itemNo": "21",
+      "label": "O-ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.23,
+        "tube": 0.025
+      },
+      "x": -0.2,
+      "ex": -0.477,
+      "callout": {
+        "dx": -0.16,
+        "dy": 0.775
+      }
+    },
+    {
+      "id": "bearing",
+      "itemNo": "11",
+      "label": "Bearing",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.27,
+        "tube": 0.08
+      },
+      "x": -0.12,
+      "ex": -0.348,
+      "anchor": "bearing",
+      "callout": {
+        "dx": 0,
+        "dy": -1.17
+      }
+    },
+    {
+      "id": "body",
+      "itemNo": "10",
+      "label": "Body sub-assembly",
+      "primitive": {
+        "shape": "box",
+        "w": 0.95,
+        "h": 1,
+        "d": 1
+      },
+      "x": 0.12,
+      "ex": 0.105,
+      "callout": {
+        "dx": 0.16,
+        "dy": 1.06
+      }
+    },
+    {
+      "id": "outlet-port",
+      "label": "Outlet port",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.1,
+        "len": 0.18
+      },
+      "x": 0.12,
+      "ex": 0.105,
+      "anchor": "ports",
+      "attachedTo": "body",
+      "offset": [
+        0.1,
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "id": "mounting-bracket",
+      "itemNo": "24",
+      "label": "Mounting bracket — foot mount",
+      "primitive": {
+        "shape": "box",
+        "w": 0.5,
+        "h": 0.12,
+        "d": 0.72
+      },
+      "x": 0.12,
+      "ex": 0.105,
+      "anchor": "mounting",
+      "attachedTo": "body",
+      "offset": [
+        -0.05,
+        -0.56,
+        0
+      ],
+      "callout": {
+        "dx": -0.16,
+        "dy": -0.665
+      }
+    },
+    {
+      "id": "mounting-screw",
+      "itemNo": "25",
+      "label": "Mounting screw",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.03,
+        "len": 0.22
+      },
+      "x": 0.12,
+      "ex": 0.105,
+      "attachedTo": "mounting-bracket",
+      "offset": [
+        0.16,
+        -0.02,
+        0.22
+      ],
+      "callout": {
+        "dx": 0,
+        "dy": 0.72
+      }
+    },
+    {
+      "id": "ring-sealing",
+      "itemNo": "23",
+      "label": "Ring sealing — fit in the body before the cartridge",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.35,
+        "tube": 0.025
+      },
+      "x": 0.36,
+      "ex": 0.509,
+      "callout": {
+        "dx": 0.16,
+        "dy": -1.115
+      }
+    },
+    {
+      "id": "cartridge-screw",
+      "itemNo": "1",
+      "label": "Cartridge screw",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.03,
+        "len": 0.52
+      },
+      "x": 0.6,
+      "ex": 0.638,
+      "callout": {
+        "dx": -0.16,
+        "dy": 1.06
+      }
+    },
+    {
+      "id": "cartridge-pin",
+      "itemNo": "2",
+      "label": "Cartridge pin",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.025,
+        "len": 0.3
+      },
+      "x": 0.6,
+      "ex": 0.654,
+      "callout": {
+        "dx": 0,
+        "dy": -0.72
+      }
+    },
+    {
+      "id": "inlet-support-plate",
+      "itemNo": "3",
+      "label": "Inlet support plate",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.37,
+        "len": 0.07
+      },
+      "x": 0.46,
+      "ex": 0.776,
+      "callout": {
+        "dx": 0.16,
+        "dy": 0.665
+      }
+    },
+    {
+      "id": "seal-pack",
+      "itemNo": "4",
+      "label": "Seal pack",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.31,
+        "tube": 0.02
+      },
+      "x": 0.54,
+      "ex": 0.913,
+      "callout": {
+        "dx": -0.16,
+        "dy": -1.005
+      }
+    },
+    {
+      "id": "flex-side-plate",
+      "itemNo": "5",
+      "label": "Flex-side plate kit",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.37,
+        "len": 0.05
+      },
+      "x": 0.6,
+      "ex": 1.058,
+      "callout": {
+        "dx": 0,
+        "dy": 1.06
+      }
+    },
+    {
+      "id": "rotor",
+      "itemNo": "6",
+      "label": "Rotor",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.28,
+        "len": 0.17
+      },
+      "x": 0.7,
+      "ex": 1.22,
+      "anchor": "cartridge",
+      "callout": {
+        "dx": 0.16,
+        "dy": -0.775
+      }
+    },
+    {
+      "id": "vanes",
+      "itemNo": "7",
+      "label": "Vanes and inserts",
+      "primitive": {
+        "shape": "box",
+        "w": 0.02,
+        "h": 0.13,
+        "d": 0.05
+      },
+      "x": 0.7,
+      "ex": 1.349,
+      "attachedTo": "rotor",
+      "offset": [
+        0,
+        0.22,
+        0
+      ],
+      "callout": {
+        "dx": -0.16,
+        "dy": 0.775
+      }
+    },
+    {
+      "id": "cam-ring",
+      "itemNo": "8",
+      "label": "Cam ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.37,
+        "tube": 0.09
+      },
+      "x": 0.7,
+      "ex": 1.495,
+      "callout": {
+        "dx": 0,
+        "dy": -1.06
+      }
+    },
+    {
+      "id": "outlet-support-plate",
+      "itemNo": "9",
+      "label": "Outlet support plate",
+      "primitive": {
+        "shape": "plate",
+        "r": 0.37,
+        "len": 0.07
+      },
+      "x": 0.84,
+      "ex": 1.64,
+      "callout": {
+        "dx": 0.16,
+        "dy": 0.62
+      }
+    },
+    {
+      "id": "cover-o-ring",
+      "itemNo": "22",
+      "label": "O-ring",
+      "primitive": {
+        "shape": "ring",
+        "r": 0.39,
+        "tube": 0.025
+      },
+      "x": 0.93,
+      "ex": 1.786,
+      "callout": {
+        "dx": -0.16,
+        "dy": -0.665
+      }
+    },
+    {
+      "id": "cover",
+      "itemNo": "27",
+      "label": "Cover — carries the inlet",
+      "primitive": {
+        "shape": "box",
+        "w": 0.34,
+        "h": 0.92,
+        "d": 0.92
+      },
+      "x": 1.12,
+      "ex": 1.988,
+      "anchor": "cover",
+      "callout": {
+        "dx": 0,
+        "dy": 1.16
+      }
+    },
+    {
+      "id": "inlet-port",
+      "label": "Inlet port",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.11,
+        "len": 0.18
+      },
+      "x": 1.12,
+      "ex": 1.988,
+      "attachedTo": "cover",
+      "offset": [
+        0.05,
+        0.22,
+        0.46
+      ]
+    },
+    {
+      "id": "cover-screw",
+      "itemNo": "26",
+      "label": "Cover screw",
+      "primitive": {
+        "shape": "cylinder",
+        "r": 0.035,
+        "len": 0.62
+      },
+      "x": 1.05,
+      "ex": 2.19,
+      "callout": {
+        "dx": 0.16,
+        "dy": -1.06
+      }
+    }
+  ]
+}

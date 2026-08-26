@@ -54,6 +54,24 @@ Whatever produces the SVG, `Diagram` needs only this (TDD §3.4):
 - visual classes are the `rs-*` vocabulary in `packages/ui/src/styles.css` (`rs-part`, `rs-housing`, `rs-seal`,
   `rs-port`, `rs-callout`, `rs-leader`, `rs-rotation`, `rs-dither`, `rs-anim`…). No inline styles, no colors.
 
+## Two things the model can express and the renderer will not honour
+
+`checkDiagram` validates a diagram against the *model*; the bench zooms to `#anchor-<name>` in the
+*rendered* SVG, and the two can disagree. `apps/web/src/diagram-anchors.test.tsx` is the guard.
+
+- **An anchor on a part that rides on another anchored part is folded away.** `buildDiagramSvg`
+  groups a part with everything `attachedTo` it, "so `#anchor-<name>` highlights the whole thing" —
+  and a rider's own `anchor` never reaches the output. Put the anchor on the parent and point the
+  discriminator there (`fixture-tiny` does this: the rotation arc rides on the shaft, and the
+  rotation question names `anchor-shaft`), or detach the part so it stands alone.
+- **Callout bubbles are placed where you put them, and will overlap.** A part with no `callout`
+  takes the default `{dx: 0, dy: -0.7}`, so a run of closely-spaced parts stacks its bubbles on one
+  spot and the ones underneath become untappable. Give every `itemNo` part an explicit offset; the
+  test fails under 36 px of separation.
+
+The viewbox is fixed at 800×560 with `AXIS_SCALE = 170`, so the model's **exploded** span must stay
+under about 4.4 axis units or the ends are clipped. Callout bubbles clamp to the viewbox; parts do not.
+
 ## Recipe for a new family
 
 1. From the service literature's exploded view, list the parts along the shaft axis with a primitive, an assembled

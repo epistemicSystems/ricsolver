@@ -325,7 +325,7 @@
     ],
     "question": "Which electrical connection is on the valve?",
     "howTo": "Look at the solenoid plug or terminal box. Individual connection: each solenoid has its own plug — 3-pole DIN EN 175301-803 (form A, K4/K4K), 2-pole Deutsch DT04-2P (K40), 4-pole M12x1 (K72L/K73L), 2-pole Junior-Timer (C4). Central connection: one terminal box over the valve — with cable gland (DL, DL1, DJL, DAL, DAL1), 7-pole DIN EN 175201-804 plug (DK6L, DK6L1), Brad Harrison Mini-Change or M12 (DK23L, DK25L, DK24L, DK24L1, DK35L). Pin assignment: pp. 24–26.",
-    "diagramAnchor": "anchor-connector",
+    "diagramAnchor": "anchor-solenoid-a",
     "answers": [
       {
         "label": "3-pole plug DIN EN 175301-803 on each solenoid (K4, K4K)",
@@ -416,9 +416,7 @@
       "sourceId": "RE23178-2019-01",
       "locator": "pp. 5–8, Electrical connections and available voltages, Connector column; pp. 24–26, Electrical connections, assignment",
       "extractedBy": "human",
-      "status": "validated",
-      "validatedBy": "tlva.minato@gmail.com",
-      "validatedAt": "2026-08-26T09:42:22.303Z"
+      "status": "draft"
     }
   },
   {

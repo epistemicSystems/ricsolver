@@ -18,7 +18,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column SCREW (2 REQ'D), merged value spanning rows 2*VQ12A–2*VQ21A (the whole 2* series group, hence keyed on series); note: the p. 2 note box prints \"REMOVE THE TWO (2) 413834 SCREWS\" — the table column value 41384 is carried as printed and the discrepancy is unconfirmed elsewhere in this document",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -40,7 +42,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column SCREW (2 REQ'D), merged value spanning rows 3*VQ24A–3*VQ28A (the whole 3* series group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -56,7 +60,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column PIN (2 REQ'D), single merged value spanning rows 2*VQ12A–3*VQ28A",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -71,7 +77,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column INLET SUPPORT PLATE, single merged value \"430805 (INCLUDES BUSHING)\" spanning rows 2*VQ12A–3*VQ28A; confirmed by p. 2 note box \"REVERSE THE LOCATION OF THE INLET SUPPORT PLATE 430805\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -87,7 +95,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column ▲SEAL PACK (4 REQ'D), single merged value \"433764 S/A\" spanning rows 2*VQ12A–3*VQ28A",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -102,7 +112,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column FLEX-SIDE PLATE KIT, single merged value spanning rows 2*VQ12A–3*VQ28A",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -123,7 +135,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column ROTOR, merged value spanning rows 2*VQ12A–2*VQ21A (the whole 2* series group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -144,7 +158,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column ROTOR, merged value spanning rows 3*VQ24A–3*VQ28A (the whole 3* series group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -165,7 +181,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column VANE KIT (10 VANES & 10 INSERTS), merged value spanning rows 2*VQ12A–2*VQ21A (the whole 2* series group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     },
     "notes": "10 VANES & 10 INSERTS"
   },
@@ -187,7 +205,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column VANE KIT (10 VANES & 10 INSERTS), merged value spanning rows 3*VQ24A–3*VQ28A (the whole 3* series group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     },
     "notes": "10 VANES & 10 INSERTS"
   },
@@ -206,7 +226,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 2*VQ12A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -224,7 +246,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 2*VQ14A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -242,7 +266,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 2*VQ17A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -260,7 +286,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 2*VQ19A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -278,7 +306,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 2*VQ21A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -296,7 +326,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 3*VQ24A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -314,7 +346,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, row 3*VQ28A, column RING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -329,7 +363,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, capacity table, column OUTLET SUPPORT PLATE, single merged value spanning rows 2*VQ12A–3*VQ28A; confirmed by p. 2 note box \"REVERSE THE LOCATION OF THE ... OUTLET SUPPORT PLATE 419079\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -363,7 +399,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, BODY S/A table, row MODEL 2*VQA/D-**-20, column BODY S/A",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -397,7 +435,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, BODY S/A table, row MODEL 2*VQB/C-**-20, column BODY S/A",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -431,7 +471,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, BODY S/A table, row MODEL 3*VQA/D-**-20, column BODY S/A",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -465,7 +507,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, BODY S/A table, row MODEL 3*VQB/C-**-20, column BODY S/A — printed as 942378, identical to the 2*VQB/C-**-20 row, although the A/D rows differ by series (942353 vs 942354); suspected misprint, carried as printed because no other table in this document confirms a different value",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -486,7 +530,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, MODEL / TYPE DUTY / BEARING table, rows 25VQ and 30VQ (TYPE DUTY STANDARD), column BEARING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -507,7 +553,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, MODEL / TYPE DUTY / BEARING table, rows 26VQ and 31VQ (TYPE DUTY HEAVY DUTY), column BEARING",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -526,7 +574,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row SHAFT NO. 1, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -545,7 +595,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row SHAFT NO. 3, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -564,7 +616,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row SHAFT NO. 6, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -583,7 +637,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row SHAFT NO. 11, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -602,7 +658,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row SHAFT NO. 86, column SINGLE SEAL MODELS / PART NO. (the DOUBLE SEAL MODELS columns print \"——\" on every row)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -620,7 +678,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row 1, column KEY",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -638,7 +698,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row 3, column KEY",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -656,7 +718,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row 6, column KEY",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -674,7 +738,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row 86, column KEY (row 11 / SPLINE prints \"——\" in this column, so no key line is emitted for shaft 11)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -692,7 +758,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, SHAFTS table, row 3 (KEYED WITH NUT), column NUT — the only row with a printed value; rows 1, 6, 11 and 86 print \"——\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -711,7 +779,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"△□● 429283 SHAFT SEAL (USE ON \"S\" FLANGE MOUNTED MODELS ONLY)\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -726,7 +796,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"394976 SHAFT SEAL\" (no model restriction printed, unlike the 429283 callout)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -741,7 +813,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"190362 WASHER\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -756,7 +830,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"120128 SNAP RING\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -771,7 +847,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"191400 SNAP RING\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -786,7 +864,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"✳▲ 588507 BACK-IP RING\" — description transcribed as printed; \"BACK-IP\" is a suspected misprint for \"BACK-UP\" and is not confirmed anywhere else in this document",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -801,7 +881,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"✳▲ 154078 \"O\" RING\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -816,7 +898,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, exploded-view callout \"✳▲ 154095 \"O-RING\"\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -832,7 +916,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, exploded-view callout \"✳▲ 419673 RING SEALING (ASSEMBLY NOTE: INSTALL IN BODY BEFORE INSTALLATION OF CARTRIDGE KIT.)\"",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -850,7 +936,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table, column MOUNTING BRACKET",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -869,7 +957,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 3, MOUNTING ASSEMBLY **VQ***F-**-20(L) table, column SCREW (2 REQ'D)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -891,7 +981,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, cover table, column SCREW (4 REQ'D) (TORQUE TO 65-75 LB. FT), merged value spanning rows 2*VQ*A/C-(*)***-20(*) and 2*VQ*B/D-(*)***-20(*) (the whole 2* group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -913,7 +1005,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, cover table, column SCREW (4 REQ'D) (TORQUE TO 65-75 LB. FT), merged value spanning rows 3*VQ*A/C-(*)***-20(*) and 3*VQ*B/D-(*)***-20(*) (the whole 3* group, hence keyed on series)",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -947,7 +1041,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, cover table, row MODEL DESIGNATION 2*VQ*A/C-(*)***-20(*), column COVER",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -981,7 +1077,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, cover table, row MODEL DESIGNATION 2*VQ*B/D-(*)***-20(*), column COVER",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -1015,7 +1113,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, cover table, row MODEL DESIGNATION 3*VQ*A/C-(*)***-20(*), column COVER",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   },
   {
@@ -1049,7 +1149,9 @@
       "sourceId": "AX438768117869en-000101",
       "locator": "p. 2, cover table, row MODEL DESIGNATION 3*VQ*B/D-(*)***-20(*), column COVER",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T11:05:12.398Z"
     }
   }
 ]

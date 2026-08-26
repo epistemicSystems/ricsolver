@@ -223,4 +223,17 @@ describe("read scoring: wrong is not the same as not done", () => {
     expect(md).toContain("**wrong at char 2**");
     expect(md).toContain("2 of 3 reads (67%)");
   });
+
+  it("a photograph that produced no read is reported apart from the three verdicts", () => {
+    const rows: ScoredRead[] = [
+      { file: "1.jpg", expected: "AA", read: "AA", confidence: 0.9, otherLines: [], note: undefined, familyId: undefined, attempts: 1, verdict: "exact", wrongPositions: [], holePositions: [] },
+    ];
+    const md = markdownReport(rows, { model: "claude-opus-5", at: "2026-08-26", dir: "/photos" }, [
+      { file: "9.jpg", note: "thumb over the plate", error: "the model did not return a valid read in 2 attempts" },
+    ]);
+    // The rates stay about reads; a failed call is an operational fact and says so.
+    expect(md).toContain("exact 1 (100%)");
+    expect(md).toContain("**1 photograph produced no read at all**");
+    expect(md).toContain("`9.jpg` (thumb over the plate) — the model did not return a valid read in 2 attempts");
+  });
 });

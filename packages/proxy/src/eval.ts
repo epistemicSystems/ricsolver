@@ -127,8 +127,19 @@ export const summarize = (rows: ScoredRead[]): Summary => ({
 
 const pct = (n: number, of: number): string => (of === 0 ? "—" : `${Math.round((n / of) * 100)}%`);
 
+/**
+ * A photograph that produced no read at all — the proxy was unreachable, the model errored,
+ * or it never returned a valid `OcrRead`. Kept apart from the three verdicts on purpose: an
+ * unanswered call is an operational fact about a run, not a fact about how well plates read.
+ */
+export interface FailedRead {
+  file: string;
+  note: string | undefined;
+  error: string;
+}
+
 /** The table that goes in `docs/ocr-accuracy.md`; the run stamps it with model and date. */
-export function markdownReport(rows: ScoredRead[], meta: { model: string; at: string; dir: string }): string {
+export function markdownReport(rows: ScoredRead[], meta: { model: string; at: string; dir: string }, failures: FailedRead[] = []): string {
   const s = summarize(rows);
   const lines = [
     `Run ${meta.at} · model \`${meta.model}\` · ${meta.dir}`,
@@ -149,6 +160,14 @@ export function markdownReport(rows: ScoredRead[], meta: { model: string; at: st
     "",
     `Nothing wrong entered a packet in ${s.safe} of ${s.total} reads (${pct(s.safe, s.total)}). A "holes" read is a resolvable session: the technician answers what the photograph did not settle.`,
   ];
+  if (failures.length > 0) {
+    lines.push(
+      "",
+      `**${failures.length} photograph${failures.length === 1 ? "" : "s"} produced no read at all** — a failed call, not a failed read; they are outside the rates above:`,
+      "",
+      ...failures.map((f) => `- \`${f.file}\`${f.note ? ` (${f.note})` : ""} — ${f.error}`),
+    );
+  }
   return lines.join("\n");
 }
 
@@ -190,14 +209,26 @@ async function main(argv: string[]): Promise<number> {
   const logPath = join(root, "ocr-eval.jsonl");
   const families = join(process.cwd(), "data", "families");
 
+  // Every photograph is scored on its own: one unreachable proxy or one refusing model must
+  // not cost a bench session the other nine reads. Failures are collected and reported.
   const rows: ScoredRead[] = [];
+  const failures: FailedRead[] = [];
   for (const photo of set.photos) {
     const path = join(root, photo.file);
     if (!existsSync(path)) throw new Error(`${photo.file}: not found in ${root}`);
     const bundle = photo.familyId && existsSync(join(families, photo.familyId)) ? loadFamily(join(families, photo.familyId)) : null;
     if (photo.familyId && !bundle) console.warn(`  ! ${photo.file}: family ${photo.familyId} is not in data/families — scoring as text`);
 
-    const result = await readNameplate(transport, imageFromFile(path), maxAttempts);
+    let result;
+    try {
+      result = await readNameplate(transport, imageFromFile(path), maxAttempts);
+    } catch (e) {
+      const error = e instanceof Error ? e.message : String(e);
+      failures.push({ file: photo.file, note: photo.note, error });
+      appendFileSync(logPath, JSON.stringify({ at: new Date().toISOString(), transport: transport.name, file: photo.file, error }) + "\n");
+      console.log(`! ${photo.file}  no read — ${error}`);
+      continue;
+    }
     const score = scoreRead(result.read.text, photo.code, bundle);
     const row: ScoredRead = {
       file: photo.file,
@@ -216,7 +247,11 @@ async function main(argv: string[]): Promise<number> {
     console.log(`${mark} ${photo.file}  read "${row.read}"  golden "${row.expected}"  (${row.verdict})`);
   }
 
-  const report = markdownReport(rows, { model: transport.name.replace(/^api:/, ""), at: new Date().toISOString().slice(0, 10), dir: root });
+  if (rows.length === 0) {
+    console.error(`\nNo photograph produced a read — nothing to score. ${failures.length} failed; see ${logPath}`);
+    return 2;
+  }
+  const report = markdownReport(rows, { model: transport.name.replace(/^api:/, ""), at: new Date().toISOString().slice(0, 10), dir: root }, failures);
   console.log(`\n${report.split("\n").slice(-3).join("\n")}`);
   if (out) {
     writeFileSync(resolve(out), report + "\n");

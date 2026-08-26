@@ -24,6 +24,11 @@ grammar turns `?` into a hole, and a hole becomes a question. So the headline is
 the photo alone was enough (**exact**), and how often nothing wrong entered a packet (**exact +
 holes**). A single "accuracy %" would hide the distinction the product is built on.
 
+A photograph that produces **no read at all** — an unreachable proxy, a model error, output that
+never validates — is none of the three. It is a failed *call*, not a failed *read*, so it is listed
+separately under the table and left out of the rates. The run does not stop for one: every photo is
+scored on its own, so a single failure cannot cost a bench session its other nine.
+
 Scoring runs through the family's real grammar (`scoreRead` in `packages/proxy/src/eval.ts`), so
 "correct" means what the resolver means by it, not what a diff means: a read that differs from the
 golden only in spacing the grammar normalizes is exact, and a read that lands on a *different legal

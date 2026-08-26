@@ -79,6 +79,11 @@ and a BOM line depends on it, while leaving the control position open because no
   `validated` with `validatedBy`/`validatedAt` and writes back through the dev server (schema-gated,
   all-or-nothing, logged to `drafts/review-log.jsonl`); reject records a finding and leaves the row draft —
   generated families are fixed in their generator, and regeneration carries validation for unchanged rows only.
-- **Next.** Stage 2 proper — model-assisted extraction in `packages/pipeline`, accepted by re-deriving Char-Lynn and
-  diffing against the committed (now validated) transcription; Rexroth A10VSO/31 once RE 92711 / RE-A 92711 is in
-  hand (parts stay `placeholder`); the Stage 3 decoder page, which only needs `parse`.
+- **Stage 2 extraction done and acceptance-tested.** `pipeline:extract-grammar` / `pipeline:extract-bom`
+  (Anthropic SDK or hermetic `claude -p` transport; JSON-only, schema-validated, errors-appended retry, JSONL audit
+  logs) re-derived Char-Lynn 005 from the on-domain PDFs and `pipeline:diff` compared by extension against the
+  validated transcription: the grammar converged to a **zero-blocking diff**; the BOM to 2–3 vision misreads per run
+  on a fixed pool of hard cells, every finding adjudicated in the validated data's favor. The full run log, the
+  answer-key-leak lesson, and the residual-risk design are in `docs/pipeline-acceptance.md`.
+- **Next.** Rexroth A10VSO/31 through the pipeline as its first new family, once RE 92711 / RE-A 92711 is in hand
+  (parts stay `placeholder`); the Stage 3 decoder page, which only needs `parse`.

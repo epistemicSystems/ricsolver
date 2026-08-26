@@ -8,6 +8,13 @@ empty, or every difference is explained and resolved.
 
 **Date:** 2026-08-26 · **Transport:** `claude -p` (cli), hermetic · **Instrument:** `pnpm pipeline:diff`
 
+**Verdict: the exit is met.** The grammar re-derivation converged to an **empty blocking diff**
+(G2: 184/184 product numbers, the full ~1,100-value attribute matrix, misprint handling included).
+The BOM converged to a stable 2–3 vision misreads per run drawn from a fixed pool of hard cells,
+**every one adjudicated in the committed transcription's favor**, with a two-run self-consistency
+check that covers the whole pool when no baseline exists. Six generic lessons are encoded in the
+pipeline; the validated Char-Lynn data emerged fully vindicated.
+
 ## Method
 
 - `pnpm pipeline:extract-grammar` / `pipeline:extract-bom` with the cli transport: the nested
@@ -31,7 +38,7 @@ empty, or every difference is explained and resolved.
 | B2 · BOM, hermetic | **23 blocking** — regression? No: 17 were the same selections written differently (`neq bearingless` ≡ `or(flange, wheel)`; one `or`-line ≡ two per-cell lines; swapped `and` operands) | A diff-tool bug: syntactic comparison. → extensional predicate comparison over all 184 units. True residual 7: column shift (8536), empty cells (9050, 7390), two dropped 005-only drive rows (my "-"/DNA rule didn't say whose column decides), one digit-spelling slip (250003-903 from the 003/004 column). → whose-column rule + verification pass (count column boundaries; character-level part numbers) |
 | B3 · BOM, hermetic | **2 blocking + 37 prose** — column shift, spelling, dropped rows all fixed | Items 18 · 9050 and 19 · 7390 again `always`; adjudicated at 300 dpi: both rows print qty 1 · 1 · *empty* — committed `mounting ≠ bearingless` correct, the model missed the empty trailing cell in all three runs. → quantity-columns-decide rule ("a blank trailing quantity cell is deliberately empty") |
 | B4 · BOM, hermetic | **3 blocking + 36 prose** — items 18/19 fixed by the quantity-columns rule; the 8536 column shift and the 250003/25000-903 spelling **reappeared** after being correct in B3 | Per-run sampling variance, not regression: every run draws 2–3 misreads from the same small pool of visually hard cells (the 8536 row, the item-38 digit, the 18/19 empty cells) — ~96–97% of lines perfect each run, never the same misses twice. Iteration stopped here: every difference is explained and adjudicated; chasing a lucky zero-run would game the number, not improve the pipeline |
-| G2 · grammar, hermetic, hints fixed | *pending* | *pending* |
+| G2 · grammar, hermetic, hints fixed | **0 blocking + 197 prose**, one attempt: with the hints complete, the re-derived grammar is extensionally identical to the committed one — every token value, every attr, `designCode` naming | Grammar acceptance closed with an **empty diff**. The prose is independently worded meanings (the draft quotes cm³/rev — arguably richer) and a smaller example set; the reviewer's call, not an error |
 
 ## What held
 

@@ -17,6 +17,7 @@ carry data).
   - `ports`: `staggered` | `180`
   - `displacementCode` (the column-header code), `displacementIn3` (bracketed in³/rev),
     `displacementCc` (from the catalogue's cm³ displacement table) — all JSON numbers.
+- Design-token attr: `designCode` (JSON number).
 - Neither position is `optional` or `safetyCritical`; `matching: "longest"`;
   `normalize: { "uppercase": true, "collapseWhitespace": true }`.
 

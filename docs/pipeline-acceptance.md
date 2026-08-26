@@ -93,6 +93,9 @@ cross-check of the availability matrix (`sources/availability-check.py`).
 | 3 | v2 (concurrent with run 2) | valid on attempt 1 | **vs run 2: 1 blocking, 35 prose.** `shaft-R-sizes`: run 2 excludes size 88, run 3 excludes size 100. Adjudicated by the text layer (`pdftotext -layout` p. 2: `● ● ● ● ● –`, the dash under 100) and corroborated by p. 7 (no R rotary stiffness for size 100): **run 3 is right; runs 1 and 2 — and my own read of the rendered page — shifted the dash one column.** A deterministic cross-check of every availability row against the text layer (34 rows) gives run 3 zero disagreements and runs 1/2 exactly this one |
 | 4, 5 | v3 (concurrent) | both valid on attempt 1; 45 tokens each; attrs now identical across the pair and exactly the printed properties (`pressureCutOff`, `directOperated`, no negative defaults, `⌀`) | **vs each other: 2 blocking, 35 prose.** (1) `shaft-R-sizes` again — run 4 excludes 100 (text layer: 0 disagreements on all 34 rows), run 5 excludes 88: the same hard cell as runs 1 and 2, a fixed pool of one. (2) `connector--requires-control`: runs 2 and 5 read the "(no code)" row's *"only for hydraulic controls"* as the cross-position rule it is; runs 3 and 4 left it implicit. Adjudicated in: the row prints the restriction. **Promoted:** run 4 + that constraint carried verbatim with run 5's provenance; `pipeline:diff` with run 5 as the draft reports exactly the one adjudicated line |
 
+**Review:** all 72 rows (family, grammar, 45 tokens, 16 constraints, 6 procedures, 3 discriminators) accepted
+through `pnpm review:apply` on 2026-08-26 after the adjudication above; the family validates with zero drafts.
+
 ## What held
 
 - **The prediction from the Char-Lynn rounds held on the first try:** two independent runs disagreed on exactly

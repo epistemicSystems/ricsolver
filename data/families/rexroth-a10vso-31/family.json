@@ -9,6 +9,8 @@
     "sourceId": "RE92711-2026-03-02",
     "locator": "p. 1, title \"Axial piston variable pump A10VSO series 31\"; p. 2, type code box 06 Series: \"Series 3, index 1\" = 31",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T04:21:30.550Z"
   }
 }

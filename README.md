@@ -91,15 +91,15 @@ and a BOM line depends on it, while leaving the control position open because no
   concierge links behind `VITE_CAPTURE_URL` / `VITE_CONCIERGE_EMAIL` (family and code only, no PII).
   `.github/workflows/deploy-decoder.yml` deploys it to GitHub Pages on every push to `main` — the live URL exists
   once this branch merges.
-- **Second family: Rexroth A10VSO/31, grammar through the model pipeline (draft, awaiting review).**
+- **Second family: Rexroth A10VSO/31, grammar through the model pipeline, validated.**
   `data/families/rexroth-a10vso-31`: 13 positions, 45 tokens, 16 constraints (the type-code availability matrix and
   two cross-position rules), both datasheet order examples as goldens — from RE 92711/2026-03-02 via
   `pipeline:extract-grammar` under the no-baseline **self-consistency protocol** (concurrent hermetic runs diffed
   against each other; the one column-shift misread was adjudicated against the PDF's text layer — run log in
   `docs/pipeline-acceptance.md`). Six procedure references and three hand-authored discriminators; `bom.json` and
-  `kits.json` are empty because Rexroth gates parts. The family needed one schema change, not family code: a
-  type-code row printed "(without code)" is a token with `value: ""` — absence is a value, so a standard pump
-  decodes to one candidate.
+  `kits.json` are empty because Rexroth gates parts. All 72 rows accepted through the review flow (2026-08-26):
+  zero drafts, zero placeholders. The family needed one schema change, not family code: a type-code row printed
+  "(without code)" is a token with `value: ""` — absence is a value, so a standard pump decodes to one candidate.
 - **Next.** Set the Pages source to GitHub Actions → live decoder URL (Sprint 3.2: share it where techs are);
-  `/review/rexroth-a10vso-31`; diff RE-A 92711 against the RE edition (the PRD's example code is legal only under
-  RE-A); Sprint 4.4's remainder (offline PWA, session-timing export).
+  diff RE-A 92711 against the RE edition (the PRD's example code is legal only under RE-A); Sprint 4.4's remainder
+  (offline PWA, session-timing export).

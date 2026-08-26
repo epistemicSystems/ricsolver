@@ -30,7 +30,9 @@
       "sourceId": "RE92711-2026-03-02",
       "locator": "p. 2, type code box 07 Direction of rotation, viewed on drive shaft: clockwise R, counter-clockwise L",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T04:21:30.550Z"
     }
   },
   {
@@ -67,7 +69,9 @@
       "sourceId": "RE92711-2026-03-02",
       "locator": "p. 2, type code box 09 Drive shaft: S splined ISO 3019-1 standard; R similar to S for higher torque; P parallel keyed DIN 6885",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T04:21:30.550Z"
     }
   },
   {
@@ -103,7 +107,9 @@
       "sourceId": "RE92711-2026-03-02",
       "locator": "p. 3, type code box 12 Through drive: N00 without through drive; p. 41, Combination pumps, through drives plugged with a non-pressure-resistant cover",
       "extractedBy": "model",
-      "status": "draft"
+      "status": "validated",
+      "validatedBy": "tlva.minato@gmail.com",
+      "validatedAt": "2026-08-26T04:21:30.550Z"
     }
   }
 ]

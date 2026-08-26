@@ -5,7 +5,9 @@
     "sourceId": "RE92711-2026-03-02",
     "locator": "p. 2-3, type code, boxes 01-13; size displacements from p. 7, Technical data, standard unit; order example from p. 41, Combination pumps A10VSO + A10VSO",
     "extractedBy": "model",
-    "status": "draft"
+    "status": "validated",
+    "validatedBy": "tlva.minato@gmail.com",
+    "validatedAt": "2026-08-26T04:21:30.550Z"
   },
   "normalize": {
     "uppercase": true,
@@ -30,7 +32,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 01 Version, row Standard version for mineral oil (without code)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -43,7 +47,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 01 Version, row HFA, HFB, HFC hydraulic fluid",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -56,7 +62,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 01 Version, row High-speed version",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -81,7 +89,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 02 Axial piston unit, row Swashplate design, variable",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -105,7 +115,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 03 Operating mode, row Pump, open circuit",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -128,7 +140,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 04 Size (NG), column 18; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 18",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -141,7 +155,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 04 Size (NG), column 28; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 28",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -154,7 +170,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 04 Size (NG), column 45; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 45",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -167,7 +185,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 04 Size (NG), column 71; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 71",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -180,7 +200,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 04 Size (NG), column 88; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 88",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -193,7 +215,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 04 Size (NG), column 100; Vg max from p. 7, Technical data, standard unit, row Geometric displacement, per revolution, column 100",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -217,7 +241,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row DG",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -231,7 +257,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row DR",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -246,7 +274,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row DFR",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -262,7 +292,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row DFR1",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -278,7 +310,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row DRG",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -295,7 +329,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row ED72",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -312,7 +348,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row ER72",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -325,7 +363,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 05 Control device, row DFLR",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -349,7 +389,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 06 Series, row Series 3, index 1",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -372,7 +414,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 07 Direction of rotation, row clockwise",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -385,7 +429,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 07 Direction of rotation, row counter-clockwise",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -408,7 +454,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 08 Sealing material, row FKM (fluorocarbon rubber)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -421,7 +469,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 08 Sealing material, row NBR (nitrile rubber)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -445,7 +495,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 09 Drive shaft, row Splined shaft ISO 3019-1 / standard shaft",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -460,7 +512,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 09 Drive shaft, row Splined shaft ISO 3019-1 / Similar to shaft \"S\" however for higher torque",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -474,7 +528,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 2, type code, box 09 Drive shaft, row Parallel keyed shaft DIN 6885",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -498,7 +554,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 10 Mounting flange, row ISO 3019-2 / 2-hole",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -523,7 +581,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 11 Working port, row 12",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -538,7 +598,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 11 Working port, row 42",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -561,7 +623,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, row Without through drive",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -578,7 +642,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 82-2 (A) / 5/8 in 9T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -595,7 +661,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 82-2 (A) / 3/4 in 11T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -612,7 +680,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 7/8 in 13T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -629,7 +699,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 1 in 15T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -646,7 +718,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/4 in 14T 12/24DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -663,7 +737,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/2 in 17T 12/24DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -680,7 +756,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 80, 2-hole / 3/4 in 11T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -697,7 +775,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 7/8 in 13T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -714,7 +794,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 1 in 15T 16/32DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -731,7 +813,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/4 in 14T 12/24DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -748,7 +832,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/2 in 17T 12/24DP",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -763,7 +849,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 12 Through drive, row ⌀63, metric 4-hole / Shaft key ⌀25 (no flange-standard section heading printed for this row)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -786,7 +874,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 13 Connector for solenoids, row Without connector (no code)",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         },
         {
@@ -800,7 +890,9 @@
             "sourceId": "RE92711-2026-03-02",
             "locator": "p. 3, type code, box 13 Connector for solenoids, row HIRSCHMANN connector – without suppressor diode",
             "extractedBy": "model",
-            "status": "draft"
+            "status": "validated",
+            "validatedBy": "tlva.minato@gmail.com",
+            "validatedAt": "2026-08-26T04:21:30.550Z"
           }
         }
       ]
@@ -830,7 +922,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 2, type code, box 01 Version, row High-speed version, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -858,7 +952,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 2, type code, box 05 Control device, row DFLR, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -880,7 +976,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 2, type code, box 08 Sealing material, row NBR (nitrile rubber)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -908,7 +1006,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 2, type code, box 09 Drive shaft, row Similar to shaft \"S\" however for higher torque, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -935,7 +1035,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 11 Working port, row 12, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -960,7 +1062,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 11 Working port, row 42, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -988,7 +1092,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 7/8 in 13T 16/32DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1015,7 +1121,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 101-2 (B) / 1 in 15T 16/32DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1041,7 +1149,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/4 in 14T 12/24DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1065,7 +1175,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-1, row 127-2 (C) / 1 1/2 in 17T 12/24DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1093,7 +1205,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 7/8 in 13T 16/32DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1120,7 +1234,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 100, 2-hole / 1 in 15T 16/32DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1146,7 +1262,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/4 in 14T 12/24DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1170,7 +1288,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, section For flange ISO 3019-2, row 125, 2-hole / 1 1/2 in 17T 12/24DP, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1198,7 +1318,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 12 Through drive, row ⌀63, metric 4-hole / Shaft key ⌀25, columns 18-100",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     },
     {
@@ -1227,7 +1349,9 @@
         "sourceId": "RE92711-2026-03-02",
         "locator": "p. 3, type code, box 13 Connector for solenoids, row \"Without connector\"; control rows p. 2, type code, box 05 Control device (solenoid U = 24 V printed on rows ED72, ER72 only)",
         "extractedBy": "model",
-        "status": "draft"
+        "status": "validated",
+        "validatedBy": "tlva.minato@gmail.com",
+        "validatedAt": "2026-08-26T04:21:30.550Z"
       }
     }
   ],

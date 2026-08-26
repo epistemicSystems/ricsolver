@@ -18,12 +18,13 @@ import { parse } from "@resolver/core";
 import { Grammar } from "@resolver/schemas";
 import { extractJson } from "./model";
 import { buildGrammarTask } from "./prompts";
-import { parseCommonArgs, pickTransport } from "./cli-args";
+import { parseCommonArgs, prepareRun } from "./cli-args";
 
 export async function extractGrammar(argv: string[]): Promise<void> {
   const args = parseCommonArgs(argv, "pipeline:extract-grammar <familyId> --doc <sourceId>=<path>[#pages][|role] …");
   const dir = join(process.cwd(), "data", "families", args.familyId);
-  const task = buildGrammarTask({ familyId: args.familyId, documents: args.documents, ...(args.hints ? { hints: args.hints } : {}) });
+  const { transport, documents } = prepareRun(args);
+  const task = buildGrammarTask({ familyId: args.familyId, documents, ...(args.hints ? { hints: args.hints } : {}) });
 
   const crossCheck = (g: Grammar): string[] => {
     const errors: string[] = [];
@@ -36,7 +37,7 @@ export async function extractGrammar(argv: string[]): Promise<void> {
     return errors;
   };
 
-  const { value, attempts } = await extractJson(pickTransport(args), task, {
+  const { value, attempts } = await extractJson(transport, task, {
     schema: Grammar,
     crossCheck,
     logPath: join(dir, "drafts", "extract-grammar-log.jsonl"),

@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { loadFamily } from "@resolver/core";
 import type { BomLine, Grammar, Kit } from "@resolver/schemas";
+import { stageDocuments } from "@resolver/pipeline/cli-args";
 import { extractJson, parseJsonLoose, type Attempt, type ModelTransport, type SchemaLike } from "@resolver/pipeline/model";
 import { buildBomTask, buildGrammarTask, grammarVocabulary } from "@resolver/pipeline/prompts";
 import { diffBom, diffGrammar, diffKits } from "@resolver/pipeline/diff";
@@ -81,6 +82,16 @@ describe("extractJson — the validated-retry loop (TDD §7.2)", () => {
     const logPath = nextLog();
     await expect(extractJson(transport, task, { schema: NumberBox, logPath, maxAttempts: 2 })).rejects.toThrow(/failed after 2 attempts/);
     expect(readFileSync(logPath, "utf8").trim().split("\n")).toHaveLength(2);
+  });
+});
+
+describe("hermetic staging for the cli transport", () => {
+  it("copies the documents into an empty directory outside the repo and rewrites their paths", () => {
+    const { dir, documents } = stageDocuments(DOCS);
+    expect(dir.startsWith(tmpdir())).toBe(true);
+    expect(documents[0]!.path.startsWith(dir)).toBe(true);
+    expect(readFileSync(documents[0]!.path, "utf8")).toBe(readFileSync(DOCS[0]!.path, "utf8"));
+    expect(documents[0]).toMatchObject({ sourceId: DOCS[0]!.sourceId, pages: DOCS[0]!.pages, role: DOCS[0]!.role });
   });
 });
 

@@ -17,7 +17,7 @@ import { z } from "zod";
 import { BomLine, Family, Grammar, Kit, checkBundle } from "@resolver/schemas";
 import { extractJson } from "./model";
 import { buildBomTask } from "./prompts";
-import { parseCommonArgs, pickTransport } from "./cli-args";
+import { parseCommonArgs, prepareRun } from "./cli-args";
 
 const BomAndKits = z.object({ bom: z.array(BomLine).min(1), kits: z.array(Kit).default([]) });
 
@@ -42,11 +42,12 @@ export async function extractBom(argv: string[]): Promise<void> {
         provenance: { sourceId: args.documents[0]!.sourceId, locator: "draft", extractedBy: "model", status: "draft" },
       };
 
-  const task = buildBomTask({ familyId: args.familyId, grammar, documents: args.documents, ...(args.hints ? { hints: args.hints } : {}) });
+  const { transport, documents } = prepareRun(args);
+  const task = buildBomTask({ familyId: args.familyId, grammar, documents, ...(args.hints ? { hints: args.hints } : {}) });
   const crossCheck = (v: z.infer<typeof BomAndKits>): string[] =>
     checkBundle({ family, grammar, bom: v.bom, kits: v.kits, procedures: [], discriminators: [] });
 
-  const { value, attempts } = await extractJson(pickTransport(args), task, {
+  const { value, attempts } = await extractJson(transport, task, {
     schema: BomAndKits,
     crossCheck,
     logPath: join(dir, "drafts", "extract-bom-log.jsonl"),

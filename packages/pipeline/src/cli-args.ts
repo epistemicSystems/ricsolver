@@ -2,7 +2,9 @@
  * Shared argument parsing for the extraction CLIs. `--doc <sourceId>=<path>[#pages][|role]`
  * repeats once per source document; sourceId becomes the provenance sourceId verbatim.
  */
-import { existsSync, readFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdtempSync, readFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { basename, join } from "node:path";
 import type { ModelTransport, SourceDocument } from "./model";
 import { anthropicTransport, claudeCliTransport } from "./transports";
 
@@ -68,7 +70,31 @@ export function parseCommonArgs(argv: string[], usage: string): CommonArgs {
   return { familyId, documents, transport, maxAttempts, ...(hints !== undefined ? { hints } : {}), ...(model !== undefined ? { model } : {}) };
 }
 
-export function pickTransport(args: CommonArgs): ModelTransport {
-  if (args.transport === "cli") return claudeCliTransport(args.model ? { model: args.model } : {});
-  return args.model ? anthropicTransport(args.model) : anthropicTransport();
+/**
+ * Copy the source documents into an empty staging directory. The cli transport runs the
+ * nested session there with reads path-scoped to it, so it can see the documents and
+ * nothing else — in particular not the committed data that pipeline:diff will compare
+ * the draft against. Without this, an extraction run inside the repo can (and did)
+ * simply read the answer.
+ */
+export function stageDocuments(documents: SourceDocument[]): { dir: string; documents: SourceDocument[] } {
+  const dir = mkdtempSync(join(tmpdir(), "resolver-extract-"));
+  const staged = documents.map((d, i) => {
+    const name = `${String(i).padStart(2, "0")}-${basename(d.path)}`;
+    copyFileSync(d.path, join(dir, name));
+    return { ...d, path: join(dir, name) };
+  });
+  return { dir, documents: staged };
+}
+
+/** The transport plus the document paths the task must be built with (staged for cli). */
+export function prepareRun(args: CommonArgs): { transport: ModelTransport; documents: SourceDocument[] } {
+  if (args.transport === "cli") {
+    const staged = stageDocuments(args.documents);
+    return {
+      transport: claudeCliTransport({ cwd: staged.dir, ...(args.model ? { model: args.model } : {}) }),
+      documents: staged.documents,
+    };
+  }
+  return { transport: args.model ? anthropicTransport(args.model) : anthropicTransport(), documents: args.documents };
 }

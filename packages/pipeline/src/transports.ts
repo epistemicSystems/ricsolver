@@ -10,11 +10,15 @@
  *  - `claudeCliTransport` — Claude Code in print mode (`claude -p --output-format json`).
  *    Same models through the operator's existing Claude Code auth, for machines with no
  *    raw API key. The nested session reads the PDFs itself with its Read tool, so page
- *    ranges are honored without any PDF tooling here.
+ *    ranges are honored without any PDF tooling here. Callers MUST run it hermetically:
+ *    pass `cwd` pointing at a staging directory that holds only the source documents
+ *    (cli-args.ts stageDocuments), and reads are path-scoped to it — the first
+ *    un-staged acceptance run came back byte-identical to the committed transcription
+ *    because the nested session had simply read the answer out of the repo.
  */
 import { spawn } from "node:child_process";
 import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { relative, resolve } from "node:path";
 import type Anthropic from "@anthropic-ai/sdk";
 import { repairMessage, type Attempt, type ExtractionTask, type ModelTransport } from "./model";
 
@@ -56,6 +60,12 @@ export interface ClaudeCliOptions {
   model?: string;
   /** Wall-clock cap per completion. Default 30 minutes. */
   timeoutMs?: number;
+  /**
+   * Hermetic working directory for the nested session — a staging dir holding only the
+   * source documents. Reads are path-scoped to it (`Read(./**)`), so the session cannot
+   * see the repository, and in particular not the committed data a diff compares against.
+   */
+  cwd?: string;
 }
 
 export function claudeCliTransport(opts: ClaudeCliOptions = {}): ModelTransport {
@@ -63,21 +73,22 @@ export function claudeCliTransport(opts: ClaudeCliOptions = {}): ModelTransport 
   return {
     name: opts.model ? `cli:${opts.model}` : "cli",
     async complete(task: ExtractionTask, attempts: Attempt[]): Promise<string> {
+      const docPath = (p: string): string => (opts.cwd ? `./${relative(opts.cwd, resolve(p))}` : resolve(p));
       const sections: string[] = [
         task.instructions,
         "",
         "Source documents — read them yourself with the Read tool (it accepts a `pages` range for PDFs; stay within the relevant pages):",
         ...task.documents.map(
-          (d) => `- ${d.sourceId}: ${resolve(d.path)} — ${d.role}${d.pages ? `; read pages ${d.pages}` : ""}`,
+          (d) => `- ${d.sourceId}: ${docPath(d.path)} — ${d.role}${d.pages ? `; read pages ${d.pages}` : ""}`,
         ),
       ];
       for (const a of attempts) {
         sections.push("", "--- Your previous attempt produced:", a.response, "", repairMessage(a.errors));
       }
-      const args = ["-p", "--output-format", "json", "--allowedTools", "Read"];
+      const args = ["-p", "--output-format", "json", "--allowedTools", opts.cwd ? "Read(./**)" : "Read"];
       if (opts.model) args.push("--model", opts.model);
 
-      const stdout = await run("claude", args, sections.join("\n"), timeoutMs);
+      const stdout = await run("claude", args, sections.join("\n"), timeoutMs, opts.cwd);
       let envelope: unknown;
       try {
         envelope = JSON.parse(stdout);
@@ -91,9 +102,9 @@ export function claudeCliTransport(opts: ClaudeCliOptions = {}): ModelTransport 
   };
 }
 
-function run(cmd: string, args: string[], input: string, timeoutMs: number): Promise<string> {
+function run(cmd: string, args: string[], input: string, timeoutMs: number, cwd?: string): Promise<string> {
   return new Promise((resolvePromise, reject) => {
-    const child = spawn(cmd, args, { stdio: ["pipe", "pipe", "pipe"] });
+    const child = spawn(cmd, args, { stdio: ["pipe", "pipe", "pipe"], ...(cwd ? { cwd } : {}) });
     const out: Buffer[] = [];
     const err: Buffer[] = [];
     const timer = setTimeout(() => {

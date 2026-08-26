@@ -3,11 +3,9 @@
   "version": "1",
   "provenance": {
     "sourceId": "RE23178-2019-01",
-    "locator": "pp. 2–4 Ordering code (boxes 01–21); pp. 5–8 Ordering code: electrical connections and available voltages; p. 9 Symbols; p. 10 Function, section; p. 11 Technical data",
+    "locator": "pp. 2–4 Ordering code (boxes 01–21); pp. 5–8 Ordering code: electrical connections and available voltages; p. 9 Symbols; p. 10 Function, section; p. 11 Technical data; examples[] from the Bosch Rexroth online product catalogue (RX-CATALOG-2026-08-26), each code quoted verbatim from its own product page, material numbers in the notes",
     "extractedBy": "model",
-    "status": "validated",
-    "validatedBy": "tlva.minato@gmail.com",
-    "validatedAt": "2026-08-26T09:42:22.303Z"
+    "status": "draft"
   },
   "normalize": {
     "uppercase": true,
@@ -5238,7 +5236,52 @@
       }
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "code": "4WE 6 D6X/EG24N9K4",
+      "note": "R900561274 — catalogue prints it unspaced (4WE6D6X/EG24N9K4)"
+    },
+    {
+      "code": "4WE 6 J6X/EG24N9K4",
+      "note": "R900561288 — unspaced in the catalogue"
+    },
+    {
+      "code": "4WE 6 E6X/EG24N9K4/62",
+      "note": "R978017750 — unspaced; /62 tail (box 20)"
+    },
+    {
+      "code": "4WE 6 H6X/EG24N9K4/62",
+      "note": "R978017754 — the catalogue prints this one spaced"
+    },
+    {
+      "code": "4WE 6 J6X/EG24N9K4/V/62",
+      "note": "R978024425 — spaced; both tails, /V seals and /62"
+    },
+    {
+      "code": "4WE 6 D6X/EG24N9K4/B12",
+      "note": "R900908590 — unspaced; /B12 switching-time tail"
+    },
+    {
+      "code": "4WE 6 H6X/EW230N9K4",
+      "note": "R900912494 — unspaced; alternating voltage W230"
+    },
+    {
+      "code": "4WE 6 G6X/EW230N9K4",
+      "note": "R900912493 — unspaced; symbol G on AC"
+    },
+    {
+      "code": "4WE 6 H6X/EW230N9K4/B10",
+      "note": "R900758429 — unspaced; AC with the /B10 tail"
+    },
+    {
+      "code": "4WE 6 D6X/OFEG24N9K4/V",
+      "note": "R900903465 — unspaced; OF detent, so the box-06 no-code run prints"
+    },
+    {
+      "code": "4WE 6 J6X/EG24N6K4/V",
+      "note": "R901388015 — spaced; N6 override, not the N9 standard"
+    }
+  ],
   "canonical": {
     "size": "nominalSize",
     "seals": "sealMaterial",

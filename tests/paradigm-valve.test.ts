@@ -5,8 +5,10 @@ import type { Evidence } from "@resolver/schemas";
 /**
  * Rexroth WE 6 /6X — the second real paradigm (plan Sprint 5.1): `valveService`, a 21-box code with
  * group separators and an optional tail, and the spool symbol as the first safety-critical position
- * of a real family. The data sheet prints no complete code, so these codes are legal compositions
- * over its tables, not goldens; the first golden is the bench unit's nameplate.
+ * of a real family. The data sheet prints no complete code, so the codes below are legal compositions
+ * over its tables — deliberately wider than what is sold, to exercise shapes the catalogue has no example
+ * of. The goldens proper live in `grammar.examples`: eleven real ordering codes quoted from Rexroth's own
+ * product pages (`sources/README.md`), round-tripped by `tests/core.test.ts`.
  */
 const we = loadFamily("data/families/rexroth-4we-6x");
 const frag = (id: string, pid: string, value: string): Evidence => ({ id, kind: "codeFragment", source: "manual", confidence: 1, implies: { eq: [pid, value] } });

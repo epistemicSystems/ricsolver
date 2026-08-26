@@ -99,3 +99,62 @@ describe("rexroth-4we-6x: valveService and the safety-critical spool", () => {
     expect(emitted).toEqual([]);
   });
 });
+
+/**
+ * The Sprint 6.1 finding, as a test. `06-paint.jpg` read `4WE 6 D6X/E?` off a plate whose tail was
+ * under overspray, and the engine — not the camera — turned the missing tail into a positive claim:
+ * every optional box past the end settled on its "(without code)" token. A truncation that lands
+ * where only optional boxes remain therefore parses clean, reports `resolved` with one candidate and
+ * zero diagnostics, drops the locking pin, and prints a replacement code that is not this valve's.
+ * On a `valveService` family that code *is* the deliverable. See `docs/ocr-accuracy.md`.
+ */
+describe("rexroth-4we-6x: a code whose tail was not read", () => {
+  const truncated = "4WE 6 E6X/EG24N9K4";
+  const whole = "4WE 6 E6X/EG24N9K4/62";
+
+  it("read as a whole code, the absent tail is a value — this is the behaviour to keep", () => {
+    const packet = resolve(we, [codeEvidence("e1", truncated)]);
+    expect(packet.status).toBe("resolved");
+    expect(packet.ast.locating).toEqual({ token: expect.objectContaining({ value: "" }) });
+    expect(packet.replacementCode).toBe(truncated);
+  });
+
+  it("read off a photograph that may have clipped it, the tail stays open instead of claiming absence", () => {
+    const packet = resolve(we, [codeEvidence("e1", truncated, "ocr", false)]);
+    expect(packet.status).toBe("partial");
+    expect(isDetermined(packet.ast.locating!)).toBe(false);
+    // The two valves differ only past the truncation, so a partial read must not choose between them.
+    expect(packet.candidateCount).toBeGreaterThan(1);
+  });
+
+  it("the locking pin the /62 valve needs goes to undetermined, never silently off the list", () => {
+    const pin = "R900005694";
+    const partsOf = (p: ReturnType<typeof resolve>) => p.selection.bom.map((l) => l.partNo);
+    expect(partsOf(resolve(we, [codeEvidence("e1", whole)]))).toContain(pin);
+    // The defect: read as complete, the pin vanishes with nothing to show for it.
+    expect(partsOf(resolve(we, [codeEvidence("e1", truncated)]))).not.toContain(pin);
+
+    const partial = resolve(we, [codeEvidence("e1", truncated, "ocr", false)]);
+    expect(partsOf(partial)).not.toContain(pin);
+    expect(partial.selection.undetermined.bom.map((l) => l.partNo)).toContain(pin);
+    expect(partial.requiredOpen).toContain("locating");
+  });
+
+  it("no replacement code is printed for a valve whose code was not read to its end", () => {
+    expect(resolve(we, [codeEvidence("e1", truncated, "ocr", false)]).replacementCode).toBeNull();
+  });
+
+  it("a partial read still delivers every box it did read — only the tail past it is withheld", () => {
+    // `/62` was on the plate and was read, so the locking pin is on the list. What follows `/62`
+    // was not read, so the special-version box stays open and no code is printed. This is why the
+    // confirm step matters: a technician who can see the code ends there says so, and it resolves.
+    const partial = resolve(we, [codeEvidence("e1", whole, "ocr", false)]);
+    expect(partial.selection.bom.map((l) => l.partNo)).toContain("R900005694");
+    expect(isDetermined(partial.ast.special!)).toBe(false);
+    expect(partial.replacementCode).toBeNull();
+
+    const confirmed = resolve(we, [codeEvidence("e1", whole, "ocr", true)]);
+    expect(confirmed.status).toBe("resolved");
+    expect(confirmed.replacementCode).toBe(whole);
+  });
+});

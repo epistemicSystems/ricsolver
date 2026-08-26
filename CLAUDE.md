@@ -16,7 +16,7 @@ pnpm validate                      # every data/families/* validates (schemas + 
 pnpm test                          # Vitest projects: core (node) + ui (jsdom); subpackages have NO test script
 pnpm typecheck                     # root tsc + packages/ui + apps/web
 pnpm build                         # packages/ui/dist then apps/web/dist
-pnpm decode <familyId> "<code>"    # bench CLI: decode strip, diagnostics, candidate count
+pnpm decode <familyId> "<code>" [--partial]   # bench CLI: decode strip, diagnostics, candidate count; --partial = the tail was not read
 pnpm pipeline:charlynn-2000        # regenerate data/families/danfoss-charlynn-2000-* (keeps validated provenance on unchanged rows)
 pnpm pipeline:extract-grammar <familyId> --doc <sourceId>=<pdf>[#pages][|role] …   # model draft → drafts/grammar.draft.json; --transport api (SDK, needs key) | cli (claude -p); --allow-no-examples when the sheet prints no full code
 pnpm pipeline:extract-bom <familyId> --doc …    # parts tables → drafts/bom.draft.json + kits.draft.json, predicates over the committed grammar
@@ -50,6 +50,9 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 - Every example code in a family's datasheet is a golden test (`grammar.examples`).
 - `parse ∘ print` and `print ∘ parse` are identities on legal codes.
 - A constraint is never silently accepted; violations block `status: "resolved"`.
+- A code text says whether it is the whole code (`Evidence.complete`). Absence-as-value settles a
+  position only on a complete one; past a partial read every position stays a hole. A tail no
+  position accounts for (`packet.unaccounted`) withholds `resolved` and the replacement code.
 - A packet is never `resolved` while a `safetyCritical` position is a hole.
 - A BOM line whose predicate is `unknown` is never emitted; it goes to `undetermined`.
 - What `resolved` requires is the family's `repairParadigm`, never application code: `cartridgeKit` needs the kit

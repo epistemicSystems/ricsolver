@@ -32,7 +32,7 @@ export function ResolvingRight({ bundle, derived, session, onPick, onAnswer, onL
       <CandidateCounter count={packet.candidateCount} status={packet.status} requiredOpen={requiredOpenLabels(bundle, packet)} />
       {repairReady && (
         <>
-          <PacketStatus status="resolved" candidateCount={packet.candidateCount} violations={packet.violations} revision={revision(bundle)} />
+          <PacketStatus status="resolved" candidateCount={packet.candidateCount} violations={packet.violations} unaccounted={packet.unaccounted} revision={revision(bundle)} />
           <Button size="lg" className="w-full" onClick={onOpenPacket}>
             Open packet
           </Button>

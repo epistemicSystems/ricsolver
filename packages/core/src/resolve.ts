@@ -25,17 +25,21 @@ function constrainByExpr(ast: Ast, expr: Expr): Ast {
  * Narrow from the fully-open AST using evidence, then propagate grammar
  * constraints to a fixed point. Finite domains, few variables: exhaustive is fine.
  */
-export function narrow(grammar: Grammar, evidence: Evidence[]): { ast: Ast; violations: string[] } {
+export function narrow(grammar: Grammar, evidence: Evidence[]): { ast: Ast; violations: string[]; unaccounted: string[] } {
   let ast = openAst(grammar);
   const violations: string[] = [];
+  const unaccounted: string[] = [];
 
   for (const ev of evidence) {
     if (ev.kind === "codeText" && typeof ev.raw === "string") {
-      const parsed = parse(grammar, ev.raw).ast;
-      for (const [pid, slot] of Object.entries(parsed)) {
+      // `complete` travels with the text (see `Evidence.complete`): a code nobody can vouch
+      // for the end of settles nothing past where the reading stopped.
+      const parsed = parse(grammar, ev.raw, ev.complete === false ? { complete: false } : {});
+      for (const [pid, slot] of Object.entries(parsed.ast)) {
         const cur = ast[pid];
         if (isDetermined(slot) && cur && !isDetermined(cur) && cur.domain.some((t) => t.value === slot.token.value)) ast[pid] = slot;
       }
+      if (parsed.unaccounted && !unaccounted.includes(parsed.unaccounted)) unaccounted.push(parsed.unaccounted);
     }
     ast = constrainByExpr(ast, ev.implies);
   }
@@ -66,7 +70,7 @@ export function narrow(grammar: Grammar, evidence: Evidence[]): { ast: Ast; viol
   for (const [pid, slot] of Object.entries(ast)) {
     if (!isDetermined(slot) && slot.domain.length === 0) violations.push(`empty-domain:${pid}`);
   }
-  return { ast, violations };
+  return { ast, violations, unaccounted };
 }
 
 export type Selection = {
@@ -148,6 +152,12 @@ export type RepairPacket = {
   candidateCount: number;
   requiredOpen: string[];
   violations: string[];
+  /**
+   * Parts of the code text no position accounted for. A grammar that has no box for what the
+   * plate prints — an A10VSO `-SO405` — describes a catalogue unit, and this one departs from
+   * the catalogue in a way nothing here can see. Like a violation, it withholds the packet.
+   */
+  unaccounted: string[];
   selection: Selection;
   replacementCode: string | null;
   next: Discriminator | null;
@@ -156,11 +166,11 @@ export type RepairPacket = {
 
 export function resolve(b: FamilyBundle, log: Evidence[]): RepairPacket {
   const evidence = effectiveEvidence(log);
-  const { ast, violations } = narrow(b.grammar, evidence);
+  const { ast, violations, unaccounted } = narrow(b.grammar, evidence);
   const selection = select(b, ast);
   const required = requiredSet(b, ast, selection);
   const requiredOpen = [...required].filter((pid) => !isDetermined(ast[pid]));
-  const status = requiredOpen.length === 0 && violations.length === 0 ? "resolved" : "partial";
+  const status = requiredOpen.length === 0 && violations.length === 0 && unaccounted.length === 0 ? "resolved" : "partial";
   const printed = print(b.grammar, ast);
   return {
     familyId: b.family.familyId,
@@ -170,16 +180,23 @@ export function resolve(b: FamilyBundle, log: Evidence[]): RepairPacket {
     candidateCount: candidateCount(ast),
     requiredOpen,
     violations,
+    unaccounted,
     selection,
-    replacementCode: "code" in printed ? printed.code : null,
+    // A code the grammar could not account for in full cannot be reprinted: dropping the part
+    // it has no box for turns "this unit, again" into "the catalogue unit nearest to it".
+    replacementCode: unaccounted.length === 0 && "code" in printed ? printed.code : null,
     next: status === "resolved" ? null : nextDiscriminator(b, ast, required),
     evidenceTrail: evidence,
   };
 }
 
-/** Convenience: evidence from a code string. */
-export function codeEvidence(id: string, code: string, source: Evidence["source"] = "manual"): Evidence {
-  return { id, kind: "codeText", source, confidence: 1, implies: { always: true }, raw: code };
+/**
+ * Convenience: evidence from a code string. `complete` says whether the reader could see the
+ * end of the code — true for anything typed, false for a photograph that may have clipped it
+ * (see `Evidence.complete`).
+ */
+export function codeEvidence(id: string, code: string, source: Evidence["source"] = "manual", complete = true): Evidence {
+  return { id, kind: "codeText", source, confidence: 1, implies: { always: true }, raw: code, complete };
 }
 export function answerEvidence(id: string, d: Discriminator, label: string): Evidence {
   const a = d.answers.find((x) => x.label === label);

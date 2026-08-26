@@ -23,7 +23,9 @@ export interface Derived {
 export function derive(bundle: FamilyBundle, log: Evidence[]): Derived {
   const packet = resolve(bundle, log);
   const lastCode = [...packet.evidenceTrail].reverse().find((e) => e.kind === "codeText" && typeof e.raw === "string");
-  const diagnostics = lastCode ? parse(bundle.grammar, lastCode.raw as string).diagnostics : [];
+  // Re-parsed with the same claim about its extent the resolver used, so the strip explains a tail
+  // left open by a partial read rather than reporting it as a settled absence.
+  const diagnostics = lastCode ? parse(bundle.grammar, lastCode.raw as string, lastCode.complete === false ? { complete: false } : {}).diagnostics : [];
   return { packet, diagnostics };
 }
 

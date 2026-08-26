@@ -42,6 +42,7 @@ export function ResolvedRight({ bundle, packet, session, selectedItem, onSelect,
         candidateCount={packet.candidateCount}
         requiredOpen={requiredOpenLabels(bundle, packet)}
         violations={packet.violations}
+        unaccounted={packet.unaccounted}
         revision={`${bundle.family.familyId} v${bundle.grammar.version}`}
       />
       {unitLed(paradigm) && (

@@ -205,6 +205,20 @@ export const Evidence = z.object({
   confidence: z.number().min(0).max(1),
   implies: Expr,
   raw: z.unknown().optional(),
+  /**
+   * `codeText` only: is `raw` the *whole* code?
+   *
+   * A technician reading a plate in their hand says yes, and so does a datasheet — where the
+   * text stops, the code stops, so an optional box with nothing printed at it is absent, and
+   * its "(without code)" token settles it. A photograph clipped at the frame edge, or a tail
+   * under paint, says no: there the text stopping is a fact about the reading, not about the
+   * unit, and every position past the end has to stay a hole for the resolver to ask about.
+   *
+   * Absent means complete, which is what a typed code is and what every log entry written
+   * before this field existed was. Anything that cannot vouch for the tail — the nameplate
+   * reader above all — has to say `false` out loud.
+   */
+  complete: z.boolean().optional(),
   /** If set, this entry retracts the evidence with that id (append-only log). */
   retracts: z.string().optional(),
 });

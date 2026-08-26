@@ -324,3 +324,84 @@ describe("absent-as-value optional positions", () => {
     expect(GrammarSchema.safeParse(bad).success).toBe(false);
   });
 });
+
+// ---------------------------------------------------------------------------
+// Completeness: what a code text claims about its own extent (Sprint 6.1 findings).
+//
+// `parse` used to read every input as a whole code, so an optional position with nothing
+// printed at it settled on its "(without code)" token — absence as a *value*. Right for a
+// datasheet example or a code typed off a plate in hand; wrong for a photograph clipped at
+// the frame edge, where the text stopping is a fact about the reading, not about the unit.
+// ---------------------------------------------------------------------------
+describe("completeness of a code text", () => {
+  it("a whole code settles its trailing absences; the same text read partially does not", () => {
+    const asWhole = parse(absentGrammar, "FX 10/R");
+    expect(valueOf(asWhole.ast.connector)).toBe("");
+
+    const asRead = parse(absentGrammar, "FX 10/R", { complete: false });
+    expect(isDetermined(asRead.ast.connector)).toBe(false);
+    // Everything the reading did reach is untouched.
+    expect(valueOf(asRead.ast.version)).toBe("");
+    expect(valueOf(asRead.ast.size)).toBe("10");
+    expect(valueOf(asRead.ast.rot)).toBe("R");
+  });
+
+  it("says once why the tail is open, rather than a diagnostic per position", () => {
+    const r = parse(absentGrammar, "FX 10/R", { complete: false });
+    expect(r.diagnostics).toHaveLength(1);
+    expect(r.diagnostics[0]!.position).toBe("connector");
+    expect(r.diagnostics[0]!.message).toMatch(/not read to its end/);
+  });
+
+  it("complete is the default, so every existing caller and stored log entry reads as whole", () => {
+    expect(parse(absentGrammar, "FX 10/R").ast).toEqual(parse(absentGrammar, "FX 10/R", { complete: true }).ast);
+    const noField = { id: "e", kind: "codeText", source: "manual", confidence: 1, implies: { always: true }, raw: "FX 10/R" } satisfies Evidence;
+    expect(valueOf(narrow(absentGrammar, [noField]).ast.connector)).toBe("");
+  });
+
+  it("evidence carries the claim: an incomplete read narrows to more than one candidate", () => {
+    expect(narrow(absentGrammar, [codeEvidence("e", "FX 10/R")]).ast.connector).toEqual({ token: expect.objectContaining({ value: "" }) });
+    const partial = narrow(absentGrammar, [codeEvidence("e", "FX 10/R", "ocr", false)]);
+    expect(isDetermined(partial.ast.connector)).toBe(false);
+    expect(candidateCount(partial.ast)).toBe(2);
+  });
+
+  it("print refuses a hole where absence is a value, and still prints one where it is not", () => {
+    // `connector` carries a "(without connector)" token, so an open slot could print either way.
+    const open: Ast = { ...parse(absentGrammar, "FX 10/R").ast, connector: { hole: true, domain: [...absentGrammar.positions[4]!.tokens] } };
+    expect(print(absentGrammar, open)).toEqual({ error: "holes", holes: ["connector"] });
+    // `ports` on fixture-tiny has no such token: a hole there means the box was simply omitted.
+    const tiny = parse(fx.grammar, "FX 10 A/10R-N");
+    expect(isDetermined(tiny.ast.ports)).toBe(false);
+    expect(print(fx.grammar, tiny.ast)).toEqual({ code: "FX 10 A/10R-N" });
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Coverage: the other half of the same finding. A grammar with no box for part of the code
+// describes a catalogue unit; this one departs from the catalogue in a way nothing here sees.
+// ---------------------------------------------------------------------------
+describe("code text the grammar cannot account for", () => {
+  const a10 = loadFamily("data/families/rexroth-a10vso-31");
+  const special = "A10VSO45DFR1/31R-PPA12N00-SO405";
+
+  it("reports the unaccounted tail rather than parsing around it", () => {
+    expect(parse(a10.grammar, special).unaccounted).toBe("-SO405");
+    expect(parse(a10.grammar, "A10VSO45DFR1/31R-PPA12N00").unaccounted).toBe("");
+  });
+
+  it("withholds the packet and refuses to reprint the code", () => {
+    // An SO number is the factory's record that the unit departs from the catalogue build —
+    // exactly the kind of fact that decides whether a seal kit fits.
+    const packet = resolve(a10, [codeEvidence("e1", special)]);
+    expect(packet.unaccounted).toEqual(["-SO405"]);
+    expect(packet.status).toBe("partial");
+    expect(packet.replacementCode).toBeNull();
+  });
+
+  it("every position it could read is still read", () => {
+    const packet = resolve(a10, [codeEvidence("e1", special)]);
+    expect(valueOf(packet.ast.size)).toBe("45");
+    expect(valueOf(packet.ast.series)).toBe("31");
+  });
+});

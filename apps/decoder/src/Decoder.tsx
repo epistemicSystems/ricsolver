@@ -59,6 +59,8 @@ interface Decoded {
   candidateCount: number;
   diagnostics: Diagnostic[];
   violations: string[];
+  /** Tail of the input no position accounted for — a special-version suffix, say. */
+  unaccounted: string[];
 }
 
 function decode(text: string): Decoded | null {
@@ -94,7 +96,7 @@ function decode(text: string): Decoded | null {
       safetyCritical: p.safetyCritical,
     };
   });
-  return { family, segments, spec, candidateCount: candidateCount(narrowed.ast), diagnostics, violations: narrowed.violations };
+  return { family, segments, spec, candidateCount: candidateCount(narrowed.ast), diagnostics, violations: narrowed.violations, unaccounted: narrowed.unaccounted };
 }
 
 const countLabel = (count: number): string => (count === 1 ? "1 variant — fully determined" : `${count.toLocaleString()} variants match`);
@@ -140,6 +142,17 @@ export function Decoder() {
               {decoded.family.family.displayName}
             </SectionHeading>
             <DecodeStrip segments={decoded.segments} size="lg" />
+            {decoded.unaccounted.length > 0 && (
+              <Alert variant="warning">
+                <AlertTitle>Part of this code is not in the grammar</AlertTitle>
+                <AlertDescription>
+                  <span className="text-sm">
+                    Nothing here has a box for <span className="font-mono text-xs">{decoded.unaccounted.join(", ")}</span>. A suffix the catalogue does
+                    not print usually marks a unit built to a special order, so the specification below may not be the whole story.
+                  </span>
+                </AlertDescription>
+              </Alert>
+            )}
             {decoded.violations.length > 0 && (
               <Alert variant="warning">
                 <AlertTitle>This combination violates the datasheet</AlertTitle>

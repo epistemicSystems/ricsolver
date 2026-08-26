@@ -16,3 +16,6 @@ export const Resolved: Story = {};
 export const Partial: Story = { args: { status: "partial", candidateCount: 6, requiredOpen: ["Rotation", "Seals"] } };
 
 export const Violation: Story = { args: { status: "partial", violations: ["c1-needs-size"] } };
+
+/** A code carrying a suffix the grammar has no box for: an A10VSO special-version number. */
+export const Unaccounted: Story = { args: { status: "partial", unaccounted: ["-SO405"] } };

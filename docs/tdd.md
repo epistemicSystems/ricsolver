@@ -206,6 +206,10 @@ resolve(family, evidence): RepairPacket   // composes the above
 
 Grammar-driven, position by position. For each position: consume `separatorBefore` if present, then match tokens (longest-match by default). On failure: if `optional`, skip; otherwise emit a hole with `domain = position.tokens`, record a diagnostic with the offset and the legal tokens, and attempt resynchronization at the next separator. Partial input therefore yields an AST with holes rather than an error, satisfying PRD F2. Whitespace and case are normalized before parsing; normalization rules are per-grammar.
 
+**Completeness.** `parse` takes `{ complete }`, default true, and `Evidence{kind:"codeText"}` carries the same flag. It answers one question: is this text the *whole* code? A datasheet example and a code typed off a plate in hand are — where the text stops, the code stops — so an optional position with nothing printed at it is genuinely absent and its `""` token settles it. A photograph clipped at the frame edge is not: there the text stopping is a fact about the reading, not about the unit, so every position past the end stays a hole and the resolver asks about it. Without this, a truncation landing where only optional boxes remain parses clean, reports `resolved` with zero diagnostics, and silently drops the parts those boxes gate — see the Sprint 6.1 finding in `docs/ocr-accuracy.md`.
+
+**Coverage.** `parse` also returns `unaccounted`: the tail of the input no position matched. A grammar with no box for part of the code (an A10VSO `-SO405`) describes a catalogue unit while the plate says the unit departs from the catalogue. `resolve` carries it onto the packet, where — like a violation — it withholds `resolved` and suppresses the replacement code. Both are the same defect: the grammar's silence about part of a code must not read downstream as a claim about the unit.
+
 ### 4.2 Narrowing
 
 Start from the fully-holed AST (every position's domain = all its tokens). Apply each evidence item's `implies` expression by filtering domains. Then propagate constraints to a fixed point: for each constraint, remove any domain value that would make `when` true and `require` unsatisfiable. `candidateCount` is the product of domain sizes after propagation. This is a finite-domain constraint solver over a dozen variables with small domains; no library needed, and it is trivially exhaustive.
@@ -218,7 +222,7 @@ Key design point: **resolution only needs to go as far as the repair cares.** Th
 
 ### 4.4 Printing
 
-Inverse of parsing: concatenate `separatorBefore + token.value` in position order. Fails if any non-optional position is a hole. Property test: `parse(print(ast)) ≡ ast` for every golden AST, and `print(parse(code)) ≡ normalize(code)` for every golden code.
+Inverse of parsing: concatenate `separatorBefore + token.value` in position order. Fails on a hole at any required position, and at any optional position that carries a `""` token — where absence is a *value*, printing nothing silently picks it, yielding a determined code for a unit nobody has read. Where there is no such token an omitted box is exactly what a hole means, so printing nothing reproduces it. Property test: `parse(print(ast)) ≡ ast` for every golden AST, and `print(parse(code)) ≡ normalize(code)` for every golden code.
 
 ## 5. Fail-narrow behavior
 

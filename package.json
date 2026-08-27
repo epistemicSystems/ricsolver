@@ -16,7 +16,8 @@
     "pipeline:diff": "tsx packages/pipeline/src/diff.ts",
     "review:apply": "tsx packages/pipeline/src/review-apply.ts",
     "ocr:eval": "tsx packages/proxy/src/eval.ts",
-    "assist:smoke": "tsx packages/proxy/src/smoke.ts"
+    "assist:smoke": "tsx packages/proxy/src/smoke.ts",
+    "metrics": "tsx packages/metrics/src/cli.ts"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",

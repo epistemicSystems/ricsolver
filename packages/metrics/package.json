@@ -1,0 +1,22 @@
+{
+  "name": "@resolver/metrics",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "The demo-day readout (execution plan Stage 7): every number the pitch may quote, computed from our own records — the bench log's CSV export, the hand-kept validation track, and the committed family data. A number with no record prints as missing; nothing is estimated.",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "metrics": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@resolver/core": "workspace:^",
+    "@resolver/schemas": "workspace:*",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,4 +1,5 @@
 import type { Evidence } from "@resolver/schemas";
+import { TIMING_COLUMNS, toCsv, type TimingRow } from "@resolver/schemas/timing";
 import { resolve } from "@resolver/core/browser";
 import type { Session } from "../store/types";
 import { localDate, secondsToResolve, sessionCode, sessionMethod, type BundleLookup } from "./view";
@@ -8,28 +9,12 @@ import { localDate, secondsToResolve, sessionCode, sessionMethod, type BundleLoo
  * log's own columns — date, family, nameplate readable, time to a confirmed part number, method —
  * plus what the tool can add: the replacement code, and how many questions, picks, and
  * retractions the session took. This CSV is the only source of the north-star number.
+ *
+ * The column list and the writer live in `@resolver/schemas/timing`, because `pnpm metrics`
+ * reads this file back and the two must agree on it: one definition, two programs.
  */
-export const TIMING_COLUMNS = [
-  "sessionId",
-  "familyId",
-  "family",
-  "startedAt",
-  "resolvedAt",
-  "secondsToResolve",
-  "method",
-  "nameplateReadable",
-  "code",
-  "replacementCode",
-  "status",
-  "candidates",
-  "questions",
-  "fragments",
-  "retractions",
-  "failedParts",
-] as const;
-
-export type TimingColumn = (typeof TIMING_COLUMNS)[number];
-export type TimingRow = Record<TimingColumn, string | number | null>;
+export { TIMING_COLUMNS, toCsv } from "@resolver/schemas/timing";
+export type { TimingColumn, TimingRow } from "@resolver/schemas/timing";
 
 /** One row per session, resolved once more from its log so the row reports what the packet said. */
 export function timingRow(session: Session, bundleFor: BundleLookup): TimingRow {
@@ -55,18 +40,11 @@ export function timingRow(session: Session, bundleFor: BundleLookup): TimingRow 
     fragments: count("codeFragment"),
     retractions: session.evidence.filter((e) => e.retracts).length,
     failedParts: session.failedItems.length,
+    // The packet was opened on the bench. It says a technician took the packet, not that
+    // anyone audited the part numbers in it — PRD §10 keeps correctness a separate, audited
+    // number, and the readout prints them apart for that reason.
+    accepted: session.accepted ? "Y" : "N",
   };
-}
-
-/** RFC 4180: comma-separated, CRLF rows, a field quoted when it holds a comma, a quote, or a line break; null is empty. */
-export function toCsv<C extends string>(columns: readonly C[], rows: Record<C, string | number | null>[]): string {
-  const cell = (v: string | number | null): string => {
-    if (v === null) return "";
-    const s = String(v);
-    return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-  };
-  const lines = [columns.join(","), ...rows.map((r) => columns.map((c) => cell(r[c])).join(","))];
-  return lines.join("\r\n") + "\r\n";
 }
 
 /** The whole bench log as CSV, oldest session first: a log reads forward. */

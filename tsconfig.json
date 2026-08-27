@@ -30,11 +30,17 @@
       "@resolver/schemas/manual": [
         "./packages/schemas/src/manual.ts"
       ],
+      "@resolver/schemas/timing": [
+        "./packages/schemas/src/timing.ts"
+      ],
       "@resolver/pipeline/*": [
         "./packages/pipeline/src/*"
       ],
       "@resolver/proxy/*": [
         "./packages/proxy/src/*"
+      ],
+      "@resolver/metrics/*": [
+        "./packages/metrics/src/*"
       ],
       "@resolver/core": [
         "./packages/core/src/index.ts"
@@ -52,6 +58,7 @@
     "packages/schemas/**/*.ts",
     "packages/pipeline/**/*.ts",
     "packages/proxy/**/*.ts",
+    "packages/metrics/**/*.ts",
     "tests/**/*.ts"
   ]
 }

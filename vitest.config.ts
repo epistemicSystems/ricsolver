@@ -10,6 +10,8 @@ const alias = [
   { find: /^@resolver\/schemas\/proxy$/, replacement: path.resolve(__dirname, "packages/schemas/src/proxy.ts") },
   { find: /^@resolver\/schemas\/freeform$/, replacement: path.resolve(__dirname, "packages/schemas/src/freeform.ts") },
   { find: /^@resolver\/schemas\/manual$/, replacement: path.resolve(__dirname, "packages/schemas/src/manual.ts") },
+  { find: /^@resolver\/schemas\/timing$/, replacement: path.resolve(__dirname, "packages/schemas/src/timing.ts") },
+  { find: /^@resolver\/metrics\/(.*)$/, replacement: path.resolve(__dirname, "packages/metrics/src") + "/$1.ts" },
   { find: /^@resolver\/proxy\/(.*)$/, replacement: path.resolve(__dirname, "packages/proxy/src") + "/$1.ts" },
   { find: /^@resolver\/pipeline\/(.*)$/, replacement: path.resolve(__dirname, "packages/pipeline/src") + "/$1.ts" },
   { find: /^@resolver\/core\/browser$/, replacement: path.resolve(__dirname, "packages/core/src/browser.ts") },

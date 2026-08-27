@@ -3,6 +3,7 @@ import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { answerEvidence, codeEvidence } from "@resolver/core/browser";
 import { families } from "../data/families";
+import { readTimingCsv } from "@resolver/schemas/timing";
 import { TIMING_COLUMNS, timingCsv, toCsv } from "../lib/csv";
 import { localDate } from "../lib/view";
 import { usePwaStore } from "../store/pwa";
@@ -106,6 +107,20 @@ describe("bench: the log (fixture-tiny)", () => {
       fragments: "0",
       retractions: "1",
     });
+  });
+
+  it("reads back through the readout's parser: the bench writes this file and `pnpm metrics` reads it", () => {
+    const store = useSessionStore.getState();
+    const a = store.start("fixture-tiny", [codeEvidence("e1", "FX 20 C1/10L-VM")]);
+    store.markResolved(a);
+    store.accept(a);
+    const b = store.start("fixture-tiny", [{ id: "e2", kind: "familyGuess", source: "manual", confidence: 1, implies: { always: true }, raw: "fixture-tiny" }]);
+
+    const [first, second] = readTimingCsv(timingCsv(Object.values(useSessionStore.getState().sessions), bundleFor));
+    expect(first).toMatchObject({ sessionId: a, secondsToResolve: 0, nameplateReadable: true, accepted: true, status: "resolved", candidates: 1 });
+    // The open session: no resolution time and no packet opened — nulls, which the readout
+    // prints as "not recorded" rather than as a zero-minute session.
+    expect(second).toMatchObject({ sessionId: b, resolvedAt: null, secondsToResolve: null, nameplateReadable: false, accepted: false });
   });
 
   it("quotes CSV fields that carry commas, quotes, or line breaks", () => {

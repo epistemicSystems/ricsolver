@@ -24,6 +24,7 @@ pnpm pipeline:diff <familyId>      # acceptance: drafts vs committed — blockin
 pnpm review:apply <familyId> <decisions.json>   # headless review: accept → validated provenance, reject → finding; the UI is /review/<familyId> under pnpm dev
 pnpm ocr:eval <photoDir> --out docs/ocr-accuracy.md   # nameplate read-correct rate (needs ANTHROPIC_API_KEY); see packages/proxy/CLAUDE.md
 pnpm assist:smoke [--out docs/assist-smoke.md]        # the freeform + ask-the-manual prompts against a real model (claude -p; spends calls, never in CI)
+pnpm metrics [--sessions <bench-timing.csv>]… [--baseline <log.csv>] [--out docs/metrics.md]   # the demo-day readout; unrecorded numbers print as such
 pnpm dev                           # the bench at :5173 (builds @resolver/ui first); no service worker in dev
 ANTHROPIC_API_KEY=… VITE_OCR_URL=/__ocr VITE_FREEFORM_URL=/__ocr/freeform VITE_MANUAL_URL=/__ocr/manual pnpm dev   # …with the three model-assisted cards live
 pnpm build && pnpm --filter @resolver/web exec vite preview --port 4174   # the bench as installed: PWA + airplane mode (see apps/web/CLAUDE.md)
@@ -39,6 +40,7 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 | `packages/core` | Pure resolver: `parse`, `print`, `narrow`, `select`, `resolve`, facts. `browser.ts` is the barrel without Node loaders |
 | `packages/ui` | Design system `@resolver/ui`; synced to claude.ai/design. See `packages/ui/CLAUDE.md` |
 | `packages/proxy` | The runtime model proxy, three routes: nameplate photo → transcription, description → suggestions from the family's own vocabulary, question → an answer citing an indexed section. Rate-limited, key in the environment. Deployed separately; the bench works without it. See `packages/proxy/CLAUDE.md` |
+| `packages/metrics` | The demo-day readout (Stage 7): `pnpm metrics` counts the bench's timing export, the hand-kept `docs/validation-track.json`, and `data/families` into `docs/metrics.md` — the only page the pitch quotes |
 | `packages/pipeline` | Curation pipeline: document → draft family data with provenance. Deterministic transcription generators, model-assisted `extract-grammar` / `extract-bom` (Anthropic SDK or `claude -p` transport, validated-retry loop, JSONL audit logs), `diff` acceptance tool, review write side |
 | `apps/web` | The bench — one two-pane frame, states derived from the evidence log. See `apps/web/CLAUDE.md` |
 | `apps/decoder` | The public decoder page (Sprint 3.1): entry + decode strip, grammars only, static Pages deploy. See `apps/decoder/CLAUDE.md` |
@@ -79,6 +81,9 @@ pnpm exec vitest run --project ui apps/web/src/screens/bench.entry.test.tsx   # 
 - The resolver is pure: no I/O, no model calls, no UI. Everything a screen shows is `resolve(bundle, evidence)` mapped to view-models in `apps/web/src/lib/view.ts`.
 - UI components take plain view-model props, never core or schema types.
 - Provenance is a required field. Gated part numbers are entered as `placeholder` with a locator, never invented.
+- A number is quotable only if a record produces it (PRD §1.2). `pnpm metrics` prints **not recorded** where no
+  record exists and never substitutes 0; the bench log's CSV contract lives in `packages/schemas/src/timing.ts`
+  because the bench writes that file and the readout reads it.
 - Only manufacturer domains count as official sources; distributor copies may be cited as locators, never linked or republished.
 
 ## Gotchas

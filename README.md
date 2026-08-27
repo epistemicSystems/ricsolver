@@ -100,6 +100,21 @@ and a BOM line depends on it, while leaving the control position open because no
   `kits.json` are empty because Rexroth gates parts. All 72 rows accepted through the review flow (2026-08-26):
   zero drafts, zero placeholders. The family needed one schema change, not family code: a type-code row printed
   "(without code)" is a token with `value: ""` — absence is a value, so a standard pump decodes to one candidate.
-- **Next.** Set the Pages source to GitHub Actions → live decoder URL (Sprint 3.2: share it where techs are);
-  diff RE-A 92711 against the RE edition (the PRD's example code is legal only under RE-A); Sprint 4.4's remainder
-  (offline PWA, session-timing export).
+- **Stage 4 done.** The bench is a PWA: data bundled, resolution verified in airplane mode, Dexie sessions with an
+  append-only evidence log, and the timing CSV that the north-star number comes from. The decoder page is live.
+- **Stage 5 done — three more families, three paradigms, no application code between them.** Rexroth WE 6 /6X
+  (`valveService`, safety-critical spool, goldens taken from Rexroth's own product pages because the data sheet
+  prints no complete code), Vickers VQ design 20 (`cartridgeKit`, 51 BOM lines and 33 rotation-suffixed kits, **zero
+  placeholders**), and fixture families for `replaceUnit` and a controlled revision diff. Curation of each is logged
+  in `docs/pipeline-acceptance.md`.
+- **Stage 6 done — a model reads and translates, a human confirms, and only then is there evidence.**
+  `packages/proxy` serves three rate-limited routes (nameplate photo → transcription, description → suggestions from
+  the family's own vocabulary, question → an answer citing an indexed section), each behind its own `VITE_*` switch
+  and hidden when unset or offline. The read rate is in `docs/ocr-accuracy.md`; the two text prompts have met a real
+  model in `docs/assist-smoke.md`. A suggestion may only name a token the resolver still allows, never about a
+  `safetyCritical` position, and is evidence only once a technician taps it.
+- **Stage 7 in progress.** `pnpm metrics` produces `docs/metrics.md` — the one page the pitch may quote — from the
+  bench's timing export, the hand-kept validation track, and the committed family data. It runs today and most of it
+  says **not recorded**, which is the true state of the metrics and the point of building it before the pitch.
+- **Next.** Bench sessions and the manual baseline log — the two records that turn the readout's north-star row from
+  *not recorded* into a number; then the pitch, written against that page and nothing else.

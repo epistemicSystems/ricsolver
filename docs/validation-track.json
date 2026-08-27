@@ -1,0 +1,22 @@
+{
+  "note": "Kept by hand. Every field starts null, which the readout prints as \"not recorded\" — a different statement from 0. Fill one in only when a record behind it exists.",
+  "concierge": {
+    "requests": null,
+    "toolCouldHaveHandled": null,
+    "payingUsers": null,
+    "note": "Execution plan, parallel validation track: every request logged with family and turnaround."
+  },
+  "packets": {
+    "audited": null,
+    "incorrect": null,
+    "note": "PRD §10 Correctness: a packet checked against the unit or the catalogue by a human. `incorrect: 0` is a finding; null is silence."
+  },
+  "curationHours": {
+    "danfoss-charlynn-2000-003": null,
+    "danfoss-charlynn-2000-004": null,
+    "danfoss-charlynn-2000-005": null,
+    "rexroth-a10vso-31": null,
+    "rexroth-4we-6x": null,
+    "vickers-vq-20": null
+  }
+}
